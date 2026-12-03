@@ -1,0 +1,229 @@
+\section{Gestión por procesos (BPM)}
+\label{sec:bpm}
+
+Este capítulo aplica la gestión por procesos al servicio de atención al usuario. Se selecciona un proceso crítico, se documenta su situación actual (AS-IS), se propone su situación futura (TO-BE) y se modelan ambos en BPMN 2.0. Los modelos editables se entregan como archivos \texttt{.bpmn} y los diagramas se presentan en las Figuras~\ref{fig:asis} y~\ref{fig:tobe}.
+
+\paragraph{Nota sobre los datos.} Los tiempos, los puntajes y los hallazgos de actividad del proceso son \textbf{simulados} con fines académicos y se marcan como tales. Deberán reemplazarse por mediciones reales en una aplicación práctica.
+
+\subsection{Ciclo BPM aplicado}
+
+Se sigue el ciclo de vida de BPM del BPM CBOK \cite{cbok}. La Tabla~\ref{tab:ciclobpm} indica qué se hace en cada fase y dónde se encuentra en este informe.
+
+\begin{table}[H]
+\centering
+\caption{Fases del ciclo BPM y su aplicación en el proyecto}
+\label{tab:ciclobpm}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.8cm}Y p{3.0cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Fase} & \cabecera{Aplicación en el proyecto} & \cabecera{Ubicación} \\
+\midrule
+Planificación & Alineación con la estrategia: BSC, estrategias E1 y E2, y selección del proceso crítico. & Cap.~8 y sec.~\ref{sec:seleccion} \\
+\filacolor Análisis & Modelado del proceso actual (AS-IS) y detección de problemas. & Sec.~\ref{sec:asis} \\
+Diseño & Modelado del proceso futuro (TO-BE) con las mejoras. & Sec.~\ref{sec:tobe} \\
+\filacolor Implementación & Hoja de ruta y matriz de responsabilidades. & Capítulos siguientes \\
+Monitoreo y control & Medición con los KPI definidos. & Cap.~9 \\
+\filacolor Refinamiento & Ajuste continuo con el ciclo PDCA. & Capítulos siguientes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Selección del proceso crítico}
+\label{sec:seleccion}
+
+Se compararon cuatro procesos del ámbito de estudio con cinco criterios ponderados, puntuados de 1 a 5 (Tabla~\ref{tab:seleccion}). Los puntajes son simulados.
+
+\begin{table}[H]
+\centering
+\caption{Matriz ponderada de selección del proceso crítico (puntajes simulados)}
+\label{tab:seleccion}
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{4.4cm}ccccc c}
+\toprule
+\rowcolor{azulsed} \cabecera{Proceso candidato} & \cabecera{\shortstack{Impacto\\(30\,\%)}} & \cabecera{\shortstack{Riesgo\\(25\,\%)}} & \cabecera{\shortstack{Frecuencia\\(15\,\%)}} & \cabecera{\shortstack{KPI\\(20\,\%)}} & \cabecera{\shortstack{Factib.\\(10\,\%)}} & \cabecera{Total} \\
+\midrule
+Atención de reclamos por facturación & 5 & 5 & 5 & 5 & 4 & \textbf{4,9} \\
+\filacolor Notificación y registro de interrupciones & 4 & 5 & 3 & 4 & 4 & \textbf{4,1} \\
+Renovación de micromedidores & 3 & 3 & 2 & 4 & 2 & \textbf{3,0} \\
+\filacolor Solicitud de nueva conexión & 3 & 2 & 3 & 2 & 3 & \textbf{2,5} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El proceso con mayor puntaje es la \textbf{atención de reclamos por facturación}. Se elige porque concentra el contacto con el usuario, está expuesto a plazos regulatorios (hallazgo D1 del FODA) y se relaciona con las estrategias E1 y E4 y con los indicadores P1.01, P1.02, C1.01 y C1.02.
+
+\subsection{Ficha del proceso}
+
+\begin{table}[H]
+\centering
+\caption{Ficha del proceso crítico}
+\label{tab:fichaproceso}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.6cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} \\
+\midrule
+Proceso & Atención de reclamos por facturación. \\
+\filacolor Tipo & Proceso misional de atención al usuario. \\
+Objetivo & Resolver los reclamos por facturación de forma correcta y dentro del plazo normativo. \\
+\filacolor Inicio & El usuario observa una facturación que considera incorrecta. \\
+Fin & El usuario recibe la respuesta a su reclamo. \\
+\filacolor Actores & Usuario, Atención al Cliente, Gestión Comercial, Área Técnica y, en el modelo futuro, el sistema (Oficina Virtual y RPA). \\
+Entradas & Reclamo, recibo cuestionado, documentos del usuario, historial de consumo y facturación. \\
+\filacolor Salidas & Resolución y notificación al usuario, informe técnico cuando corresponde. \\
+Indicadores & P1.01, P1.02, C1.01, C1.02. \\
+\filacolor Estrategias & E1, E4 (y E2 en el aviso de resultados). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Modelo AS-IS}
+\label{sec:asis}
+
+El proceso actual (Figura~\ref{fig:asis}) se ejecuta casi por completo de forma manual y con documentos físicos. El usuario presenta el reclamo en ventanilla, Atención al Cliente lo registra y lo deriva a Gestión Comercial, que revisa el historial de facturación y decide si se requiere una inspección. Si corresponde, el Área Técnica inspecciona el predio y el medidor y emite un informe. Gestión Comercial elabora y emite la resolución, y Atención al Cliente la notifica al usuario.
+
+\begin{landscape}
+\begin{figure}[H]
+\centering
+\input{figuras/bpmn_asis}
+\caption{Modelo AS-IS en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt{SEDAPAR\_reclamos\_ASIS.bpmn}).}
+\label{fig:asis}
+\end{figure}
+\end{landscape}
+
+\paragraph{Tiempos y problemas detectados.} Los problemas de la Tabla~\ref{tab:problemas} se relacionan con los hallazgos documentados del FODA. Su descripción en el nivel de actividad es simulada y debe validarse con observación directa.
+
+\begin{table}[H]
+\centering
+\caption{Problemas del proceso AS-IS (hallazgos simulados)}
+\label{tab:problemas}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.9cm}Y p{2.3cm} p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Problema} & \cabecera{Relación FODA} & \cabecera{KPI afectado} \\
+\midrule
+PA1 & Registro manual en formatos de papel, con errores y demoras. & D1 & P1.01 \\
+\filacolor PA2 & Derivación física del expediente entre áreas, con esperas de unos dos días. & D1 & P1.01 \\
+PA3 & Historial de facturación disperso, lo que alarga la revisión del caso. & D1, D4 & P1.01 \\
+\filacolor PA4 & Ausencia de alertas de vencimiento de plazos. & D1, A1 & P1.02 \\
+PA5 & Informe técnico en papel y sin seguimiento. & D1 & P1.01 \\
+\filacolor PA6 & Notificación tardía por vía física. & D3 & P1.01, C1.01 \\
+PA7 & El usuario no puede consultar el estado de su reclamo. & D1 & C1.01, C1.02 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Modelo TO-BE}
+\label{sec:tobe}
+
+El proceso futuro (Figura~\ref{fig:tobe}) incorpora un carril de sistema con la Oficina Virtual y un robot de software (RPA). El reclamo se registra en un sistema único, ya sea por el canal digital o por ventanilla. El sistema valida los datos y consolida el historial de facturación, de modo que Gestión Comercial analiza el caso con la información completa. Las inspecciones se ordenan y se informan de forma digital, la resolución se elabora con una plantilla y el sistema notifica al usuario y controla los plazos.
+
+\begin{landscape}
+\begin{figure}[H]
+\centering
+\input{figuras/bpmn_tobe}
+\caption{Modelo TO-BE en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt{SEDAPAR\_reclamos\_TOBE.bpmn}). Las tareas sombreadas son automáticas.}
+\label{fig:tobe}
+\end{figure}
+\end{landscape}
+
+\begin{table}[H]
+\centering
+\caption{Mejoras del modelo TO-BE}
+\label{tab:mejoras}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.9cm}Y p{1.8cm} p{2.2cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Mejora} & \cabecera{Resuelve} & \cabecera{Estrategia} \\
+\midrule
+M1 & Registro único digital, por la Oficina Virtual o en ventanilla. & PA1, PA7 & E1, E5 \\
+\filacolor M2 & Validación y consolidación automática del historial de facturación (RPA). & PA2, PA3 & E1 \\
+M3 & Alertas automáticas de vencimiento de plazos. & PA4 & E1 \\
+\filacolor M4 & Órdenes de inspección e informe técnico digitales. & PA5 & E1 \\
+M5 & Plantillas de resolución. & PA3 & E1 \\
+\filacolor M6 & Notificación automática por canal digital y consulta del estado del reclamo. & PA6, PA7 & E2, E4, E5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Comparación AS-IS y TO-BE}
+
+La Tabla~\ref{tab:tiempos} compara los tiempos simulados del proceso, en días hábiles. El total actual (13,9) coincide con la línea base del indicador P1.01 (14 días) y el total futuro (7,2) equivale a la meta de ese indicador a 24 meses (7 días).
+
+\begin{table}[H]
+\centering
+\caption{Tiempos del proceso AS-IS y TO-BE (días hábiles, simulados)}
+\label{tab:tiempos}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{Y c c c}
+\toprule
+\rowcolor{azulsed} \cabecera{Etapa} & \cabecera{AS-IS} & \cabecera{TO-BE} & \cabecera{Reducción} \\
+\midrule
+Registro del reclamo & 0,5 & 0,2 & 60\,\% \\
+\filacolor Derivación y consolidación de información & 2,0 & 0,3 & 85\,\% \\
+Análisis del caso & 3,0 & 2,5 & 17\,\% \\
+\filacolor Inspección técnica e informe (promedio ponderado) & 2,4 & 2,2 & 8\,\% \\
+Elaboración y emisión de la resolución & 3,5 & 1,5 & 57\,\% \\
+\filacolor Notificación al usuario & 2,5 & 0,5 & 80\,\% \\
+\midrule
+\textbf{Total} & \textbf{13,9} & \textbf{7,2} & \textbf{48\,\%} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Para los demás indicadores, el modelo futuro contribuye así: las alertas de plazos (M3) elevan P1.02; la notificación y la consulta digitales (M6) mejoran C1.01 y reducen los reclamos repetidos (C1.02); y el registro único por canal digital (M1) aumenta C2.01.
+
+\subsection{Requisitos de hardware y software}
+
+\paragraph{Modelado.} Los modelos se elaboraron en BPMN 2.0 \cite{omg} y se entregan en formato \texttt{.bpmn}, que puede abrirse y editarse en Bizagi Modeler u otras herramientas compatibles. Los requisitos de la Tabla~\ref{tab:reqmodelado} son recomendaciones del equipo y deben verificarse con la documentación oficial de la herramienta.
+
+\begin{table}[H]
+\centering
+\caption{Requisitos para modelar y editar los diagramas}
+\label{tab:reqmodelado}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.0cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Tipo} & \cabecera{Requisito recomendado} \\
+\midrule
+Software & Camunda 8 (versión gratuita) u otro editor BPMN 2.0; visor de PDF; navegador web actualizado. \\
+\filacolor Sistema operativo & Windows 10 u 11 de 64 bits. \\
+Hardware & Procesador de dos núcleos o más, 8\,GB de RAM, 2\,GB de espacio libre y resolución de pantalla de 1366$\times$768 o superior. \\
+\filacolor Formatos & \texttt{.bpmn} (editable), imagen o PDF para el informe. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Operación del modelo TO-BE.} Para implantar el proceso futuro se propone la infraestructura de la Tabla~\ref{tab:reqoperacion}. Es un planteamiento preliminar cuyo dimensionamiento se detallará en el capítulo de automatización.
+
+\begin{table}[H]
+\centering
+\caption{Requisitos preliminares para operar el modelo TO-BE}
+\label{tab:reqoperacion}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{3.0cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Componente} & \cabecera{Descripción} \\
+\midrule
+Plataforma de registro & Oficina Virtual y módulo de atención con registro único de reclamos. \\
+\filacolor Plataforma RPA & Orquestador y robots de software para validar datos, consolidar el historial y notificar. \\
+Base de datos & Almacenamiento central de expedientes, plazos y notificaciones. \\
+\filacolor Integración & Conexión con el sistema comercial y de facturación mediante interfaces o servicios. \\
+Servidores & Servidor de aplicaciones y máquinas virtuales para los robots. \\
+\filacolor Comunicaciones & Servicio de notificación por correo electrónico o mensajería. \\
+Puestos de trabajo & Computadoras para el personal de Atención al Cliente, Gestión Comercial y Área Técnica, con acceso al sistema único. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\input{capitulos/10_bpm_prototipo}
+\subsection{Monitoreo y mejora continua}
+
+Una vez implantado el modelo futuro, el proceso se monitorea con los indicadores P1.01, P1.02, C1.01 y C1.02 del capítulo~\ref{sec:kpi}. Cuando un indicador queda en amarillo o en rojo, se ejecuta el ciclo PDCA para revisar la causa, ajustar el proceso y volver a medir. Esta fase se articula con la hoja de ruta y con la matriz de responsabilidades, que se desarrollan en los capítulos siguientes.

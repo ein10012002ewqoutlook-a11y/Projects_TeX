@@ -1,0 +1,35 @@
+\begin{tikzpicture}[
+  nodo/.style={draw, rounded corners=3pt, font=\scriptsize, align=center, text width=3.4cm, minimum height=1cm},
+  dm/.style={nodo, fill=red!10},
+  fo/.style={nodo, fill=green!12},
+  am/.style={nodo, fill=orange!12},
+  op/.style={nodo, fill=blue!8},
+  as/.style={nodo, fill=azulsed!12, draw=azulsed, very thick, text width=4.2cm},
+  fl/.style={-{Stealth[length=2mm]}, color=black!60}
+]
+\node[dm] (d1) at (0,7.0) {D1/D4 Facturación observada y medidores obsoletos};
+\node[dm] (d3) at (0,5.6) {D3 Avisos de cortes omitidos};
+\node[dm] (d2) at (0,4.2) {D2 Incumplimiento de metas};
+\node[dm] (d5) at (0,2.8) {D5 Agua no facturada $>$30\,\%};
+\node[am] (a2) at (0,1.4) {D6/A2 Continuidad crítica y eventos climáticos};
+\node[fo] (f1) at (0,0) {F1/O2 Oficina Virtual};
+\node[fo] (f2) at (0,-1.4) {F2/O1 Inversiones y diagnóstico público};
+
+\node[as] (s1) at (7.8,7.0) {1. Micromedición y facturación};
+\node[as] (s2) at (7.8,5.6) {2. Comunicación y registro de interrupciones};
+\node[as] (s3) at (7.8,4.2) {3. Cumplimiento de metas y régimen sancionador};
+\node[as] (s4) at (7.8,2.8) {4. Reducción de agua no facturada};
+\node[as] (s5) at (7.8,1.4) {5. Continuidad ante eventos climáticos};
+\node[as] (s6) at (7.8,0) {6. Canales digitales};
+\node[as] (s7) at (7.8,-1.4) {7. Priorización de inversiones};
+
+\draw[fl] (d1) -- (s1);
+\draw[fl] (d3) -- (s2);
+\draw[fl] (d2) -- (s3);
+\draw[fl] (d5) -- (s4);
+\draw[fl] (a2) -- (s5);
+\draw[fl] (f1) -- (s6);
+\draw[fl] (f2) -- (s7);
+\node[font=\small\bfseries] at (0,8.2) {Hallazgos del FODA};
+\node[font=\small\bfseries] at (7.8,8.2) {Asuntos estratégicos};
+\end{tikzpicture}

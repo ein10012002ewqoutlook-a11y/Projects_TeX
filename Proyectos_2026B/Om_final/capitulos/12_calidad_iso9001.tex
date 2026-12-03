@@ -1,0 +1,178 @@
+\section{Calidad de software e ISO 9001}
+\label{sec:iso}
+
+Este capítulo propone cómo estandarizar y asegurar la calidad del proceso de atención de reclamos y del software que lo automatiza. Se toma como referencia la norma ISO 9001:2015 para el sistema de gestión de la calidad \cite{iso9001} y el modelo de calidad del producto software de ISO/IEC 25010 \cite{iso25010}. Se trata de una propuesta de diseño y no de una certificación.
+
+\subsection{Alcance y enfoque}
+
+El alcance abarca el proceso de atención de reclamos por facturación y el robot y los formularios que lo apoyan. El enfoque sigue los principios de la norma: orientación al cliente, enfoque a procesos, mejora continua, toma de decisiones basada en evidencia y gestión de riesgos. La Tabla~\ref{tab:isoclausulas} relaciona los requisitos de ISO 9001 con lo propuesto en este informe.
+
+\begin{table}[H]
+\centering
+\caption{Relación entre los requisitos de ISO 9001:2015 y el proyecto}
+\label{tab:isoclausulas}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.2cm}p{3.6cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Cláusula} & \cabecera{Requisito} & \cabecera{Aplicación en el proyecto} \\
+\midrule
+4 & Contexto de la organización & Diagnóstico: PESTEL, FODA y asuntos estratégicos (capítulos 6 y 7). \\
+\filacolor 5 & Liderazgo & Compromiso de la gerencia con las metas del BSC y asignación de responsables en la matriz RACI. \\
+6 & Planificación & Objetivos del BSC, indicadores y metas (capítulos 8 y 9) y matriz de riesgos (Tabla~\ref{tab:riesgos}). \\
+\filacolor 7 & Apoyo & Capacitación del personal, documentación del proceso y recursos tecnológicos. \\
+8 & Operación & Proceso de reclamos rediseñado (TO-BE) con sus puntos de control y automatización. \\
+\filacolor 9 & Evaluación del desempeño & Medición con los KPI y revisión periódica del avance. \\
+10 & Mejora & Ciclo PDCA y plan de mejora continua (hoja de ruta). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Procesos a estandarizar}
+
+\begin{table}[H]
+\centering
+\caption{Procesos a estandarizar y documento asociado}
+\label{tab:isoprocesos}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{4.6cm}Y p{3.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Proceso} & \cabecera{Razón} & \cabecera{Documento} \\
+\midrule
+Atención de reclamos por facturación & Es el proceso crítico y está sujeto a plazos regulatorios; hoy se ejecuta con documentos físicos y sin seguimiento uniforme. & Procedimiento y formatos \\
+\filacolor Notificación y registro de interrupciones & Su incumplimiento fue sancionado; requiere un método común y evidencia del aviso. & Procedimiento \\
+Gestión de cambios del robot y los formularios & Evita que un cambio detenga el proceso o altere resultados. & Instructivo de gestión de cambios \\
+\filacolor Medición de la satisfacción del usuario & Alimenta el indicador C1.01 con un método homogéneo. & Instructivo y formato de encuesta \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Documentación propuesta}
+
+La Tabla~\ref{tab:isodocs} presenta los documentos del sistema. La codificación es una propuesta del equipo.
+
+\begin{table}[H]
+\centering
+\caption{Documentos y registros propuestos}
+\label{tab:isodocs}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{2.3cm}p{4.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Código} & \cabecera{Documento o registro} & \cabecera{Descripción} \\
+\midrule
+PR-ATC-01 & Procedimiento de atención de reclamos por facturación & Describe el modelo TO-BE: etapas, responsables, plazos y controles. \\
+\filacolor F-ATC-01 & Formato de registro del reclamo & Corresponde al formulario de registro del prototipo. \\
+F-ATC-02 & Formato de análisis del caso & Corresponde al formulario de análisis, con la decisión sobre la inspección. \\
+\filacolor F-ATC-03 & Informe técnico de inspección & Corresponde al formulario de informe técnico. \\
+F-ATC-04 & Notificación al usuario & Texto estándar de la comunicación de la resolución. \\
+\filacolor R-ATC-01 & Bitácora de ejecución del robot & Registro de cada validación y notificación realizada. \\
+IN-TI-01 & Instructivo de gestión de cambios & Pasos para modificar, probar y desplegar el robot y los formularios. \\
+\filacolor IN-ATC-02 & Instructivo de encuesta de satisfacción & Método, muestra y periodicidad de la medición. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Puntos de control del proceso}
+
+\begin{table}[H]
+\centering
+\caption{Puntos de control del proceso TO-BE}
+\label{tab:iso-controles}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.0cm}p{3.6cm}p{4.6cm}p{2.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Punto del proceso} & \cabecera{Control} & \cabecera{Responsable} & \cabecera{Evidencia} \\
+\midrule
+PC1 & Presentar reclamo & Datos mínimos obligatorios en el formulario (nombre, DNI, suministro, periodo y motivo). & Atención al Cliente & Formulario F-ATC-01 \\
+\filacolor PC2 & Validación automática & Validación del DNI, del suministro y del periodo contra el padrón. & TI & Variable de validación y bitácora \\
+PC3 & Análisis del caso & Decisión documentada con observaciones y justificación sobre la inspección. & Gestión Comercial & Formulario F-ATC-02 \\
+\filacolor PC4 & Informe técnico & Estado del medidor, lectura y conclusión obligatorios. & Área Técnica & Formulario F-ATC-03 \\
+PC5 & Control de plazo & Cálculo del estado del plazo (en plazo, por vencer o vencido) y alerta. & TI & Bitácora R-ATC-01 \\
+\filacolor PC6 & Notificación & Registro de cada notificación enviada. & Servicio al Cliente & Archivo de notificación \\
+PC7 & Revisión del desempeño & Revisión periódica de los KPI y acciones correctivas. & Jefatura de Servicio al Cliente & Tablero del BSC \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Gestión de riesgos}
+
+La Tabla~\ref{tab:riesgos} identifica los riesgos principales del proceso automatizado, los valora y propone su tratamiento, en línea con el pensamiento basado en riesgos de la norma.
+
+\begin{table}[H]
+\centering
+\caption{Matriz de riesgos del proceso automatizado}
+\label{tab:riesgos}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{0.8cm}p{4.2cm}ccc c Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Riesgo} & \cabecera{Prob.} & \cabecera{Imp.} & \cabecera{Valor} & \cabecera{Nivel} & \cabecera{Tratamiento} \\
+\midrule
+R1 & Incumplir el plazo de respuesta de un reclamo & 4 & 5 & 20 & \cellcolor{red!25}Alto & Alertas de plazo del robot y revisión semanal de reclamos por vencer. \\
+\filacolor R2 & Datos incorrectos o desactualizados en el padrón o el historial & 3 & 4 & 12 & \cellcolor{yellow!40}Medio & Validación automática y actualización periódica de la fuente. \\
+R3 & Falla o detención del robot & 3 & 4 & 12 & \cellcolor{yellow!40}Medio & Supervisión de la bitácora, reintentos y procedimiento manual de contingencia. \\
+\filacolor R4 & Cambio en los sistemas de origen sin actualizar el robot & 2 & 4 & 8 & \cellcolor{yellow!40}Medio & Gestión de cambios con pruebas de regresión antes de cada despliegue. \\
+R5 & Exposición de datos personales (DNI, suministro) & 2 & 5 & 10 & \cellcolor{yellow!40}Medio & Accesos mínimos, credenciales propias del robot y registro de actividad. \\
+\filacolor R6 & Resistencia al cambio del personal & 3 & 3 & 9 & \cellcolor{yellow!40}Medio & Capacitación y participación del personal en el rediseño del proceso. \\
+R7 & Notificación no entregada al usuario & 3 & 3 & 9 & \cellcolor{yellow!40}Medio & Registro de cada envío y revisión de notificaciones fallidas. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\noindent\textit{Probabilidad (Prob.) e impacto (Imp.) en escala de 1 a 5, valores asignados por el equipo. Valor = Prob. $\times$ Imp.; nivel Alto si el valor es 15 o más, Medio de 8 a 14 y Bajo menor de 8.}
+
+\subsection{Calidad del software}
+
+\paragraph{Ciclo de vida.} El robot y los formularios siguen un ciclo sencillo: levantamiento de requisitos, diseño, desarrollo, pruebas, despliegue y mantenimiento. Los cambios se gestionan con control de versiones y se aprueban antes de su despliegue.
+
+\paragraph{Modelo de calidad.} La Tabla~\ref{tab:iso25010} aplica las características de ISO/IEC 25010 \cite{iso25010} al robot.
+
+\begin{table}[H]
+\centering
+\caption{Características de calidad del software aplicadas al robot}
+\label{tab:iso25010}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Característica} & \cabecera{Cómo se aborda} \\
+\midrule
+Adecuación funcional & El robot cubre las reglas de validación, consolidación, plazos y notificación, y se verifica con los casos de prueba. \\
+\filacolor Fiabilidad & El robot completa su tarea aun con datos inválidos y reintenta ante fallos de conexión. \\
+Seguridad & Credenciales propias y datos personales limitados al mínimo necesario. \\
+\filacolor Mantenibilidad & Parámetros configurables fuera del código y lógica separada en funciones. \\
+Usabilidad & Los resultados del robot se presentan en el formulario de análisis de forma legible. \\
+\filacolor Eficiencia de desempeño & Procesa cada caso en segundos, frente a los minutos del trabajo manual. \\
+Portabilidad & Corre en Windows, macOS o Linux con Python 3. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Pruebas y trazabilidad.} La Tabla~\ref{tab:traza-req} vincula cada requisito del robot con los casos de prueba del capítulo~\ref{sec:rpa} (Tabla~\ref{tab:rpapruebas}).
+
+\begin{table}[H]
+\centering
+\caption{Trazabilidad entre requisitos y casos de prueba}
+\label{tab:traza-req}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.0cm}Y p{3.0cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Requisito} & \cabecera{Casos de prueba} \\
+\midrule
+RQ1 & Validar que el DNI tenga 8 dígitos. & T5 \\
+\filacolor RQ2 & Verificar que el suministro exista en el padrón. & T6 \\
+RQ3 & Calcular la variación del consumo y asignar la alerta. & T1, T2, T3, T4 \\
+\filacolor RQ4 & Sugerir la inspección según la alerta, el motivo y el estado del medidor. & T1, T2, T3, T4 \\
+RQ5 & Calcular el estado del plazo. & T7, T8, T9 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Criterios de aceptación.} El robot se acepta cuando todos los casos de prueba producen el resultado esperado, el proceso se ejecuta de principio a fin en el prototipo y no queda ninguna instancia detenida en una tarea automática.
+
+\subsection{Relación con el BSC}
+
+El sistema de calidad se orienta a los indicadores del BSC: la estandarización y los puntos de control apoyan P1.02 (reclamos dentro del plazo) y C1.01 (satisfacción), y la gestión de riesgos protege el cumplimiento regulatorio que busca reducir multas y medidas correctivas.

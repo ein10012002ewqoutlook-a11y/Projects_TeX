@@ -1,0 +1,141 @@
+\section{Indicadores de gestión (KPI), metas y medición}
+\label{sec:kpi}
+
+Este capítulo define los indicadores de las cinco estrategias seleccionadas, sus metas y un primer ciclo de medición.
+
+\subsection{Nota sobre los datos}
+
+Los valores de este capítulo son \textbf{simulados} con fines académicos. Solo dos líneas base tienen respaldo documental y se marcan con (*): el 37\,\% de micromedidores obsoletos y un nivel de agua no facturada superior al 30\,\% \cite{tarifario}; para este último se adoptó el valor de 32\,\% dentro de ese rango. Las demás líneas base, las metas y las mediciones se marcan como (sim.). En un proyecto real, estos valores se reemplazarían por datos de los sistemas de SEDAPAR.
+
+\subsection{Matriz de indicadores}
+
+Cada estrategia se mide con dos indicadores: uno de resultado y otro de cumplimiento (Tabla~\ref{tab:matrizkpi}). El código sigue la convención del objetivo más un número correlativo.
+
+\begin{table}[H]
+\centering
+\caption{Matriz de indicadores}
+\label{tab:matrizkpi}
+\scriptsize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.95cm}p{0.8cm}p{3.2cm}Y p{2.3cm} p{1.5cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Obj.} & \cabecera{Indicador} & \cabecera{Fórmula} & \cabecera{Inductor} & \cabecera{Frecuencia} \\
+\midrule
+P1.01 & P1 & Tiempo promedio de resolución de reclamos & Suma de días hábiles de resolución / N.º de reclamos resueltos & Jefatura de Servicio al Cliente & Mensual \\
+\filacolor P1.02 & P1 & Reclamos resueltos dentro del plazo normativo & Reclamos resueltos en plazo / Reclamos resueltos $\times$ 100 & Jefatura de Servicio al Cliente & Mensual \\
+P2.01 & P2 & Cortes programados notificados con anticipación & Cortes programados avisados a tiempo / Cortes programados $\times$ 100 & Operaciones y Comunicaciones & Mensual \\
+\filacolor P2.02 & P2 & Interrupciones registradas en plazo en el sistema de SUNASS & Interrupciones registradas en plazo / Interrupciones ocurridas $\times$ 100 & Operaciones y TI & Mensual \\
+P3.01 & P3 & Micromedidores obsoletos & Micromedidores obsoletos / Micromedidores instalados $\times$ 100 & Gestión Comercial & Semestral \\
+\filacolor P3.02 & P3 & Agua no facturada & (Agua producida $-$ agua facturada) / Agua producida $\times$ 100 & Operaciones y Gestión Comercial & Trimestral \\
+C1.01 & C1 & Índice de satisfacción del usuario & Promedio de calificaciones de la encuesta de satisfacción & Jefatura de Servicio al Cliente & Trimestral \\
+\filacolor C1.02 & C1 & Reclamos por cada 1\,000 conexiones al mes & N.º de reclamos del mes / (Conexiones / 1\,000) & Jefatura de Servicio al Cliente & Mensual \\
+C2.01 & C2 & Solicitudes recibidas por canales digitales & Solicitudes por canal digital / Solicitudes totales $\times$ 100 & Servicio al Cliente y TI & Mensual \\
+\filacolor C2.02 & C2 & Usuarios activos mensuales de la Oficina Virtual & Usuarios con ingreso en el mes a la Oficina Virtual (miles) & TI & Mensual \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Metas y semáforo}
+
+Las metas se plantean a 12 y 24 meses. La flecha indica si el indicador mejora al subir ($\uparrow$) o al bajar ($\downarrow$). El avance se calcula como la fracción del camino recorrido entre la línea base y la meta a 12 meses:
+\[
+\text{Avance} = \frac{\text{Valor medido} - \text{Línea base}}{\text{Meta a 12 meses} - \text{Línea base}} \times 100.
+\]
+El semáforo se asigna así: \textbf{verde} si el avance es de 90\,\% o más, \textbf{amarillo} si está entre 50\,\% y 90\,\%, y \textbf{rojo} si es menor de 50\,\%.
+
+\begin{table}[H]
+\centering
+\caption{Línea base y metas de los indicadores}
+\label{tab:metas}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.2cm}Y c p{2.6cm} p{2.4cm} p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Unidad} & \cabecera{Mejora} & \cabecera{Línea base} & \cabecera{Meta 12 meses} & \cabecera{Meta 24 meses} \\
+\midrule
+P1.01 & días hábiles & $\downarrow$ & 14 (sim.) & 10 & 7 \\
+\filacolor P1.02 & \% & $\uparrow$ & 72 (sim.) & 85 & 95 \\
+P2.01 & \% & $\uparrow$ & 60 (sim.) & 85 & 95 \\
+\filacolor P2.02 & \% & $\uparrow$ & 70 (sim.) & 90 & 98 \\
+P3.01 & \% & $\downarrow$ & 37 (*) & 30 & 22 \\
+\filacolor P3.02 & \% & $\downarrow$ & 32 (*) & 30 & 27 \\
+C1.01 & escala 1--5 & $\uparrow$ & 3,1 (sim.) & 3,6 & 4 \\
+\filacolor C1.02 & reclamos & $\downarrow$ & 18 (sim.) & 14 & 11 \\
+C2.01 & \% & $\uparrow$ & 15 (sim.) & 30 & 45 \\
+\filacolor C2.02 & miles & $\uparrow$ & 20 (sim.) & 35 & 50 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\noindent\textit{(*) Dato con respaldo documental. (sim.) Valor simulado.}
+
+\subsection{Medición del primer año (simulada)}
+
+La Tabla~\ref{tab:medicion} presenta los resultados simulados a los 6 y 12 meses de aplicar las estrategias, y la Figura~\ref{fig:avance} resume el avance por indicador.
+
+\begin{table}[H]
+\centering
+\caption{Resultados simulados de la medición y semáforo a los 12 meses}
+\label{tab:medicion}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.3cm}YYYYYY}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Línea base} & \cabecera{Mes 6} & \cabecera{Mes 12} & \cabecera{Meta 12 m} & \cabecera{Avance} & \cabecera{Semáforo} \\
+\midrule
+P1.01 & 14 & 12 & 10,5 & 10 & 88\,\% & \cellcolor{yellow!55}Amarillo \\
+\filacolor P1.02 & 72 & 78 & 84 & 85 & 92\,\% & \cellcolor{green!35}Verde \\
+P2.01 & 60 & 70 & 82 & 85 & 88\,\% & \cellcolor{yellow!55}Amarillo \\
+\filacolor P2.02 & 70 & 80 & 91 & 90 & 105\,\% & \cellcolor{green!35}Verde \\
+P3.01 & 37 & 35 & 32,5 & 30 & 64\,\% & \cellcolor{yellow!55}Amarillo \\
+\filacolor P3.02 & 32 & 31,5 & 30,8 & 30 & 60\,\% & \cellcolor{yellow!55}Amarillo \\
+C1.01 & 3,1 & 3,3 & 3,5 & 3,6 & 80\,\% & \cellcolor{yellow!55}Amarillo \\
+\filacolor C1.02 & 18 & 16,5 & 14,5 & 14 & 88\,\% & \cellcolor{yellow!55}Amarillo \\
+C2.01 & 15 & 22 & 31 & 30 & 107\,\% & \cellcolor{green!35}Verde \\
+\filacolor C2.02 & 20 & 27 & 36 & 35 & 107\,\% & \cellcolor{green!35}Verde \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\input{figuras/avance_kpi}
+\caption{Avance simulado de cada indicador respecto de su meta a 12 meses. Verde: 90\,\% o más; amarillo: entre 50\,\% y 90\,\%.}
+\label{fig:avance}
+\end{figure}
+
+La Figura~\ref{fig:evolucion} muestra la evolución mensual simulada de dos indicadores: uno de la perspectiva de procesos (P1.02) y otro de la perspectiva de clientes (C2.01), frente a sus metas a 12 meses.
+
+\begin{figure}[H]
+\centering
+\input{figuras/evolucion_kpi}
+\caption{Evolución mensual simulada de P1.02 y C2.01.}
+\label{fig:evolucion}
+\end{figure}
+
+\paragraph{Lectura de los resultados.} En el escenario simulado, los indicadores de cumplimiento de plazos de reclamos (P1.02), de registro de interrupciones (P2.02) y de canales digitales (C2.01 y C2.02) alcanzan la meta del primer año, mientras que los de micromedición y agua no facturada (P3.01 y P3.02) avanzan más despacio, lo que es coherente con el carácter de inversión y de plazo largo de la renovación de medidores. Los indicadores en amarillo requieren acciones de refuerzo antes de la siguiente medición.
+
+\subsection{Iniciativas por estrategia}
+
+Las iniciativas concretan cada estrategia y se desarrollarán en el cronograma (diagrama de Gantt) y en la matriz RACI del plan de mejora.
+
+\begin{table}[H]
+\centering
+\caption{Iniciativas asociadas a cada estrategia}
+\label{tab:iniciativas}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.8cm}Y p{3.0cm} p{1.6cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Estr.} & \cabecera{Iniciativa} & \cabecera{Responsable} & \cabecera{Indicador} \\
+\midrule
+E1 & Rediseñar y estandarizar el proceso de reclamos con registro único y seguimiento de plazos. & Jefatura de Servicio al Cliente & P1.01, P1.02 \\
+\filacolor E1 & Automatizar con RPA el registro de reclamos y las alertas de vencimiento de plazos. & TI & P1.02 \\
+E2 & Implementar notificaciones automáticas de cortes por canales digitales. & Operaciones y Comunicaciones & P2.01 \\
+\filacolor E2 & Registrar las interrupciones en el sistema de SUNASS dentro del plazo, con control diario. & Operaciones y TI & P2.02 \\
+E3 & Renovar progresivamente los micromedidores obsoletos, priorizando zonas críticas. & Gestión Comercial & P3.01 \\
+\filacolor E3 & Detectar fugas y revisar la sectorización para reducir el agua no facturada. & Operaciones & P3.02 \\
+E4 & Medir la satisfacción con encuestas trimestrales y retroalimentar al personal. & Jefatura de Servicio al Cliente & C1.01, C1.02 \\
+\filacolor E5 & Promover la Oficina Virtual entre los usuarios y simplificar sus trámites en línea. & Servicio al Cliente y TI & C2.01, C2.02 \\
+\bottomrule
+\end{tabularx}
+\end{table}

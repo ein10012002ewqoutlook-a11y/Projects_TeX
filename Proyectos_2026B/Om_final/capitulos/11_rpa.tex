@@ -1,0 +1,252 @@
+\providecommand{\evidencia}[3]{%
+  \begin{figure}[H]\centering
+  \IfFileExists{evidencias/#1}{\includegraphics[width=0.88\textwidth]{evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
+  \caption{#2}\label{#3}
+  \end{figure}}
+
+\section{Automatización de procesos (RPA)}
+\label{sec:rpa}
+
+La automatización robótica de procesos (RPA) consiste en delegar a un robot de software las tareas repetitivas y basadas en reglas que hoy realizan las personas. En este proyecto se aplica al proceso crítico de atención de reclamos por facturación (capítulo~\ref{sec:bpm}): las tareas automáticas del modelo TO-BE se implementaron en un robot que se conecta al motor de procesos.
+
+\paragraph{Nota sobre los datos.} El historial de consumo, los titulares, los medidores, el volumen de reclamos y los costos de este capítulo son \textbf{simulados} con fines académicos y se marcan como tales. El plazo de respuesta de 15 días hábiles es un supuesto del proyecto, no un dato oficial.
+
+\subsection{Criterios y actividades automatizables}
+
+Una actividad es buena candidata a automatizarse cuando es repetitiva, se rige por reglas explícitas, usa datos estructurados, tiene un volumen alto y pocas excepciones, y se realiza en un entorno digital. La Tabla~\ref{tab:evalrpa} evalúa las actividades del modelo TO-BE.
+
+\begin{table}[H]
+\centering
+\caption{Evaluación de las actividades del TO-BE para su automatización}
+\label{tab:evalrpa}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabularx}{\textwidth}{p{3.2cm} c c c c Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Actividad} & \cabecera{Repetitiva} & \cabecera{Con reglas} & \cabecera{Datos estruct.} & \cabecera{Decisión} & \cabecera{Fundamento} \\
+\midrule
+Presentar reclamo & Sí & No & Sí & No & Es una acción del usuario. \\
+\filacolor Asistir y registrar en sistema único & Sí & Sí & Sí & Parcial & La captura va en formulario; la validación sí es automática. \\
+Validar datos y consolidar historial & Sí & Sí & Sí & \textbf{Sí} & Reglas de validación y consulta de un historial estructurado. \\
+\filacolor Analizar caso & No & No & Parcial & No & Requiere juicio experto. \\
+Inspeccionar el predio & No & No & No & No & Trabajo de campo. \\
+\filacolor Registrar informe técnico & Sí & Parcial & Sí & No & Lo hace el técnico en un formulario digital. \\
+Elaborar y emitir resolución & Sí & Parcial & Sí & Parcial & Plantilla; la decisión es humana. \\
+\filacolor Notificar y controlar plazos & Sí & Sí & Sí & \textbf{Sí} & Cálculo de plazos y envío con reglas fijas. \\
+Registrar interrupciones en el sistema de SUNASS & Sí & Sí & Sí & Sí (fase futura) & Se incluye en la hoja de ruta (iniciativa INI4). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Se automatizan dos actividades, que corresponden a las mejoras M2, M3 y M6 de la Tabla~\ref{tab:mejoras}. No se automatizan el análisis ni la inspección porque dependen del criterio profesional, y el robot se limita a prepararles la información.
+
+\subsection{Diseño de los robots}
+
+\paragraph{Robot 1: validación y consolidación del historial.} La Tabla~\ref{tab:robot1} resume su diseño.
+
+\begin{table}[H]
+\centering
+\caption{Ficha del robot de validación y consolidación}
+\label{tab:robot1}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.2cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} \\
+\midrule
+Tipo de trabajo & \texttt{validar-historial} \\
+\filacolor Disparador & Termina la tarea «Presentar reclamo». \\
+Entradas & \texttt{nombre}, \texttt{dni}, \texttt{suministro}, \texttt{periodo}, \texttt{motivo}. \\
+\filacolor Pasos & (1) Valida que el DNI tenga 8 dígitos. (2) Normaliza el periodo (acepta 10/2026, 2026-10 u octubre 2026). (3) Busca el suministro en el padrón. (4) Calcula el consumo promedio de los seis periodos previos al reclamado y su variación. (5) Asigna la alerta de consumo. (6) Sugiere o no una inspección. (7) Arma un resumen del historial. (8) Calcula la fecha límite de respuesta. \\
+Reglas & Alerta ALTO si el consumo supera al promedio en 50\,\% o más; BAJO si queda 40\,\% o más por debajo; la inspección se sugiere si hay alerta ALTO con motivo de medidor, fuga o lectura, o si el medidor está obsoleto o defectuoso. \\
+\filacolor Salidas & \texttt{datosValidos}, \texttt{mensajeValidacion}, \texttt{titular}, \texttt{consumoPeriodo}, \texttt{consumoPromedio}, \texttt{variacionPct}, \texttt{alertaConsumo}, \texttt{sugerenciaInspeccion}, \texttt{resumenHistorial}, \texttt{fechaRegistro}, \texttt{fechaLimite}. \\
+Excepciones & Si los datos no son válidos, el robot no detiene el proceso: deja el motivo en \texttt{mensajeValidacion} y la persona decide. \\
+\filacolor Indicadores & P1.01, P1.02. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Robot 2: notificación y control de plazos.} La Tabla~\ref{tab:robot2} resume su diseño.
+
+\begin{table}[H]
+\centering
+\caption{Ficha del robot de notificación y control de plazos}
+\label{tab:robot2}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.2cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} \\
+\midrule
+Tipo de trabajo & \texttt{notificar-plazos} \\
+\filacolor Disparador & Se emite la resolución (fin de «Elaborar y emitir resolución»). \\
+Entradas & \texttt{nombre}, \texttt{suministro}, \texttt{requiereInspeccion}, \texttt{fechaRegistro}, \texttt{fechaLimite}. \\
+\filacolor Pasos & (1) Calcula los días hábiles transcurridos y restantes. (2) Asigna el estado del plazo: EN PLAZO, POR VENCER (tres días hábiles o menos) o VENCIDO. (3) Redacta la notificación. (4) La guarda como archivo y la registra en una bitácora. (5) Emite una alerta si el plazo está vencido. \\
+Salidas & \texttt{notificado}, \texttt{canalNotificacion}, \texttt{fechaNotificacion}, \texttt{estadoPlazo}, \texttt{diasHabilesTranscurridos}, \texttt{diasHabilesRestantes}, \texttt{archivoNotificacion}. \\
+\filacolor Excepciones & Si faltan las fechas, calcula el plazo desde la fecha actual. \\
+Indicadores & P1.02, C1.01, C1.02. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Arquitectura}
+
+La Figura~\ref{fig:rpaarq} muestra la arquitectura. Camunda 8 orquesta el proceso y asigna las tareas con formulario al personal mediante Tasklist; cuando el flujo llega a una tarea de servicio, deja un trabajo pendiente que el robot toma a través de la API REST, ejecuta y devuelve con sus resultados. El robot consulta el historial de consumo y deja su bitácora de notificaciones.
+
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{%
+\input{figuras/rpa_arquitectura}}
+\caption{Arquitectura del prototipo de automatización (elaboración propia).}
+\label{fig:rpaarq}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Componentes de la arquitectura}
+\label{tab:rpacomp}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Componente} & \cabecera{Función} \\
+\midrule
+Camunda 8 & Ejecuta el modelo BPMN, asigna tareas y conserva las variables y el historial de cada instancia. \\
+\filacolor Tasklist y Operate & Tasklist presenta los formularios al personal; Operate permite supervisar las instancias. \\
+Robot de software & Programa en Python que atiende los tipos de trabajo \texttt{validar-historial} y \texttt{notificar-plazos}. \\
+\filacolor Historial de consumo & Archivo con datos simulados de cinco suministros; en producción sería el sistema comercial. \\
+Notificaciones y bitácora & Archivo de texto por notificación y registro de cada ejecución. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Prototipo y pruebas}
+
+El robot se implementó en Python 3 con la librería \texttt{requests} y se conecta a la API REST de Camunda 8. Sus parámetros se pueden configurar sin cambiar el código, como se muestra en la Tabla~\ref{tab:rpaparam}.
+
+\begin{table}[H]
+\centering
+\caption{Parámetros configurables del robot}
+\label{tab:rpaparam}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{4.4cm}p{3.0cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Parámetro} & \cabecera{Valor} & \cabecera{Observación} \\
+\midrule
+Plazo de respuesta & 15 días hábiles & Supuesto del proyecto; no considera feriados. \\
+\filacolor Umbral de consumo ALTO & $+50$\,\% & Sobre el promedio de seis periodos. \\
+Umbral de consumo BAJO & $-40$\,\% & Bajo el promedio de seis periodos. \\
+\filacolor Aviso de plazo por vencer & 3 días hábiles & Umbral para el estado POR VENCER. \\
+Dirección y credenciales de Camunda & Variables de entorno & Por defecto, entorno local. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La Tabla~\ref{tab:rpapruebas} presenta los casos de prueba y los resultados de la lógica del robot con los datos simulados.
+
+\begin{table}[H]
+\centering
+\caption{Casos de prueba del robot (datos simulados)}
+\label{tab:rpapruebas}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{0.9cm}p{5.0cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Caso} & \cabecera{Entrada} & \cabecera{Resultado obtenido} \\
+\midrule
+T1 & 1000002 / 10/2026 / medidor & Consumo 41 m\textsuperscript{3}; promedio 17,2; +139\,\%; alerta ALTO; sugiere inspección \\
+\filacolor T2 & 1000003 / 10/2026 / lectura & Consumo 64 m\textsuperscript{3}; promedio 41,3; +55\,\%; alerta ALTO; sugiere inspección \\
+T3 & 1000004 / 10/2026 / lectura & Consumo 6 m\textsuperscript{3}; promedio 13,8; $-$57\,\%; alerta BAJO; medidor defectuoso: sugiere inspección \\
+\filacolor T4 & 1000001 / 10/2026 / lectura & Consumo 16 m\textsuperscript{3}; promedio 18,0; $-$11\,\%; alerta NORMAL; no sugiere inspección \\
+T5 & DNI de 7 dígitos & Datos no válidos: «DNI inválido (debe tener 8 dígitos)»; el historial se consolida igual \\
+\filacolor T6 & Suministro 9999999 & Datos no válidos: suministro no encontrado; sin alerta; el proceso continúa \\
+T7 & Plazo con 10 días hábiles restantes & Estado EN PLAZO \\
+\filacolor T8 & Plazo con 2 días hábiles restantes & Estado POR VENCER \\
+T9 & Plazo vencido hace 3 días hábiles & Estado VENCIDO; se registra una alerta \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\evidencia{evid_robot_terminal.png}{Consola del robot atendiendo los trabajos del proceso.}{fig:evrobot}
+\evidencia{evid_notificacion.png}{Notificación simulada generada por el robot.}{fig:evnotif}
+
+\subsection{Beneficios cuantificables}
+
+La reducción de tiempos del proceso (Tabla~\ref{tab:tiempos}) pasa de 13,9 a 7,2 días hábiles. Para estimar el ahorro de esfuerzo del personal se plantea el modelo de la Tabla~\ref{tab:rpabenef}, cuyos valores de partida son supuestos simulados.
+
+\begin{table}[H]
+\centering
+\caption{Estimación de beneficios de la automatización (supuestos simulados)}
+\label{tab:rpabenef}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{6.6cm}p{2.8cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Concepto} & \cabecera{Valor} & \cabecera{Detalle} \\
+\midrule
+Reclamos por facturación al mes & 600 & Supuesto \\
+\filacolor Consolidar historial: manual / con robot (min por reclamo) & 30 / 1 & Con robot solo hay supervisión \\
+Notificar al usuario: manual / con robot (min) & 15 / 1 & Con robot solo hay supervisión \\
+\filacolor Controlar plazos: manual / con robot (min) & 10 / 0 & El robot lo hace sin intervención \\
+Ahorro por reclamo (min) & 53 & (30-1)+(15-1)+(10-0) \\
+\filacolor Horas ahorradas al mes & 530 & 600 reclamos $\times$ 53 min / 60 \\
+Costo por hora del personal (S/) & 15 & Supuesto \\
+\filacolor Ahorro mensual bruto (S/) & 7\,950 & 530 h $\times$ S/ 15 \\
+Mantenimiento mensual del robot (S/) & 2\,000 & Supuesto \\
+\filacolor Ahorro mensual neto (S/) & 5\,950 & Ahorro bruto menos mantenimiento \\
+Inversión inicial (S/) & 30\,000 & Desarrollo e integración; supuesto \\
+\filacolor Recuperación de la inversión & 5,0 meses & Inversión / ahorro mensual neto \\
+Resultado neto del primer año (S/) & 41\,400 & 12 meses de ahorro neto menos la inversión \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Además de la reducción de esfuerzo, el robot contribuye a los indicadores del BSC: acorta el tiempo de resolución (P1.01), asegura el control de plazos (P1.02), da respuestas más oportunas al usuario (C1.01) y evita reclamos repetidos por falta de información (C1.02).
+
+\subsection{Riesgos y controles}
+
+\begin{table}[H]
+\centering
+\caption{Riesgos de la automatización y sus controles}
+\label{tab:rpariesgos}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{4.0cm}Y p{3.6cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Riesgo} & \cabecera{Control propuesto} & \cabecera{Responsable} \\
+\midrule
+Falla o detención del robot & Supervisión de la bitácora y reintentos automáticos de la tarea; alerta al responsable de TI. & TI \\
+\filacolor Datos personales expuestos (DNI, suministro) & Acceso restringido, credenciales propias del robot y registro solo de lo necesario. & TI \\
+Datos erróneos en el historial & El robot marca la inconsistencia y la persona decide; actualización periódica de la fuente. & Gestión Comercial \\
+\filacolor Cambios en los sistemas de origen & Pruebas de regresión con los casos de la Tabla~\ref{tab:rpapruebas} antes de cada cambio. & TI \\
+Notificación no entregada & Registro de cada envío y revisión de las notificaciones fallidas. & Servicio al Cliente \\
+\filacolor Dependencia excesiva del robot & Procedimiento manual de contingencia documentado. & Jefatura de Servicio al Cliente \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Requisitos de hardware y software}
+
+Los requisitos de modelado están en la Tabla~\ref{tab:reqmodelado} y los de operación del proceso en la Tabla~\ref{tab:reqoperacion}. Para el robot se recomienda lo de la Tabla~\ref{tab:reqrobot}, como planteamiento preliminar que debe verificarse con la documentación de cada producto.
+
+\begin{table}[H]
+\centering
+\caption{Requisitos preliminares del robot}
+\label{tab:reqrobot}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Tipo} & \cabecera{Requisito recomendado} \\
+\midrule
+Software & Python 3, librería \texttt{requests}, acceso a la API REST de Camunda 8. \\
+\filacolor Sistema operativo & Windows, macOS o Linux. \\
+Hardware & Computador o máquina virtual de dos núcleos o más y 4\,GB de RAM. \\
+\filacolor Red & Conexión con el servidor de Camunda y con las fuentes de datos. \\
+Seguridad & Usuario de servicio con permisos mínimos y registro de actividad. \\
+\bottomrule
+\end{tabularx}
+\end{table}

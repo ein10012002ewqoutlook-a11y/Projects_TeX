@@ -1,0 +1,21 @@
+\begin{tikzpicture}[
+  caja/.style={draw, rounded corners=3pt, align=center, font=\scriptsize, text width=3.8cm, minimum height=1.5cm, fill=white},
+  efecto/.style={caja, fill=unsared!10, draw=unsared},
+  central/.style={caja, fill=azulsed, text=white, very thick, text width=8.0cm, minimum height=1.3cm, font=\small\bfseries},
+  causa/.style={caja, fill=azulsed!10, draw=azulsed},
+  flecha/.style={-{Stealth[length=2.2mm]}, thick, color=black!65}
+]
+\node[efecto] (e1) at (-4.8,4.6) {Multas y procesos sancionadores de SUNASS};
+\node[efecto] (e2) at (0,4.6) {Medidas correctivas obligatorias por incumplimientos};
+\node[efecto] (e3) at (4.8,4.6) {Usuarios sin aviso oportuno de cortes de agua};
+\node[central] (c) at (0,2.3) {Incumplimiento de obligaciones regulatorias en facturación, atención y comunicación al usuario};
+\node[causa] (c1) at (-4.8,0) {Medición y facturación deficientes (37\,\% de micromedidores obsoletos; agua no facturada $>$30\,\%)};
+\node[causa] (c2) at (0,0) {Cortes de agua no notificados ni registrados en los plazos exigidos};
+\node[causa] (c3) at (4.8,0) {Interrupciones por lluvias, crecidas y turbiedad ($>$30\,000 conexiones afectadas)};
+\draw[flecha] (c) -- (e1);
+\draw[flecha] (c) -- (e2);
+\draw[flecha] (c) -- (e3);
+\draw[flecha] (c1) -- (c);
+\draw[flecha] (c2) -- (c);
+\draw[flecha] (c3) -- (c);
+\end{tikzpicture}

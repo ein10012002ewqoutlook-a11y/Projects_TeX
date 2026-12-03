@@ -1,0 +1,14 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {figure}{\numberline {1}{\ignorespaces Mapa estratégico preliminar de SEDAPAR S.A.\ (elaboración propia).}}{8}{figure.caption.7}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Avance simulado de cada indicador respecto de su meta a 12 meses. Verde: 90\,\% o más; amarillo: entre 50\,\% y 90\,\%.}}{12}{figure.caption.14}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Evolución mensual simulada de P1.02 y C2.01.}}{13}{figure.caption.15}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Modelo AS-IS en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt {SEDAPAR\_reclamos\_ASIS.bpmn}).}}{18}{figure.caption.22}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Modelo TO-BE en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt {SEDAPAR\_reclamos\_TOBE.bpmn}). Las tareas sombreadas son automáticas.}}{20}{figure.caption.25}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Formulario de registro del reclamo en Tasklist.}}{24}{figure.caption.38}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Formulario de análisis con los datos consolidados por el robot.}}{25}{figure.caption.39}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Instancia finalizada del proceso en Operate, con sus variables.}}{25}{figure.caption.40}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Arquitectura del prototipo de automatización (elaboración propia).}}{28}{figure.caption.47}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Consola del robot atendiendo los trabajos del proceso.}}{29}{figure.caption.51}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Notificación simulada generada por el robot.}}{30}{figure.caption.52}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}}{39}{figure.caption.70}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}}{48}{figure.caption.79}%

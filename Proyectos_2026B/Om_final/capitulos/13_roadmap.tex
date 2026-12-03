@@ -1,0 +1,114 @@
+\section{Plan de mejora continua y roadmap}
+\label{sec:roadmap}
+
+La hoja de ruta ordena en el tiempo las iniciativas de las estrategias E1 a E5 y las mejoras del modelo TO-BE, bajo el ciclo de mejora continua PDCA. Los plazos son una propuesta de planificación del equipo.
+
+\subsection{Enfoque PDCA}
+
+\begin{table}[H]
+\centering
+\caption{Fases del ciclo PDCA en la hoja de ruta}
+\label{tab:pdca}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{2.4cm}p{2.6cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Fase} & \cabecera{Meses} & \cabecera{Actividades} \\
+\midrule
+Planificar & 1 a 3 & Gobierno del proyecto, rediseño del proceso, documentación y definición de los indicadores base. \\
+\filacolor Hacer & 3 a 12 & Implantación del proceso rediseñado, el robot, las notificaciones y el registro de interrupciones; inicio de la renovación de medidores y de la promoción de canales digitales. \\
+Verificar & 7 en adelante, cada trimestre & Medición de los KPI y comparación con las metas a 12 y 24 meses. \\
+\filacolor Actuar & 12 y 24 & Ajustes al proceso, al robot y al plan según los resultados; nueva ronda del ciclo. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Iniciativas y actividades}
+
+\begin{table}[H]
+\centering
+\caption{Iniciativas del plan de mejora}
+\label{tab:inis}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.5cm}Y p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Iniciativa (Tabla~\ref{tab:iniciativas})} & \cabecera{Estrategia} \\
+\midrule
+INI1 & Rediseñar y estandarizar el proceso de reclamos con registro único y seguimiento de plazos. & E1 \\
+\filacolor INI2 & Automatizar con RPA el registro de reclamos y las alertas de vencimiento de plazos. & E1 \\
+INI3 & Implementar notificaciones automáticas de cortes por canales digitales. & E2 \\
+\filacolor INI4 & Registrar las interrupciones en el sistema de SUNASS dentro del plazo, con control diario. & E2 \\
+INI5 & Renovar progresivamente los micromedidores obsoletos, priorizando zonas críticas. & E3 \\
+\filacolor INI6 & Detectar fugas y revisar la sectorización para reducir el agua no facturada. & E3 \\
+INI7 & Medir la satisfacción con encuestas trimestrales y retroalimentar al personal. & E4 \\
+\filacolor INI8 & Promover la Oficina Virtual entre los usuarios y simplificar sus trámites en línea. & E5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Las actividades del cronograma se relacionan con las iniciativas, las mejoras del TO-BE y los indicadores en la Tabla~\ref{tab:actividades}.
+
+\begin{table}[H]
+\centering
+\caption{Actividades del roadmap y su relación con el BSC y el BPM}
+\label{tab:actividades}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.0cm}Y p{1.6cm}p{1.8cm}p{1.8cm}p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Actividad} & \cabecera{Meses} & \cabecera{Iniciativa} & \cabecera{Mejora TO-BE} & \cabecera{KPI} \\
+\midrule
+\textbf{A1} & Preparación y gobierno del proyecto & 1 a 2 & — & — & — \\
+\filacolor \textbf{A2} & Rediseño y estandarización del proceso de reclamos & 2 a 4 & INI1 & M1, M5 & P1.01, P1.02 \\
+\textbf{A3} & Documentación del sistema de calidad & 3 a 5 & INI1 & M5 & P1.02 \\
+\filacolor \textbf{A4} & Capacitación del personal (habilitador I1) & 4 a 6 & — & — & P1.02, C1.01 \\
+\textbf{A5} & Robot de validación y consolidación del historial & 4 a 7 & INI2 & M2, M3 & P1.01, P1.02 \\
+\filacolor \textbf{A6} & Notificación automática y control de plazos & 6 a 9 & INI2, INI3 & M3, M6 & P1.02, P2.01 \\
+\textbf{A7} & Registro de interrupciones en el sistema de SUNASS & 3 a 6 & INI4 & M6 & P2.02 \\
+\filacolor \textbf{A8} & Renovación progresiva de micromedidores & 6 a 24 & INI5 & — & P3.01 \\
+\textbf{A9} & Detección de fugas y revisión de sectorización & 8 a 24 & INI6 & — & P3.02 \\
+\filacolor \textbf{A10} & Encuestas trimestrales de satisfacción & 5 a 24 & INI7 & — & C1.01, C1.02 \\
+\textbf{A11} & Promoción de la Oficina Virtual & 7 a 24 & INI8 & M1, M6 & C2.01, C2.02 \\
+\filacolor \textbf{A12} & Monitoreo con KPI y revisión PDCA & 7 a 24 & — & — & Todos \\
+\textbf{A13} & Evaluación final y plan de refinamiento & 22 a 24 & — & — & Todos \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Cronograma}
+
+La Figura~\ref{fig:gantt} presenta el diagrama de Gantt de 24 meses, que coincide con el horizonte de las metas de los indicadores.
+
+\begin{landscape}
+\begin{figure}[H]
+\centering
+\input{figuras/roadmap_gantt}
+\caption{Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}
+\label{fig:gantt}
+\end{figure}
+\end{landscape}
+
+\subsection{Hitos y metas}
+
+\begin{table}[H]
+\centering
+\caption{Hitos del plan de mejora}
+\label{tab:hitos}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{1.0cm}p{1.6cm}p{5.6cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Hito} & \cabecera{Mes} & \cabecera{Descripción} & \cabecera{Resultado esperado} \\
+\midrule
+H1 & 4 & Modelo TO-BE aprobado y procedimiento documentado. & Proceso rediseñado y listo para implantar. \\
+\filacolor H2 & 7 & Robot de validación y consolidación en operación. & Tiempo de resolución (P1.01) bajando hacia su meta. \\
+H3 & 12 & Primera evaluación completa con los KPI. & Metas a 12 meses: por ejemplo P1.01 en 10 días, P1.02 en 85\,\%, C2.01 en 30\,\%. \\
+\filacolor H4 & 24 & Evaluación final y plan de refinamiento. & Metas a 24 meses: por ejemplo P1.01 en 7 días, P3.01 en 22\,\%, C1.01 en 4,0. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Relación con el BSC y el BPM}
+
+Cada actividad del roadmap se rastrea hasta una iniciativa de las estrategias del BSC, una mejora del modelo TO-BE y al menos un indicador (Tabla~\ref{tab:actividades}). Así, el plan de mejora no es un listado aparte, sino la implantación ordenada de lo diseñado en los capítulos anteriores. Las metas de los indicadores a 12 y 24 meses marcan los hitos H3 y H4, en los que se cierra cada vuelta del ciclo PDCA.

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[
+  node distance=0.3cm,
+  caja/.style={draw, rounded corners=3pt, minimum height=1.0cm, align=center, font=\scriptsize, text width=2.45cm, fill=white},
+  banda/.style={draw, rounded corners=2pt, minimum width=14.2cm, font=\small\bfseries, align=left, inner sep=4pt},
+  flecha/.style={-{Stealth[length=2.2mm]}, thick, color=azulsed}
+]
+\node[banda, fill=unsared!12, minimum height=1.9cm, anchor=north west] (be) at (0,0) {};
+\node[banda, fill=azulsed!12, minimum height=1.9cm, anchor=north west] (bm) at (0,-2.3) {};
+\node[banda, fill=gray!15, minimum height=1.9cm, anchor=north west] (ba) at (0,-4.6) {};
+
+\node[font=\small\bfseries, anchor=north west, text=unsared] at (0.1,-0.05) {Procesos estratégicos};
+\node[font=\small\bfseries, anchor=north west, text=azulsed] at (0.1,-2.35) {Procesos misionales (operativos)};
+\node[font=\small\bfseries, anchor=north west, text=black!70] at (0.1,-4.65) {Procesos de apoyo};
+
+\node[caja] at (2.0,-1.15) {Planeamiento y gestión estratégica};
+\node[caja] at (4.8,-1.15) {Gestión de la calidad y mejora continua};
+\node[caja] at (7.6,-1.15) {Relación con el regulador (SUNASS)};
+\node[caja] at (10.4,-1.15) {Gestión de la imagen y comunicación};
+
+\node[caja] (m1) at (1.6,-3.45) {Captación y tratamiento};
+\node[caja] (m2) at (4.3,-3.45) {Distribución de agua potable};
+\node[caja] (m3) at (7.0,-3.45) {Recolección y tratamiento de aguas residuales};
+\node[caja, draw=unsared, very thick, fill=unsared!8] (m4) at (10.0,-3.45) {\textbf{Atención al cliente y reclamos}};
+\draw[flecha] (m1) -- (m2);
+\draw[flecha] (m2) -- (m3);
+\draw[flecha] (m3) -- (m4);
+
+\node[caja] at (1.6,-5.75) {Tecnologías de información};
+\node[caja] at (4.3,-5.75) {Asesoría legal};
+\node[caja] at (7.0,-5.75) {Logística y recursos};
+\node[caja] at (9.7,-5.75) {Recursos humanos y capacitación};
+\node[caja] at (12.4,-5.75) {Gestión comercial y administración};
+\end{tikzpicture}

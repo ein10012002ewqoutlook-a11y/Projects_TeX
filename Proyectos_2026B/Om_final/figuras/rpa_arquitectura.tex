@@ -1,0 +1,23 @@
+\begin{tikzpicture}[
+  caja/.style={draw=azulsed, rounded corners=3pt, fill=white, align=center, font=\scriptsize, minimum height=1.1cm, text width=3.0cm},
+  motor/.style={caja, fill=azulsed!15, very thick, text width=3.6cm, minimum height=1.6cm},
+  robot/.style={caja, fill=unsared!10, draw=unsared, very thick, text width=3.2cm, minimum height=1.6cm},
+  dato/.style={caja, fill=gray!10},
+  fl/.style={-{Stealth[length=2mm]}, semithick, color=black!70},
+  et/.style={font=\tiny, fill=white, inner sep=1pt}
+]
+\node[caja] (u) at (0,3.6) {Usuario\\(Oficina Virtual o ventanilla)};
+\node[caja] (p) at (0,0.6) {Personal\\(Atención, Comercial, Técnica)};
+\node[motor] (m) at (5.6,2.1) {\textbf{Camunda 8}\\Motor de procesos, Tasklist y Operate};
+\node[robot] (r) at (11.6,2.1) {\textbf{Robot de software}\\(Python, trabajador de tareas)};
+\node[dato] (h) at (11.6,4.6) {Historial de consumo\\(datos simulados)};
+\node[dato] (n) at (11.6,-0.6) {Notificaciones y registro de ejecución\\(archivo y bitácora)};
+\draw[fl] (u) -- node[et,above]{reclamo} (m.north west);
+\draw[fl] (m.south west) -- node[et,pos=0.45,above,sloped]{tareas con formulario} (p);
+\draw[fl] (p) -- (m.south west);
+\draw[fl] ([yshift=0.3cm]m.east) -- node[et,above]{trabajo pendiente} ([yshift=0.3cm]r.west);
+\draw[fl] ([yshift=-0.3cm]r.west) -- node[et,below]{resultado} ([yshift=-0.3cm]m.east);
+\draw[fl] (h) -- node[et,right]{consulta} (r);
+\draw[fl] (r) -- node[et,right]{genera} (n);
+\node[font=\tiny, text=black!70, align=center] at (8.6,3.3) {API REST\\de Camunda 8};
+\end{tikzpicture}

@@ -1,0 +1,76 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Formulación de objetivos y estrategias}{5}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Temas estratégicos}{5}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Objetivos estratégicos por perspectiva}{6}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Matriz de trazabilidad}{6}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Mapa estratégico preliminar}{7}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Selección de perspectivas y estrategias}{8}{subsection.1.5}%
+\contentsline {paragraph}{Perspectivas seleccionadas.}{8}{section*.8}%
+\contentsline {paragraph}{Estrategias seleccionadas.}{9}{table.caption.10}%
+\contentsline {section}{\numberline {2}Indicadores de gestión (KPI), metas y medición}{10}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Nota sobre los datos}{10}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Matriz de indicadores}{10}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Metas y semáforo}{11}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Medición del primer año (simulada)}{11}{subsection.2.4}%
+\contentsline {paragraph}{Lectura de los resultados.}{13}{section*.16}%
+\contentsline {subsection}{\numberline {2.5}Iniciativas por estrategia}{13}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Gestión por procesos (BPM)}{15}{section.3}%
+\contentsline {paragraph}{Nota sobre los datos.}{15}{section*.18}%
+\contentsline {subsection}{\numberline {3.1}Ciclo BPM aplicado}{15}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Selección del proceso crítico}{15}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Ficha del proceso}{16}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Modelo AS-IS}{17}{subsection.3.4}%
+\contentsline {paragraph}{Tiempos y problemas detectados.}{19}{section*.23}%
+\contentsline {subsection}{\numberline {3.5}Modelo TO-BE}{19}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Comparación AS-IS y TO-BE}{21}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Requisitos de hardware y software}{21}{subsection.3.7}%
+\contentsline {paragraph}{Modelado.}{21}{section*.28}%
+\contentsline {paragraph}{Operación del modelo TO-BE.}{22}{section*.30}%
+\contentsline {subsection}{\numberline {3.8}Prototipo ejecutable en Camunda 8}{22}{subsection.3.8}%
+\contentsline {paragraph}{Correspondencia entre el modelo y el prototipo.}{23}{section*.32}%
+\contentsline {paragraph}{Formularios.}{23}{section*.34}%
+\contentsline {paragraph}{Flujo de datos.}{24}{section*.36}%
+\contentsline {paragraph}{Evidencias de ejecución.}{24}{section*.37}%
+\contentsline {subsection}{\numberline {3.9}Monitoreo y mejora continua}{25}{subsection.3.9}%
+\contentsline {section}{\numberline {4}Automatización de procesos (RPA)}{26}{section.4}%
+\contentsline {paragraph}{Nota sobre los datos.}{26}{section*.41}%
+\contentsline {subsection}{\numberline {4.1}Criterios y actividades automatizables}{26}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Diseño de los robots}{27}{subsection.4.2}%
+\contentsline {paragraph}{Robot 1: validación y consolidación del historial.}{27}{section*.43}%
+\contentsline {paragraph}{Robot 2: notificación y control de plazos.}{27}{section*.45}%
+\contentsline {subsection}{\numberline {4.3}Arquitectura}{28}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Prototipo y pruebas}{28}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Beneficios cuantificables}{30}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Riesgos y controles}{31}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}Requisitos de hardware y software}{31}{subsection.4.7}%
+\contentsline {section}{\numberline {5}Calidad de software e ISO 9001}{32}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Alcance y enfoque}{32}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Procesos a estandarizar}{33}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Documentación propuesta}{33}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Puntos de control del proceso}{34}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Gestión de riesgos}{34}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Calidad del software}{35}{subsection.5.6}%
+\contentsline {paragraph}{Ciclo de vida.}{35}{section*.61}%
+\contentsline {paragraph}{Modelo de calidad.}{35}{section*.62}%
+\contentsline {paragraph}{Pruebas y trazabilidad.}{35}{section*.64}%
+\contentsline {paragraph}{Criterios de aceptación.}{35}{section*.66}%
+\contentsline {subsection}{\numberline {5.7}Relación con el BSC}{36}{subsection.5.7}%
+\contentsline {section}{\numberline {6}Plan de mejora continua y roadmap}{37}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Enfoque PDCA}{37}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Iniciativas y actividades}{37}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Cronograma}{38}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Hitos y metas}{40}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Relación con el BSC y el BPM}{40}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Matriz RACI}{41}{section.7}%
+\contentsline {paragraph}{Verificación.}{41}{section*.73}%
+\contentsline {section}{\numberline {8}Conclusiones y lecciones aprendidas}{42}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Conclusiones}{42}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Cumplimiento de los objetivos}{43}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Lecciones aprendidas}{43}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Limitaciones}{44}{subsection.8.4}%
+\contentsline {subsection}{\numberline {8.5}Trabajo futuro}{44}{subsection.8.5}%
+\contentsline {subsection}{\numberline {8.6}Trabajo en equipo}{44}{subsection.8.6}%
+\contentsline {section}{\numberline {A}Matriz de fuentes}{46}{section.A}%
+\contentsline {section}{\numberline {B}Registro de supuestos y datos simulados}{47}{section.B}%
+\contentsline {section}{\numberline {C}Entregables y archivos del proyecto}{48}{section.C}%
+\contentsline {section}{\numberline {D}Evidencias complementarias}{48}{section.D}%

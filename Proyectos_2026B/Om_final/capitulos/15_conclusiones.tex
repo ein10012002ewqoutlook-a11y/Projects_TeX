@@ -1,0 +1,88 @@
+\section{Conclusiones y lecciones aprendidas}
+\label{sec:conclusiones}
+
+\subsection{Conclusiones}
+
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{El problema del servicio de reclamos es, sobre todo, de cumplimiento regulatorio.} El diagnóstico documentado muestra que las observaciones y sanciones de SUNASS se concentran en la facturación, la comunicación de interrupciones y las metas de gestión. Estas se originan en causas operativas que el área de atención no controla por sí sola: el 37\,\% de micromedidores obsoletos, un agua no facturada superior al 30\,\% y una continuidad crítica en algunas provincias.
+  \item \textbf{Los asuntos estratégicos se tradujeron en un BSC coherente y trazable.} Los siete asuntos dieron lugar a diez objetivos en las cuatro perspectivas, con una matriz de trazabilidad que muestra que ningún asunto queda sin respuesta. Se eligieron las perspectivas de procesos internos y de clientes y cinco estrategias, medidas con diez indicadores.
+  \item \textbf{La medición simulada permite comprobar la lógica del tablero.} En el primer año simulado, cuatro indicadores alcanzan la meta (verde) y seis avanzan sin llegar a ella (amarillo), con un avance promedio de 88\,\%. Los de micromedición y agua no facturada son los más lentos, lo que es coherente con su naturaleza de inversión de largo plazo. Estos resultados son ilustrativos, no mediciones reales.
+  \item \textbf{El rediseño del proceso reduce el tiempo de resolución casi a la mitad.} El modelo TO-BE reduce el tiempo simulado de 13,9 a 7,2 días hábiles (48\,\%) al eliminar derivaciones físicas, consolidar la información y notificar de forma automática, y responde a los siete problemas detectados en el modelo actual.
+  \item \textbf{Automatizar solo lo que tiene reglas, y dejar el juicio a las personas, funciona.} Se automatizaron la validación y consolidación del historial y la notificación con control de plazos; el análisis del caso y la inspección siguen en manos del personal, que ahora recibe la información ya preparada. El prototipo se ejecutó de principio a fin en Camunda 8.
+  \item \textbf{La automatización es rentable en el escenario simulado.} Con los supuestos planteados, el ahorro estimado es de unas 530 horas al mes y la inversión se recupera en cerca de cinco meses; la conclusión depende de los supuestos y debe confirmarse con datos reales.
+  \item \textbf{La calidad se sostiene con estandarización, controles y riesgos gestionados.} La propuesta alineada con ISO 9001 define documentos, siete puntos de control y una matriz de riesgos en la que predominan los de nivel medio y destaca el incumplimiento de plazos como el de mayor valor.
+  \item \textbf{El plan de mejora y la matriz RACI vuelven ejecutable el diseño.} El roadmap de 24 meses y 13 actividades vincula cada acción con una iniciativa del BSC, una mejora del TO-BE y un indicador, y la matriz RACI deja un único aprobador por actividad.
+\end{enumerate}
+
+\subsection{Cumplimiento de los objetivos}
+
+\begin{table}[H]
+\centering
+\caption{Cumplimiento de los objetivos específicos}
+\label{tab:cumplimiento}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{5.4cm}Y p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Objetivo específico} & \cabecera{Resultado} & \cabecera{Capítulos} \\
+\midrule
+Caracterizar la empresa, sus servicios, usuarios, procesos y recursos. & Ficha de la empresa, mapa de procesos y recursos del área de estudio. & 3 y 4 \\
+\filacolor Analizar la misión y la visión y su relación con el área de estudio. & Relación con las cuatro perspectivas del BSC. & 5 \\
+Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia verificable. & PESTEL y FODA con fuente para cada hallazgo. & 6 \\
+\filacolor Identificar y priorizar los asuntos estratégicos. & Siete asuntos que originan los objetivos del BSC. & 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Lecciones aprendidas}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Separar lo documentado de lo supuesto desde el inicio.} Marcar cada dato como fuente o simulación evitó mezclar evidencia con hipótesis y facilitó corregir inconsistencias.
+  \item \textbf{Mantener los mismos códigos en todos los entregables.} Usar los códigos de asuntos, objetivos, estrategias, mejoras e indicadores en el informe, el Excel y los modelos permitió rastrear cada decisión.
+  \item \textbf{Modelar antes de automatizar.} El modelo TO-BE identificó con claridad qué tareas automatizar y qué datos necesitaba cada robot.
+  \item \textbf{La herramienta condiciona el diseño.} Ejecutar el modelo en Camunda 8 obligó a adaptar formularios y tareas de servicio, y mostró la diferencia entre un diagrama correcto y un proceso que realmente corre.
+  \item \textbf{Probar la lógica con casos definidos.} Los casos de prueba del robot, incluidos los de datos inválidos, mostraron que el proceso debe seguir funcionando ante información imperfecta.
+  \item \textbf{Un plan de trabajo compartido ordena al equipo.} Dividir los bloques y revisar entre integrantes redujo errores y repeticiones.
+\end{itemize}
+
+\subsection{Limitaciones}
+
+\begin{itemize}[leftmargin=*]
+  \item Las líneas base, metas, resultados, tiempos, volumen de reclamos y costos son simulados; solo algunos datos del diagnóstico provienen de fuentes públicas.
+  \item El historial de consumo del prototipo es ficticio y la notificación se simula en un archivo.
+  \item El plazo de respuesta de 15 días hábiles es un supuesto del proyecto.
+  \item No se realizó trabajo de campo en SEDAPAR: el mapa de procesos y el modelo AS-IS son propuestas de análisis que deben validarse con el personal.
+  \item Los objetivos de aprendizaje y financiero y el de continuidad del servicio se incluyen en el mapa estratégico, pero no se miden en esta etapa.
+\end{itemize}
+
+\subsection{Trabajo futuro}
+
+\begin{itemize}[leftmargin=*]
+  \item Validar el diagnóstico y el proceso actual con entrevistas y observación en SEDAPAR, y reemplazar los datos simulados por mediciones reales.
+  \item Conectar el robot con el sistema comercial real y con el registro de interrupciones de SUNASS, y enviar notificaciones por correo o mensajería.
+  \item Enriquecer el modelo con eventos de tiempo para los plazos, rutas de excepción y el usuario como participante independiente.
+  \item Definir indicadores para los objetivos de aprendizaje, continuidad y finanzas, y completar el BSC.
+  \item Evaluar el uso de una plataforma RPA comercial para actividades con interfaz gráfica.
+\end{itemize}
+
+\subsection{Trabajo en equipo}
+
+\begin{table}[H]
+\centering
+\caption{Participación de los integrantes}
+\label{tab:equipo}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{p{3.4cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Integrante} & \cabecera{Aportes principales} \\
+\midrule
+Willian Elmer & Modelos BPMN AS-IS y TO-BE, identificación de asuntos estratégicos, organización del Drive y compilación del informe. \\
+\filacolor Camilo Bladimir & Ficha empresarial y mapa de procesos, mapa estratégico, automatización RPA, revisión en Camunda y matriz RACI. \\
+Martha Beatriz & Definición del caso, PESTEL y FODA, objetivos del BSC, Excel del BSC, evidencias y conclusiones. \\
+\filacolor Yamira Yesica & Fuentes, indicadores y metas, ISO 9001, roadmap, presentación, plan de trabajo y actas. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El equipo coordinó el trabajo con un plan de trabajo con diagrama de Gantt, reuniones de seguimiento semanales y revisión cruzada de los entregables, de modo que todos los integrantes conocen el conjunto del proyecto y no solo su parte.

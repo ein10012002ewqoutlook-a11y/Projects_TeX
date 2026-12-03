@@ -1,0 +1,57 @@
+\usepackage[hyphens]{url}
+\def\UrlBreaks{\do\/\do\-\do\_\do\.\do\=\do\?\do\&\do\:}
+\Urlmuskip=0mu plus 1mu
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,tabularx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.16}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{pdflscape}
+\usepackage{placeins}
+\usetikzlibrary{positioning,shapes.geometric,arrows.meta,calc,fit,backgrounds}
+
+\setstretch{1.15}
+\emergencystretch=3em
+\setlength{\parskip}{4pt}
+
+\definecolor{codegreen}{rgb}{0,0.5,0}
+\definecolor{codegray}{rgb}{0.45,0.45,0.45}
+\definecolor{codeblue}{rgb}{0.1,0.2,0.7}
+\definecolor{backcolour}{rgb}{0.96,0.96,0.96}
+\definecolor{unsared}{rgb}{0.55,0.10,0.15}
+\definecolor{azulsed}{rgb}{0.12,0.32,0.60}
+
+\lstdefinestyle{cppstyle}{
+  language=C++,
+  backgroundcolor=\color{backcolour},
+  commentstyle=\color{codegreen},
+  keywordstyle=\color{codeblue}\bfseries,
+  stringstyle=\color{red!60!black},
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numberstyle=\tiny\color{codegray},
+  tabsize=2,
+  showstringspaces=false
+}
+\lstset{style=cppstyle}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\cabecera}[1]{\textbf{\color{white}#1}}
+\newcommand{\filacolor}{\rowcolor{azulsed!8}}
+\usepackage{colortbl}
