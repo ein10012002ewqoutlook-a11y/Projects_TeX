@@ -1,3 +1,6 @@
 *.log
 img/
 *.xlsx
+*.form
+*.bpmn
+*.xml
