@@ -49,7 +49,7 @@ Puntajes de selección del proceso crítico & Valoración del equipo. & \ref{sec
 \filacolor Líneas base supuestas de los indicadores complementarios (todas salvo F1.01 y F1.02) y sus metas & Valores de referencia del equipo, marcados (sup.); las metas son propuestas del equipo y las de F2.01 se derivan de P3.02. & \ref{sec:kpi} \\
 Tiempos del proceso AS-IS y TO-BE (13,9 y 7,2 días) & Estimación simulada por etapa. & \ref{sec:bpm} \\
 \filacolor Problemas del proceso actual (PA1 a PA7) & Hallazgos simulados, por validar en campo. & \ref{sec:bpm} \\
-Historial de consumo, titulares y medidores de cinco suministros & Datos ficticios del prototipo. & \ref{sec:rpa} \\
+Historial de consumo, consumo del periodo y umbral de alerta de 30\,\% & Datos ficticios generados por el robot del prototipo. & \ref{sec:rpa} \\
 \filacolor Plazo de respuesta de 15 días hábiles & Supuesto del proyecto; no es dato oficial y no considera feriados. & \ref{sec:rpa} \\
 Volumen de 600 reclamos al mes, tiempos manuales, costo de S/ 15 por hora, inversión de S/ 30\,000 y mantenimiento de S/ 2\,000 al mes & Supuestos del modelo de beneficios. & \ref{sec:rpa} \\
 \filacolor Probabilidad e impacto de los riesgos & Valoración del equipo en escala de 1 a 5. & \ref{sec:iso} \\
@@ -76,7 +76,7 @@ Informe en LaTeX y PDF & Informe funcional-técnico del proyecto. \\
 \filacolor Excel del BSC & Cuadro de mando: misión y visión, objetivos, mapa, matriz de indicadores, metas, tablero y fichas. \\
 Modelos BPMN AS-IS y TO-BE & Carpeta \texttt{prototipo/}: modelos BPMN editables del proceso de reclamos (\texttt{bpmn/}; el TO-BE es ejecutable en Camunda 8), formularios (\texttt{formularios/}) y robots (\texttt{rpa/}). \\
 \filacolor Formularios de Camunda & Registro del reclamo, análisis del caso e informe técnico. \\
-Robot de software & Programa en Python con los datos simulados y las instrucciones de ejecución. \\
+Robot de software & Programa en Node.js (\path{prototipo/rpa/workers_rpa.mjs}) que genera los datos simulados; las instrucciones de ejecución están en el \texttt{README.md} de la misma carpeta. \\
 \filacolor Plan de trabajo & \texttt{hojas\_calculo/Plan\_de\_trabajo\_SEDAPAR.xlsx}: actividades, responsables, cronograma y reuniones (anexo~\ref{anx:plantrabajo}). \\
 Evidencias & Capturas de la ejecución, respaldos de las fuentes y actas de reunión. \\
 \bottomrule

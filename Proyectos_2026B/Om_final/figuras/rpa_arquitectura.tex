@@ -9,15 +9,15 @@
 \node[caja] (u) at (0,3.6) {Usuario\\(Oficina Virtual o ventanilla)};
 \node[caja] (p) at (0,0.6) {Personal\\(Atención, Comercial, Técnica)};
 \node[motor] (m) at (5.6,2.1) {\textbf{Camunda 8}\\Motor de procesos, Tasklist y Operate};
-\node[robot] (r) at (11.6,2.1) {\textbf{Robot de software}\\(Python, trabajador de tareas)};
-\node[dato] (h) at (11.6,4.6) {Historial de consumo\\(datos simulados)};
-\node[dato] (n) at (11.6,-0.6) {Notificaciones y registro de ejecución\\(archivo y bitácora)};
+\node[robot] (r) at (11.6,2.1) {\textbf{Robot de software}\\(Node.js, \textit{job worker})};
+\node[dato] (h) at (11.6,4.6) {Historial de consumo\\(simulado por el robot)};
+\node[dato] (n) at (11.6,-0.6) {Notificación y registro de ejecución\\(mensaje y consola)};
 \draw[fl] (u) -- node[et,above]{reclamo} (m.north west);
 \draw[fl] (m.south west) -- node[et,pos=0.45,above,sloped]{tareas con formulario} (p);
 \draw[fl] (p) -- (m.south west);
 \draw[fl] ([yshift=0.3cm]m.east) -- node[et,above]{trabajo pendiente} ([yshift=0.3cm]r.west);
 \draw[fl] ([yshift=-0.3cm]r.west) -- node[et,below]{resultado} ([yshift=-0.3cm]m.east);
-\draw[fl] (h) -- node[et,right]{consulta} (r);
+\draw[fl] (h) -- node[et,right]{datos} (r);
 \draw[fl] (r) -- node[et,right]{genera} (n);
 \node[font=\tiny, text=black!70, align=center] at (8.6,3.3) {API REST\\de Camunda 8};
 \end{tikzpicture}

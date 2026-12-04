@@ -466,6 +466,7 @@
       \field{extraname}{2}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
@@ -478,6 +479,52 @@
       \endverb
       \verb{url}
       \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
+      \endverb
+    \endentry
+    \entry{sedapar-institucional}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=4f354d297f035fffb4d23a05dbe6d219}{%
+           family={{Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=04ab17073937f32d989b1b27f5cba059}{%
+           family={SEDAPAR},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Plataforma Digital Única del Estado Peruano}%
+      }
+      \strng{namehash}{04ab17073937f32d989b1b27f5cba059}
+      \strng{fullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{fullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{bibnamehash}{04ab17073937f32d989b1b27f5cba059}
+      \strng{authorbibnamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authornamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{shortauthorbibnamehash}{04ab17073937f32d989b1b27f5cba059}
+      \strng{shortauthornamehash}{04ab17073937f32d989b1b27f5cba059}
+      \strng{shortauthorfullhash}{04ab17073937f32d989b1b27f5cba059}
+      \strng{shortauthorfullhashraw}{04ab17073937f32d989b1b27f5cba059}
+      \field{extraname}{3}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Información institucional}
+      \field{urlday}{4}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.gob.pe/institucion/sedapar/institucional
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/institucion/sedapar/institucional
       \endverb
     \endentry
     \entry{rcd066}{report}{}{}

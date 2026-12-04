@@ -4,7 +4,7 @@
 
 Además del diagrama, el modelo TO-BE se desplegó como proceso ejecutable para comprobar que el flujo y los formularios funcionan de extremo a extremo. El prototipo se ejecutó en Camunda 8 (versión autoadministrada local, \textit{c8run}) con Camunda Modeler como herramienta de modelado \parencite{camunda8}. Las dos tareas automáticas del carril del sistema las atiende un robot de software, descrito en el capítulo~\ref{sec:rpa}.
 
-\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada elemento del modelo. El archivo \texttt{prototipo/bpmn/SEDAPAR\_reclamos\_TOBE.bpmn} usa la sintaxis de Camunda 8 (\texttt{zeebe:formDefinition} para los formularios y \texttt{zeebe:taskDefinition} para los robots). Como el usuario es un participante externo, la instancia se inicia al publicar el mensaje \texttt{reclamo-recibido} en la API REST de Camunda, lo que representa el envío del reclamo desde la Oficina Virtual o la ventanilla.
+\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada elemento del modelo. El archivo \path{prototipo/bpmn/SEDAPAR_reclamos_TOBE.bpmn} usa las extensiones de Camunda 8: \texttt{zeebe:userTask} marca las tareas de usuario para que aparezcan en Tasklist, \texttt{zeebe:formDefinition} les asocia su formulario y \texttt{zeebe:taskDefinition} asigna a cada tarea de servicio el tipo de trabajo que atiende el robot. Como el usuario es un participante externo, la instancia se inicia al publicar el mensaje \texttt{reclamo-recibido} en la API REST de Camunda, lo que representa el envío del reclamo desde la Oficina Virtual o la ventanilla.
 
 \begin{table}[H]
 \centering
@@ -58,4 +58,4 @@ Informe técnico & Registrar informe & Suministro (solo lectura), estado del med
 \evidencia[width=0.8\textwidth, trim=265 0 234 0, clip]{datos_consolidados.png}{Tarea «Analizar caso con información consolidada» en Tasklist: datos consolidados por el robot y decisión de inspección.}{fig:evanalisis}
 \evidencia[width=\textwidth, trim=168 0 0 0, clip]{instancia_fin.png}{Instancia finalizada del proceso TO-BE en Operate: recorrido por la rama «Sí» e historial de la instancia.}{fig:evoperate}
 
-\noindent\textit{Nota:} los datos de usuarios y consumos usados en la demostración son simulados.
+\noindent\textit{Nota:} los consumos, el historial y los plazos de la demostración son simulados; los datos del usuario fueron ingresados por el equipo solo para probar el prototipo.

@@ -4,7 +4,7 @@
 
 La automatización robótica de procesos (RPA) consiste en delegar a un robot de software las tareas repetitivas y basadas en reglas que hoy realizan las personas. En este proyecto se aplica al proceso crítico de atención de reclamos por facturación (capítulo~\ref{sec:bpm}): las tareas automáticas del modelo TO-BE se implementaron en un robot que se conecta al motor de procesos.
 
-\paragraph{Nota sobre los datos.} El historial de consumo, los titulares, los medidores, el volumen de reclamos y los costos de este capítulo son \textbf{simulados} con fines académicos y se marcan como tales. El plazo de respuesta de 15 días hábiles es un supuesto del proyecto, no un dato oficial.
+\paragraph{Nota sobre los datos.} El historial de consumo, el consumo del periodo, el umbral de alerta, el volumen de reclamos y los costos de este capítulo son \textbf{simulados} con fines académicos y se marcan como tales. El plazo de respuesta de 15 días hábiles es un supuesto del proyecto, no un dato oficial.
 
 \subsection{Criterios y actividades automatizables}
 
@@ -54,10 +54,10 @@ Se automatizan dos actividades, que corresponden a las mejoras M2, M3 y M6 de la
 Tipo de trabajo & \texttt{validar-historial} \\
 \filacolor Disparador & Termina la tarea «Asistir y registrar en sistema único». \\
 Entradas & \texttt{nombre}, \texttt{dni}, \texttt{suministro}, \texttt{periodo}, \texttt{motivo}. \\
-\filacolor Pasos & (1) Valida que el DNI tenga 8 dígitos. (2) Normaliza el periodo (acepta 10/2026, 2026-10 u octubre 2026). (3) Busca el suministro en el padrón. (4) Calcula el consumo promedio de los seis periodos previos al reclamado y su variación. (5) Asigna la alerta de consumo. (6) Sugiere o no una inspección. (7) Arma un resumen del historial. (8) Calcula la fecha límite de respuesta. \\
-Reglas & Alerta ALTO si el consumo supera al promedio en 50\,\% o más; BAJO si queda 40\,\% o más por debajo; la inspección se sugiere si hay alerta ALTO con motivo de medidor, fuga o lectura, o si el medidor está obsoleto o defectuoso. \\
-\filacolor Salidas & \texttt{datosValidos}, \texttt{mensajeValidacion}, \texttt{titular}, \texttt{consumoPeriodo}, \texttt{consumoPromedio}, \texttt{variacionPct}, \texttt{alertaConsumo}, \texttt{sugerenciaInspeccion}, \texttt{resumenHistorial}, \texttt{fechaRegistro}, \texttt{fechaLimite}. \\
-Excepciones & Si los datos no son válidos, el robot no detiene el proceso: deja el motivo en \texttt{mensajeValidacion} y la persona decide. \\
+\filacolor Pasos & (1) Valida el formato de los datos: nombre no vacío, DNI de 8 dígitos, suministro numérico y periodo no vacío. (2) Obtiene el historial de consumo de los seis meses previos (simulado). (3) Obtiene el consumo del periodo reclamado (simulado). (4) Calcula el consumo promedio y la variación porcentual. (5) Asigna la alerta de consumo. (6) Sugiere o no una inspección. (7) Calcula la fecha límite de respuesta: 15 días hábiles desde el registro. (8) Arma un resumen del historial. \\
+Reglas & Hay alerta si el consumo del periodo supera al promedio en 30\,\% o más. La inspección se sugiere si hay alerta o si el motivo declarado es un medidor defectuoso o una fuga. \\
+\filacolor Salidas & \texttt{titular}, \texttt{datosValidos}, \texttt{mensajeValidacion}, \texttt{consumoPeriodo}, \texttt{consumoPromedio}, \texttt{variacionPct}, \texttt{alertaConsumo}, \texttt{sugerenciaInspeccion}, \texttt{fechaRegistro}, \texttt{fechaLimite}, \texttt{resumenHistorial}. \\
+Excepciones & Si los datos no son válidos, el robot no detiene el proceso: deja las observaciones en \texttt{mensajeValidacion}, marca \texttt{datosValidos} como falso y la persona decide. \\
 \filacolor Indicadores & P1.01, P1.02. \\
 \bottomrule
 \end{tabularx}
@@ -77,10 +77,10 @@ Excepciones & Si los datos no son válidos, el robot no detiene el proceso: deja
 \midrule
 Tipo de trabajo & \texttt{notificar-plazos} \\
 \filacolor Disparador & Se emite la resolución (fin de «Elaborar y emitir resolución»). \\
-Entradas & \texttt{nombre}, \texttt{suministro}, \texttt{requiereInspeccion}, \texttt{fechaRegistro}, \texttt{fechaLimite}. \\
-\filacolor Pasos & (1) Calcula los días hábiles transcurridos y restantes. (2) Asigna el estado del plazo: EN PLAZO, POR VENCER (tres días hábiles o menos) o VENCIDO. (3) Redacta la notificación. (4) La guarda como archivo y la registra en una bitácora. (5) Emite una alerta si el plazo está vencido. \\
-Salidas & \texttt{notificado}, \texttt{canalNotificacion}, \texttt{fechaNotificacion}, \texttt{estadoPlazo}, \texttt{diasHabilesTranscurridos}, \texttt{diasHabilesRestantes}, \texttt{archivoNotificacion}. \\
-\filacolor Excepciones & Si faltan las fechas, calcula el plazo desde la fecha actual. \\
+Entradas & \texttt{suministro}, \texttt{requiereInspeccion}, \texttt{fechaLimite}. \\
+\filacolor Pasos & (1) Compara la fecha de notificación con la fecha límite y determina si la respuesta está dentro o fuera del plazo. (2) Publica el mensaje \texttt{notificacion-resolucion}, con el suministro como clave de correlación, que representa el flujo de mensaje «Notificación digital» hacia el usuario. (3) Redacta el resumen de la notificación, que indica si hubo inspección de campo y el estado del plazo. \\
+Salidas & \texttt{notificacionEnviada}, \texttt{canalNotificacion}, \texttt{fechaNotificacion}, \texttt{dentroDePlazo}, \texttt{mensajePublicado}, \texttt{resumenNotificacion}. \\
+\filacolor Excepciones & Si no hay fecha límite, lo indica en el resumen y deja \texttt{dentroDePlazo} vacío. Si el mensaje no se puede publicar, registra un aviso, marca \texttt{mensajePublicado} como falso y completa la tarea. \\
 Indicadores & P1.02, C1.01, C1.02. \\
 \bottomrule
 \end{tabularx}
@@ -88,7 +88,7 @@ Indicadores & P1.02, C1.01, C1.02. \\
 
 \subsection{Arquitectura}
 
-La Figura~\ref{fig:rpaarq} muestra la arquitectura. Camunda 8 orquesta el proceso y asigna las tareas con formulario al personal mediante Tasklist; cuando el flujo llega a una tarea de servicio, deja un trabajo pendiente que el robot toma a través de la API REST, ejecuta y devuelve con sus resultados. El robot consulta el historial de consumo y deja su bitácora de notificaciones.
+La Figura~\ref{fig:rpaarq} muestra la arquitectura. Camunda 8 orquesta el proceso y asigna las tareas con formulario al personal mediante Tasklist; cuando el flujo llega a una tarea de servicio, deja un trabajo pendiente que el robot toma a través de la API REST, ejecuta y devuelve con sus resultados. En el prototipo, el robot genera el historial de consumo simulado en lugar de consultar el sistema comercial, y registra cada trabajo completado en su consola de ejecución.
 
 \begin{figure}[H]
 \centering
@@ -110,37 +110,39 @@ La Figura~\ref{fig:rpaarq} muestra la arquitectura. Camunda 8 orquesta el proces
 \midrule
 Camunda 8 & Ejecuta el modelo BPMN, asigna tareas y conserva las variables y el historial de cada instancia. \\
 \filacolor Tasklist y Operate & Tasklist presenta los formularios al personal; Operate permite supervisar las instancias. \\
-Robot de software & Programa en Python que atiende los tipos de trabajo \texttt{validar-historial} y \texttt{notificar-plazos}. \\
-\filacolor Historial de consumo & Archivo con datos simulados de cinco suministros; en producción sería el sistema comercial. \\
-Notificaciones y bitácora & Archivo de texto por notificación y registro de cada ejecución. \\
+Robot de software & Programa en Node.js (\path{prototipo/rpa/workers_rpa.mjs}) que atiende los tipos de trabajo \texttt{validar-historial} y \texttt{notificar-plazos}. \\
+\filacolor Historial de consumo & Generado por el robot con datos simulados; en producción sería el sistema comercial. \\
+Notificación y registro de ejecución & Mensaje \texttt{notificacion-resolucion} publicado en Camunda, variables de la notificación en la instancia y registro de cada trabajo en la consola del robot. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \subsection{Prototipo y pruebas}
 
-El robot se implementó en Python 3 con la librería \texttt{requests} y se conecta a la API REST de Camunda 8. Sus parámetros se pueden configurar sin cambiar el código, como se muestra en la Tabla~\ref{tab:rpaparam}.
+El robot se implementó en Node.js, sin librerías adicionales, y se conecta a la API REST (versión 2) de Camunda 8 \parencite{camunda8}. Funciona como un \textit{job worker}: consulta periódicamente los trabajos pendientes de cada tipo (hasta cinco a la vez), ejecuta la regla correspondiente y devuelve las variables al proceso. Si una ejecución falla, informa el error al motor, que reintenta el trabajo a los cinco segundos; si se pierde la conexión, vuelve a intentarlo a los tres segundos. Se ejecuta con \texttt{node prototipo/rpa/workers\_rpa.mjs}.
+
+El historial de consumo se genera con un generador pseudoaleatorio cuya semilla es el suministro junto con el periodo: los mismos datos de entrada producen siempre el mismo historial, lo que hace reproducibles las pruebas y las capturas. Cuando el motivo es un medidor defectuoso o una fuga, el consumo simulado del periodo tiende a ser mayor que el promedio. Los parámetros de negocio están agrupados al inicio del código y la conexión se configura con variables de entorno (Tabla~\ref{tab:rpaparam}).
 
 \begin{table}[H]
 \centering
-\caption{Parámetros configurables del robot}
+\caption{Parámetros del robot}
 \label{tab:rpaparam}
 \footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{p{4.4cm}p{3.0cm}Y}
+\begin{tabularx}{\textwidth}{p{4.4cm}>{\raggedright\arraybackslash}p{3.6cm}Y}
 \toprule
 \rowcolor{azulsed} \cabecera{Parámetro} & \cabecera{Valor} & \cabecera{Observación} \\
 \midrule
-Plazo de respuesta & 15 días hábiles & Supuesto del proyecto; no considera feriados. \\
-\filacolor Umbral de consumo ALTO & $+50$\,\% & Sobre el promedio de seis periodos. \\
-Umbral de consumo BAJO & $-40$\,\% & Bajo el promedio de seis periodos. \\
-\filacolor Aviso de plazo por vencer & 3 días hábiles & Umbral para el estado POR VENCER. \\
-Dirección y credenciales de Camunda & Variables de entorno & Por defecto, entorno local. \\
+Plazo de respuesta & 15 días hábiles & Constante \texttt{PLAZO\_DIAS\_HABILES}. Supuesto del proyecto; no considera feriados. \\
+\filacolor Umbral de alerta de consumo & $+30$\,\% & Constante \texttt{UMBRAL\_ALERTA\_PCT}. Variación sobre el promedio del historial; supuesto. \\
+Meses de historial & 6 & Constante \texttt{MESES\_HISTORIAL}. \\
+\filacolor Dirección de Camunda & \path{http://localhost:8080/v2} & Variable de entorno \texttt{CAMUNDA\_REST}; por defecto, el entorno local. \\
+Credenciales de Camunda & Usuario de demostración & Variable de entorno \texttt{CAMUNDA\_AUTH}. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-La Tabla~\ref{tab:rpapruebas} presenta los casos de prueba y los resultados de la lógica del robot con los datos simulados.
+La Tabla~\ref{tab:rpapruebas} presenta los casos de prueba y los resultados obtenidos al ejecutar la lógica del robot el 4 de diciembre de 2026, de modo que la fecha límite calculada es el 25 de diciembre de 2026. Salvo que se indique otra cosa, el DNI tiene 8 dígitos y el periodo es 2026-11. El caso T1 reproduce la ejecución mostrada en las Figuras~\ref{fig:evtasklist} a~\ref{fig:evoperate}.
 
 \begin{table}[H]
 \centering
@@ -148,19 +150,19 @@ La Tabla~\ref{tab:rpapruebas} presenta los casos de prueba y los resultados de l
 \label{tab:rpapruebas}
 \footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{p{0.9cm}p{5.0cm}Y}
+\begin{tabularx}{\textwidth}{p{0.9cm}>{\raggedright\arraybackslash}p{5.0cm}Y}
 \toprule
 \rowcolor{azulsed} \cabecera{Caso} & \cabecera{Entrada} & \cabecera{Resultado obtenido} \\
 \midrule
-T1 & 1000002 / 10/2026 / medidor & Consumo 41 m\textsuperscript{3}; promedio 17,2; +138\,\%; alerta ALTO; sugiere inspección \\
-\filacolor T2 & 1000003 / 10/2026 / lectura & Consumo 64 m\textsuperscript{3}; promedio 41,3; +55\,\%; alerta ALTO; sugiere inspección \\
-T3 & 1000004 / 10/2026 / lectura & Consumo 6 m\textsuperscript{3}; promedio 13,8; $-$57\,\%; alerta BAJO; medidor defectuoso: sugiere inspección \\
-\filacolor T4 & 1000001 / 10/2026 / lectura & Consumo 16 m\textsuperscript{3}; promedio 18,0; $-$11\,\%; alerta NORMAL; no sugiere inspección \\
-T5 & DNI de 7 dígitos & Datos no válidos: «DNI inválido (debe tener 8 dígitos)»; el historial se consolida igual \\
-\filacolor T6 & Suministro 9999999 & Datos no válidos: suministro no encontrado; sin alerta; el proceso continúa \\
-T7 & Plazo con 10 días hábiles restantes & Estado EN PLAZO \\
-\filacolor T8 & Plazo con 2 días hábiles restantes & Estado POR VENCER \\
-T9 & Plazo vencido hace 3 días hábiles & Estado VENCIDO; se registra una alerta \\
+T1 & Suministro 98882411, periodo 90, motivo fuga & Consumo 32 m\textsuperscript{3}; promedio 17,5; +82,9\,\%; con alerta; sugiere inspección \\
+\filacolor T2 & Suministro 1000002, motivo medidor & Consumo 37 m\textsuperscript{3}; promedio 17,7; +109,0\,\%; con alerta; sugiere inspección \\
+T3 & Suministro 1000003, motivo lectura & Consumo 21 m\textsuperscript{3}; promedio 15,7; +33,8\,\%; con alerta; sugiere inspección \\
+\filacolor T4 & Suministro 1000004, motivo otro & Consumo 15 m\textsuperscript{3}; promedio 15,0; 0,0\,\%; sin alerta; no sugiere inspección \\
+T5 & DNI de 7 dígitos (suministro 1000002, motivo lectura) & Datos no válidos: «DNI debe tener 8 dígitos»; el historial se consolida igual y el proceso continúa \\
+\filacolor T6 & Suministro con letras (ABC12) & Datos no válidos: «suministro debe ser numérico»; el proceso continúa \\
+T7 & Notificación con fecha límite 25/12/2026 & Dentro del plazo; mensaje publicado; resumen «con inspección de campo» cuando \texttt{requiereInspeccion} es verdadero \\
+\filacolor T8 & Notificación con fecha límite 20/11/2026 & Fuera de plazo: el resumen indica «FUERA de plazo (límite 2026-11-20)» \\
+T9 & Notificación sin fecha límite & El resumen indica «Sin fecha límite registrada»; \texttt{dentroDePlazo} queda vacío \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -239,7 +241,7 @@ Los requisitos de modelado están en la Tabla~\ref{tab:reqmodelado} y los de ope
 \toprule
 \rowcolor{azulsed} \cabecera{Tipo} & \cabecera{Requisito recomendado} \\
 \midrule
-Software & Python 3, librería \texttt{requests}, acceso a la API REST de Camunda 8. \\
+Software & Node.js 18 o superior, sin librerías adicionales, y acceso a la API REST de Camunda 8. \\
 \filacolor Sistema operativo & Windows, macOS o Linux. \\
 Hardware & Computador o máquina virtual de dos núcleos o más y 4\,GB de RAM. \\
 \filacolor Red & Conexión con el servidor de Camunda y con las fuentes de datos. \\

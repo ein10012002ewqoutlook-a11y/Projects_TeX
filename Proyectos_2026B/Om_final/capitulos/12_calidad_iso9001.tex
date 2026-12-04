@@ -87,10 +87,10 @@ IN-TI-01 & Instructivo de gestión de cambios & Pasos para modificar, probar y d
 \rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Punto del proceso} & \cabecera{Control} & \cabecera{Responsable} & \cabecera{Evidencia} \\
 \midrule
 PC1 & Registro del reclamo & Datos mínimos obligatorios en el formulario (nombre, DNI, suministro, periodo y motivo). & Atención al Cliente & Formulario F-ATC-01 \\
-\filacolor PC2 & Validación automática & Validación del DNI, del suministro y del periodo contra el padrón. & TI & Variable de validación y bitácora \\
+\filacolor PC2 & Validación automática & Validación del formato del nombre, el DNI, el suministro y el periodo. & TI & Variables \texttt{datosValidos} y \texttt{mensajeValidacion} \\
 PC3 & Análisis del caso & Decisión documentada con observaciones y justificación sobre la inspección. & Gestión Comercial & Formulario F-ATC-02 \\
 \filacolor PC4 & Informe técnico & Estado del medidor, lectura y conclusión obligatorios. & Área Técnica & Formulario F-ATC-03 \\
-PC5 & Control de plazo & Cálculo del estado del plazo (en plazo, por vencer o vencido) y alerta. & TI & Bitácora R-ATC-01 \\
+PC5 & Control de plazo & Comparación de la fecha de notificación con la fecha límite (dentro o fuera de plazo). & TI & Bitácora R-ATC-01 \\
 \filacolor PC6 & Notificación & Registro de cada notificación enviada. & Servicio al Cliente & Archivo de notificación \\
 PC7 & Revisión del desempeño & Revisión periódica de los KPI y acciones correctivas. & Jefatura de Servicio al Cliente & Tablero del BSC \\
 \bottomrule
@@ -142,10 +142,10 @@ R7 & Notificación no entregada al usuario & 3 & 3 & 9 & \cellcolor{yellow!40}Me
 Adecuación funcional & El robot cubre las reglas de validación, consolidación, plazos y notificación, y se verifica con los casos de prueba. \\
 \filacolor Fiabilidad & El robot completa su tarea aun con datos inválidos y reintenta ante fallos de conexión. \\
 Seguridad & Credenciales propias y datos personales limitados al mínimo necesario. \\
-\filacolor Mantenibilidad & Parámetros configurables fuera del código y lógica separada en funciones. \\
+\filacolor Mantenibilidad & Parámetros de negocio agrupados al inicio del código, conexión configurable con variables de entorno y lógica separada en funciones. \\
 Usabilidad & Los resultados del robot se presentan en el formulario de análisis de forma legible. \\
 \filacolor Eficiencia de desempeño & Procesa cada caso en segundos, frente a los minutos del trabajo manual. \\
-Portabilidad & Corre en Windows, macOS o Linux con Python 3. \\
+Portabilidad & Corre en Windows, macOS o Linux con Node.js 18 o superior, sin librerías adicionales. \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -163,10 +163,10 @@ Portabilidad & Corre en Windows, macOS o Linux con Python 3. \\
 \rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Requisito} & \cabecera{Casos de prueba} \\
 \midrule
 RQ1 & Validar que el DNI tenga 8 dígitos. & T5 \\
-\filacolor RQ2 & Verificar que el suministro exista en el padrón. & T6 \\
+\filacolor RQ2 & Validar que el suministro sea numérico. & T6 \\
 RQ3 & Calcular la variación del consumo y asignar la alerta. & T1, T2, T3, T4 \\
-\filacolor RQ4 & Sugerir la inspección según la alerta, el motivo y el estado del medidor. & T1, T2, T3, T4 \\
-RQ5 & Calcular el estado del plazo. & T7, T8, T9 \\
+\filacolor RQ4 & Sugerir la inspección según la alerta y el motivo del reclamo. & T1, T2, T3, T4 \\
+RQ5 & Determinar si la notificación está dentro del plazo. & T7, T8, T9 \\
 \bottomrule
 \end{tabularx}
 \end{table}

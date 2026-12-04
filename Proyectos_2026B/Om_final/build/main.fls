@@ -729,6 +729,7 @@ INPUT ./figuras/rpa_arquitectura.tex
 INPUT ./figuras/rpa_arquitectura.tex
 INPUT ./figuras/rpa_arquitectura.tex
 INPUT figuras/rpa_arquitectura.tex
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/lm/ec-lmri8.tfm
 INPUT ./img/robot_atendiendo.png
 INPUT ./img/robot_atendiendo.png
 INPUT ./img/robot_atendiendo.png
@@ -743,6 +744,7 @@ OUTPUT build/capitulos/12_calidad_iso9001.aux
 INPUT ./capitulos/12_calidad_iso9001.tex
 INPUT ./capitulos/12_calidad_iso9001.tex
 INPUT capitulos/12_calidad_iso9001.tex
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/lm/ec-lmtt8.tfm
 INPUT ./capitulos/13_roadmap.tex
 INPUT ./capitulos/13_roadmap.tex
 OUTPUT build/capitulos/13_roadmap.aux
@@ -766,7 +768,6 @@ OUTPUT build/capitulos/14b_trazabilidad.aux
 INPUT ./capitulos/14b_trazabilidad.tex
 INPUT ./capitulos/14b_trazabilidad.tex
 INPUT capitulos/14b_trazabilidad.tex
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/lm/ec-lmtt8.tfm
 INPUT ./capitulos/15_conclusiones.tex
 INPUT ./capitulos/15_conclusiones.tex
 OUTPUT build/capitulos/15_conclusiones.aux
@@ -859,6 +860,7 @@ INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmr8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri12.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri7.pfb
+INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmri8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmsy10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmsy8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt10.pfb
