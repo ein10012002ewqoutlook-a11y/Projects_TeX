@@ -164,11 +164,6 @@ La Tabla~\ref{tab:actas} resume las reuniones semanales de seguimiento, que se r
 \section{Evidencias complementarias}
 \label{anx:evidencias}
 
-Las capturas de la ejecución del proceso y del robot figuran en los capítulos~\ref{sec:bpm} y~\ref{sec:rpa}. Las siguientes evidencias complementarias se insertan si se cuenta con ellas:
+Las capturas de la ejecución del proceso y del robot figuran en los capítulos~\ref{sec:bpm} y~\ref{sec:rpa}. La Figura~\ref{fig:evofv} registra la observación de la Oficina Virtual de SEDAPAR, el canal digital que el modelo TO-BE usa para recibir reclamos y notificar al usuario. La página de inicio ofrece trámites de conexión y contratación y el seguimiento de expedientes, pero no muestra una opción para presentar reclamos por facturación.
 
-\providecommand{\evidencia}[3]{%
-  \begin{figure}[H]\centering
-  \IfFileExists{imagenes/evidencias/#1}{\includegraphics[width=0.88\textwidth]{imagenes/evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
-  \caption{#2}\label{#3}
-  \end{figure}}
-\evidencia{evid_oficina_virtual.png}{Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}{fig:evofv}
+\evidencia[width=0.6\textwidth, trim=0 0 660 0, clip]{oficina_virtual.png}{Página de inicio de la Oficina Virtual de SEDAPAR (captura de pantalla; fecha de consulta: 4 de diciembre de 2026).}{fig:evofv}

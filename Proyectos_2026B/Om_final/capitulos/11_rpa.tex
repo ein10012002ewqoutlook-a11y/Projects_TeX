@@ -1,8 +1,3 @@
-\providecommand{\evidencia}[3]{%
-  \begin{figure}[H]\centering
-  \IfFileExists{imagenes/evidencias/#1}{\includegraphics[width=0.88\textwidth]{imagenes/evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
-  \caption{#2}\label{#3}
-  \end{figure}}
 
 \section{Automatización de procesos (RPA)}
 \label{sec:rpa}
@@ -170,8 +165,10 @@ T9 & Plazo vencido hace 3 días hábiles & Estado VENCIDO; se registra una alert
 \end{tabularx}
 \end{table}
 
-\evidencia{evid_robot_terminal.png}{Consola del robot atendiendo los trabajos del proceso.}{fig:evrobot}
-\evidencia{evid_notificacion.png}{Notificación simulada generada por el robot.}{fig:evnotif}
+La Figura~\ref{fig:evrobot} muestra la consola del robot al completar el trabajo \texttt{validar-historial}, con las variables que devuelve al proceso; en la parte inferior se ve la publicación del mensaje \texttt{reclamo-recibido} que inicia cada instancia. La Figura~\ref{fig:evnotif} muestra el trabajo \texttt{notificar-plazos} completado: el canal, la fecha de notificación, el control del plazo y el resumen de la notificación simulada.
+
+\evidencia{robot_atendiendo.png}{Consola del robot: trabajo \texttt{validar-historial} completado y publicación del mensaje que inicia la instancia.}{fig:evrobot}
+\evidencia{notificar.png}{Consola del robot: trabajo \texttt{notificar-plazos} completado con la notificación simulada (flecha).}{fig:evnotif}
 
 \subsection{Beneficios cuantificables}
 

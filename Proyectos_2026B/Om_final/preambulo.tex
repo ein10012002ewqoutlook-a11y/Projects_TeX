@@ -1,11 +1,13 @@
-\usepackage[hyphens]{url}
+\usepackage{xurl}
 \def\UrlBreaks{\do\/\do\-\do\_\do\.\do\=\do\?\do\&\do\:}
 \Urlmuskip=0mu plus 1mu
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
 \usepackage{csquotes}
-\usepackage[backend=biber,style=authoryear]{biblatex}
+\usepackage[backend=biber,style=authoryear,dashed=false]{biblatex}
+% Bibliografía alineada a la izquierda: evita los espacios estirados en las URL largas
+\appto{\bibsetup}{\raggedright}
 \addbibresource{referencias.bib}
 \usepackage{lmodern}
 \usepackage[margin=2.5cm]{geometry}
@@ -60,4 +62,15 @@
 % Mapa de procesos: \mapahallazgostrue muestra las etiquetas de hallazgos (cap. Diagnóstico)
 \newif\ifmapahallazgos
 \mapahallazgosfalse
+
+% Capturas de evidencia (carpeta img/).
+% \evidencia[opciones de \includegraphics]{archivo}{pie}{etiqueta}
+% Las opciones reemplazan el ancho por defecto; por ejemplo:
+% [width=0.8\textwidth, trim=265 0 234 0, clip] recorta en bp (izq. abajo der. arriba);
+% las capturas PNG se leen a 96 ppp, así que 1 px = 0,75 bp.
+\newcommand{\evidencia}[4][width=0.88\textwidth]{%
+  \begin{figure}[H]\centering
+  \IfFileExists{img/#2}{\fbox{\includegraphics[#1]{img/#2}}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#2}}}}}
+  \caption{#3}\label{#4}
+  \end{figure}}
 \usepackage{colortbl}

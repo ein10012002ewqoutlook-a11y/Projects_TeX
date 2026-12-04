@@ -67,51 +67,51 @@
 \contentsline {paragraph}{Formularios.}{48}{section*.64}%
 \contentsline {paragraph}{Flujo de datos.}{49}{section*.66}%
 \contentsline {paragraph}{Evidencias de ejecución.}{49}{section*.67}%
-\contentsline {subsection}{\numberline {10.9}Monitoreo y mejora continua}{50}{subsection.10.9}%
-\contentsline {section}{\numberline {11}Automatización de procesos (RPA)}{51}{section.11}%
-\contentsline {paragraph}{Nota sobre los datos.}{51}{section*.71}%
-\contentsline {subsection}{\numberline {11.1}Criterios y actividades automatizables}{51}{subsection.11.1}%
-\contentsline {subsection}{\numberline {11.2}Diseño de los robots}{52}{subsection.11.2}%
-\contentsline {paragraph}{Robot 1: validación y consolidación del historial.}{52}{section*.73}%
-\contentsline {paragraph}{Robot 2: notificación y control de plazos.}{52}{section*.75}%
-\contentsline {subsection}{\numberline {11.3}Arquitectura}{53}{subsection.11.3}%
-\contentsline {subsection}{\numberline {11.4}Prototipo y pruebas}{53}{subsection.11.4}%
-\contentsline {subsection}{\numberline {11.5}Beneficios cuantificables}{55}{subsection.11.5}%
-\contentsline {subsection}{\numberline {11.6}Riesgos y controles}{56}{subsection.11.6}%
-\contentsline {subsection}{\numberline {11.7}Requisitos de hardware y software}{56}{subsection.11.7}%
-\contentsline {section}{\numberline {12}Calidad de software e ISO 9001}{57}{section.12}%
-\contentsline {subsection}{\numberline {12.1}Alcance y enfoque}{57}{subsection.12.1}%
-\contentsline {subsection}{\numberline {12.2}Procesos a estandarizar}{58}{subsection.12.2}%
-\contentsline {subsection}{\numberline {12.3}Documentación propuesta}{58}{subsection.12.3}%
-\contentsline {subsection}{\numberline {12.4}Puntos de control del proceso}{59}{subsection.12.4}%
-\contentsline {subsection}{\numberline {12.5}Gestión de riesgos}{59}{subsection.12.5}%
-\contentsline {subsection}{\numberline {12.6}Calidad del software}{60}{subsection.12.6}%
-\contentsline {paragraph}{Ciclo de vida.}{60}{section*.91}%
-\contentsline {paragraph}{Modelo de calidad.}{60}{section*.92}%
-\contentsline {paragraph}{Pruebas y trazabilidad.}{60}{section*.94}%
-\contentsline {paragraph}{Criterios de aceptación.}{60}{section*.96}%
-\contentsline {subsection}{\numberline {12.7}Relación con el BSC}{61}{subsection.12.7}%
-\contentsline {section}{\numberline {13}Plan de mejora continua y roadmap}{62}{section.13}%
-\contentsline {subsection}{\numberline {13.1}Enfoque PDCA}{62}{subsection.13.1}%
-\contentsline {subsection}{\numberline {13.2}Iniciativas y actividades}{63}{subsection.13.2}%
-\contentsline {subsection}{\numberline {13.3}Cronograma}{64}{subsection.13.3}%
-\contentsline {subsection}{\numberline {13.4}Hitos y metas}{66}{subsection.13.4}%
-\contentsline {subsection}{\numberline {13.5}Relación con el BSC y el BPM}{66}{subsection.13.5}%
-\contentsline {section}{\numberline {14}Matriz RACI}{67}{section.14}%
-\contentsline {paragraph}{Verificación.}{68}{section*.103}%
-\contentsline {section}{\numberline {15}Trazabilidad de extremo a extremo}{69}{section.15}%
-\contentsline {paragraph}{Lectura.}{69}{section*.105}%
-\contentsline {section}{\numberline {16}Conclusiones y lecciones aprendidas}{70}{section.16}%
-\contentsline {subsection}{\numberline {16.1}Conclusiones}{70}{subsection.16.1}%
-\contentsline {paragraph}{Lectura crítica.}{71}{section*.106}%
-\contentsline {subsection}{\numberline {16.2}Controles futuros y normalización organizacional}{71}{subsection.16.2}%
-\contentsline {subsection}{\numberline {16.3}Cumplimiento de los objetivos}{72}{subsection.16.3}%
-\contentsline {subsection}{\numberline {16.4}Lecciones aprendidas}{72}{subsection.16.4}%
-\contentsline {subsection}{\numberline {16.5}Limitaciones}{73}{subsection.16.5}%
-\contentsline {subsection}{\numberline {16.6}Trabajo futuro}{73}{subsection.16.6}%
-\contentsline {subsection}{\numberline {16.7}Trabajo en equipo}{74}{subsection.16.7}%
-\contentsline {section}{\numberline {A}Matriz de fuentes}{75}{section.A}%
-\contentsline {section}{\numberline {B}Registro de supuestos y datos simulados}{76}{section.B}%
-\contentsline {section}{\numberline {C}Entregables y archivos del proyecto}{77}{section.C}%
-\contentsline {section}{\numberline {D}Plan de trabajo y actas de reunión}{77}{section.D}%
-\contentsline {section}{\numberline {E}Evidencias complementarias}{79}{section.E}%
+\contentsline {subsection}{\numberline {10.9}Monitoreo y mejora continua}{52}{subsection.10.9}%
+\contentsline {section}{\numberline {11}Automatización de procesos (RPA)}{53}{section.11}%
+\contentsline {paragraph}{Nota sobre los datos.}{53}{section*.71}%
+\contentsline {subsection}{\numberline {11.1}Criterios y actividades automatizables}{53}{subsection.11.1}%
+\contentsline {subsection}{\numberline {11.2}Diseño de los robots}{54}{subsection.11.2}%
+\contentsline {paragraph}{Robot 1: validación y consolidación del historial.}{54}{section*.73}%
+\contentsline {paragraph}{Robot 2: notificación y control de plazos.}{54}{section*.75}%
+\contentsline {subsection}{\numberline {11.3}Arquitectura}{55}{subsection.11.3}%
+\contentsline {subsection}{\numberline {11.4}Prototipo y pruebas}{55}{subsection.11.4}%
+\contentsline {subsection}{\numberline {11.5}Beneficios cuantificables}{57}{subsection.11.5}%
+\contentsline {subsection}{\numberline {11.6}Riesgos y controles}{59}{subsection.11.6}%
+\contentsline {subsection}{\numberline {11.7}Requisitos de hardware y software}{59}{subsection.11.7}%
+\contentsline {section}{\numberline {12}Calidad de software e ISO 9001}{60}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Alcance y enfoque}{60}{subsection.12.1}%
+\contentsline {subsection}{\numberline {12.2}Procesos a estandarizar}{61}{subsection.12.2}%
+\contentsline {subsection}{\numberline {12.3}Documentación propuesta}{61}{subsection.12.3}%
+\contentsline {subsection}{\numberline {12.4}Puntos de control del proceso}{62}{subsection.12.4}%
+\contentsline {subsection}{\numberline {12.5}Gestión de riesgos}{62}{subsection.12.5}%
+\contentsline {subsection}{\numberline {12.6}Calidad del software}{63}{subsection.12.6}%
+\contentsline {paragraph}{Ciclo de vida.}{63}{section*.91}%
+\contentsline {paragraph}{Modelo de calidad.}{63}{section*.92}%
+\contentsline {paragraph}{Pruebas y trazabilidad.}{63}{section*.94}%
+\contentsline {paragraph}{Criterios de aceptación.}{63}{section*.96}%
+\contentsline {subsection}{\numberline {12.7}Relación con el BSC}{64}{subsection.12.7}%
+\contentsline {section}{\numberline {13}Plan de mejora continua y roadmap}{65}{section.13}%
+\contentsline {subsection}{\numberline {13.1}Enfoque PDCA}{65}{subsection.13.1}%
+\contentsline {subsection}{\numberline {13.2}Iniciativas y actividades}{66}{subsection.13.2}%
+\contentsline {subsection}{\numberline {13.3}Cronograma}{67}{subsection.13.3}%
+\contentsline {subsection}{\numberline {13.4}Hitos y metas}{69}{subsection.13.4}%
+\contentsline {subsection}{\numberline {13.5}Relación con el BSC y el BPM}{69}{subsection.13.5}%
+\contentsline {section}{\numberline {14}Matriz RACI}{70}{section.14}%
+\contentsline {paragraph}{Verificación.}{71}{section*.103}%
+\contentsline {section}{\numberline {15}Trazabilidad de extremo a extremo}{72}{section.15}%
+\contentsline {paragraph}{Lectura.}{72}{section*.105}%
+\contentsline {section}{\numberline {16}Conclusiones y lecciones aprendidas}{73}{section.16}%
+\contentsline {subsection}{\numberline {16.1}Conclusiones}{73}{subsection.16.1}%
+\contentsline {paragraph}{Lectura crítica.}{74}{section*.106}%
+\contentsline {subsection}{\numberline {16.2}Controles futuros y normalización organizacional}{74}{subsection.16.2}%
+\contentsline {subsection}{\numberline {16.3}Cumplimiento de los objetivos}{75}{subsection.16.3}%
+\contentsline {subsection}{\numberline {16.4}Lecciones aprendidas}{75}{subsection.16.4}%
+\contentsline {subsection}{\numberline {16.5}Limitaciones}{76}{subsection.16.5}%
+\contentsline {subsection}{\numberline {16.6}Trabajo futuro}{76}{subsection.16.6}%
+\contentsline {subsection}{\numberline {16.7}Trabajo en equipo}{77}{subsection.16.7}%
+\contentsline {section}{\numberline {A}Matriz de fuentes}{78}{section.A}%
+\contentsline {section}{\numberline {B}Registro de supuestos y datos simulados}{79}{section.B}%
+\contentsline {section}{\numberline {C}Entregables y archivos del proyecto}{80}{section.C}%
+\contentsline {section}{\numberline {D}Plan de trabajo y actas de reunión}{80}{section.D}%
+\contentsline {section}{\numberline {E}Evidencias complementarias}{82}{section.E}%

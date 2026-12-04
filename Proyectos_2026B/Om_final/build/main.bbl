@@ -401,10 +401,10 @@
       \verb https://busquedas.elperuano.pe/normaslegales/decreto-legislativo-que-aprueba-la-ley-de-gobierno-digital-decreto-legislativo-n-1412-1691026-1/
       \endverb
     \endentry
-    \entry{sedapar-nota}{misc}{}{}
+    \entry{sedapar-memoria}{misc}{}{}
       \name{author}{1}{}{%
-        {{hash=2191b4276225caf9158fabf3b324af5b}{%
-           family={{Servicio de Agua Potable y Alcantarillado de Arequipa}},
+        {{hash=4f354d297f035fffb4d23a05dbe6d219}{%
+           family={{Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}},
            familyi={S\bibinitperiod}}}%
       }
       \name{shortauthor}{1}{}{%
@@ -413,13 +413,13 @@
            familyi={S\bibinitperiod}}}%
       }
       \strng{namehash}{04ab17073937f32d989b1b27f5cba059}
-      \strng{fullhash}{2191b4276225caf9158fabf3b324af5b}
-      \strng{fullhashraw}{2191b4276225caf9158fabf3b324af5b}
+      \strng{fullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{fullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
       \strng{bibnamehash}{04ab17073937f32d989b1b27f5cba059}
-      \strng{authorbibnamehash}{2191b4276225caf9158fabf3b324af5b}
-      \strng{authornamehash}{2191b4276225caf9158fabf3b324af5b}
-      \strng{authorfullhash}{2191b4276225caf9158fabf3b324af5b}
-      \strng{authorfullhashraw}{2191b4276225caf9158fabf3b324af5b}
+      \strng{authorbibnamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authornamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
       \strng{shortauthorbibnamehash}{04ab17073937f32d989b1b27f5cba059}
       \strng{shortauthornamehash}{04ab17073937f32d989b1b27f5cba059}
       \strng{shortauthorfullhash}{04ab17073937f32d989b1b27f5cba059}
@@ -431,17 +431,16 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{howpublished}{Plataforma Digital Única del Estado Peruano}
-      \field{title}{Nota de prensa 010-2026}
-      \field{year}{2026}
+      \field{title}{Memoria anual 2022}
+      \field{year}{2023}
       \verb{urlraw}
-      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
+      \verb https://www.gob.pe/sedapar
       \endverb
       \verb{url}
-      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
+      \verb https://www.gob.pe/sedapar
       \endverb
     \endentry
-    \entry{sedapar-memoria}{report}{}{}
+    \entry{sedapar-nota}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=4f354d297f035fffb4d23a05dbe6d219}{%
            family={{Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}},
@@ -451,9 +450,6 @@
         {{un=0,uniquepart=base,hash=04ab17073937f32d989b1b27f5cba059}{%
            family={SEDAPAR},
            familyi={S\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}%
       }
       \strng{namehash}{04ab17073937f32d989b1b27f5cba059}
       \strng{fullhash}{4f354d297f035fffb4d23a05dbe6d219}
@@ -474,14 +470,14 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{title}{Memoria anual 2022}
-      \field{type}{techreport}
-      \field{year}{2023}
+      \field{howpublished}{Plataforma Digital Única del Estado Peruano}
+      \field{title}{Nota de prensa 010-2026}
+      \field{year}{2026}
       \verb{urlraw}
-      \verb https://www.gob.pe/sedapar
+      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
       \endverb
       \verb{url}
-      \verb https://www.gob.pe/sedapar
+      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
       \endverb
     \endentry
     \entry{rcd066}{report}{}{}
@@ -517,9 +513,9 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{number}{Resolución de Consejo Directivo N.° 066-2006-SUNASS-CD}
+      \field{number}{N.° 066-2006-SUNASS-CD}
       \field{title}{Reglamento General de Reclamos de Usuarios de Servicios de Saneamiento}
-      \field{type}{Resolución}
+      \field{type}{Resolución de Consejo Directivo}
       \field{year}{2006}
     \endentry
     \entry{rcd003}{report}{}{}
@@ -555,12 +551,12 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{number}{Resolución de Consejo Directivo N.° 003-2007-SUNASS-CD}
+      \field{number}{N.° 003-2007-SUNASS-CD}
       \field{title}{Reglamento General de Supervisión, Fiscalización y Sanción de las Empresas Prestadoras de Servicios de Saneamiento}
-      \field{type}{Resolución}
+      \field{type}{Resolución de Consejo Directivo}
       \field{year}{2007}
     \endentry
-    \entry{rcd061}{report}{}{}
+    \entry{rcd061}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=db99d144117212a48e2a478c29f8e174}{%
            family={{Superintendencia Nacional de Servicios de Saneamiento}},
@@ -570,9 +566,6 @@
         {{un=0,uniquepart=base,hash=f43ce50d2602b9c3660459fee930c6e0}{%
            family={SUNASS},
            familyi={S\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {SUNASS}%
       }
       \strng{namehash}{f43ce50d2602b9c3660459fee930c6e0}
       \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
@@ -593,9 +586,8 @@
       \field{labeldatesource}{}
       \field{labelnamesource}{shortauthor}
       \field{labeltitlesource}{title}
-      \field{note}{Diario Oficial El Peruano}
+      \field{howpublished}{Diario Oficial El Peruano}
       \field{title}{Resolución de Consejo Directivo N.° 061-2018-SUNASS-CD, que modifica el Reglamento de Calidad de la Prestación de los Servicios de Saneamiento y el Reglamento General de Reclamos}
-      \field{type}{techreport}
       \field{year}{2018}
     \endentry
     \entry{sunass149}{misc}{}{}

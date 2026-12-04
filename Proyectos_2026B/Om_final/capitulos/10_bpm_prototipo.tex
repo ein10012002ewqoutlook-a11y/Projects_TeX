@@ -1,8 +1,3 @@
-\providecommand{\evidencia}[3]{%
-  \begin{figure}[H]\centering
-  \IfFileExists{imagenes/evidencias/#1}{\includegraphics[width=0.88\textwidth]{imagenes/evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
-  \caption{#2}\label{#3}
-  \end{figure}}
 
 \subsection{Prototipo ejecutable en Camunda 8}
 \label{sec:prototipo}
@@ -57,10 +52,10 @@ Informe técnico & Registrar informe & Suministro (solo lectura), estado del med
 
 \paragraph{Flujo de datos.} Las variables del primer formulario alimentan al robot de validación; este agrega las variables de consolidación (por ejemplo \texttt{alertaConsumo} y \texttt{fechaLimite}) que se muestran en el análisis del caso; la decisión \texttt{requiereInspeccion} gobierna la compuerta; y el segundo robot lee las fechas para controlar el plazo y notificar al usuario.
 
-\paragraph{Evidencias de ejecución.} Las Figuras~\ref{fig:evtasklist}, \ref{fig:evanalisis} y~\ref{fig:evoperate} muestran la ejecución del proceso.
+\paragraph{Evidencias de ejecución.} Las Figuras~\ref{fig:evtasklist}, \ref{fig:evanalisis} y~\ref{fig:evoperate} muestran una ejecución completa del proceso el 4 de diciembre de 2026. El reclamo se registra en Tasklist (Figura~\ref{fig:evtasklist}); el robot de validación consolida el historial y sus resultados aparecen, en solo lectura, en el formulario de análisis, donde el analista marca que el caso requiere inspección (Figura~\ref{fig:evanalisis}); por último, Operate muestra la instancia finalizada tras recorrer la rama «Sí» de la compuerta (Figura~\ref{fig:evoperate}).
 
-\evidencia{evid_tasklist_registro.png}{Formulario de registro del reclamo en Tasklist.}{fig:evtasklist}
-\evidencia{evid_form_analisis.png}{Formulario de análisis con los datos consolidados por el robot.}{fig:evanalisis}
-\evidencia{evid_operate.png}{Instancia finalizada del proceso en Operate, con sus variables.}{fig:evoperate}
+\evidencia[width=0.8\textwidth, trim=265 0 234 0, clip]{tasklist_asistiryregistrar.png}{Tarea «Asistir y registrar en sistema único» en Tasklist, con el formulario de registro del reclamo completado.}{fig:evtasklist}
+\evidencia[width=0.8\textwidth, trim=265 0 234 0, clip]{datos_consolidados.png}{Tarea «Analizar caso con información consolidada» en Tasklist: datos consolidados por el robot y decisión de inspección.}{fig:evanalisis}
+\evidencia[width=\textwidth, trim=168 0 0 0, clip]{instancia_fin.png}{Instancia finalizada del proceso TO-BE en Operate: recorrido por la rama «Sí» e historial de la instancia.}{fig:evoperate}
 
 \noindent\textit{Nota:} los datos de usuarios y consumos usados en la demostración son simulados.

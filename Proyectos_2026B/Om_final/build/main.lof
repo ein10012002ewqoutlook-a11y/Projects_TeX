@@ -9,11 +9,11 @@
 \contentsline {figure}{\numberline {8}{\ignorespaces Evolución mensual simulada de P1.02 y C2.01.}}{34}{figure.caption.38}%
 \contentsline {figure}{\numberline {9}{\ignorespaces Modelo AS-IS en BPMN 2.0: atención de reclamos por facturación}}{41}{figure.caption.47}%
 \contentsline {figure}{\numberline {10}{\ignorespaces Modelo TO-BE en BPMN 2.0: atención de reclamos por facturación}}{44}{figure.caption.53}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Formulario de registro del reclamo en Tasklist.}}{49}{figure.caption.68}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Formulario de análisis con los datos consolidados por el robot.}}{50}{figure.caption.69}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Instancia finalizada del proceso en Operate, con sus variables.}}{50}{figure.caption.70}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Arquitectura del prototipo de automatización (elaboración propia).}}{53}{figure.caption.77}%
-\contentsline {figure}{\numberline {15}{\ignorespaces Consola del robot atendiendo los trabajos del proceso.}}{54}{figure.caption.81}%
-\contentsline {figure}{\numberline {16}{\ignorespaces Notificación simulada generada por el robot.}}{55}{figure.caption.82}%
-\contentsline {figure}{\numberline {17}{\ignorespaces Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}}{65}{figure.caption.100}%
-\contentsline {figure}{\numberline {18}{\ignorespaces Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}}{79}{figure.caption.114}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Tarea «Asistir y registrar en sistema único» en Tasklist, con el formulario de registro del reclamo completado.}}{50}{figure.caption.68}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Tarea «Analizar caso con información consolidada» en Tasklist: datos consolidados por el robot y decisión de inspección.}}{51}{figure.caption.69}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Instancia finalizada del proceso TO-BE en Operate: recorrido por la rama «Sí» e historial de la instancia.}}{52}{figure.caption.70}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Arquitectura del prototipo de automatización (elaboración propia).}}{55}{figure.caption.77}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Consola del robot: trabajo \texttt {validar-historial} completado y publicación del mensaje que inicia la instancia.}}{57}{figure.caption.81}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Consola del robot: trabajo \texttt {notificar-plazos} completado con la notificación simulada (flecha).}}{57}{figure.caption.82}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}}{68}{figure.caption.100}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Página de inicio de la Oficina Virtual de SEDAPAR (captura de pantalla; fecha de consulta: 4 de diciembre de 2026).}}{83}{figure.caption.114}%
