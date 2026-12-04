@@ -74,10 +74,10 @@ Cronograma de 24 meses y asignación de la matriz RACI & Propuesta del equipo. &
 \midrule
 Informe en LaTeX y PDF & Informe funcional-técnico del proyecto. \\
 \filacolor Excel del BSC & Cuadro de mando: misión y visión, objetivos, mapa, matriz de indicadores, metas, tablero y fichas. \\
-Modelos BPMN AS-IS y TO-BE & Carpeta \texttt{bpmn/}: modelos editables del proceso de reclamos; el TO-BE es ejecutable en Camunda 8. \\
+Modelos BPMN AS-IS y TO-BE & Carpeta \texttt{prototipo/}: modelos BPMN editables del proceso de reclamos (\texttt{bpmn/}; el TO-BE es ejecutable en Camunda 8), formularios (\texttt{formularios/}) y robots (\texttt{rpa/}). \\
 \filacolor Formularios de Camunda & Registro del reclamo, análisis del caso e informe técnico. \\
 Robot de software & Programa en Python con los datos simulados y las instrucciones de ejecución. \\
-\filacolor Plan de trabajo & \texttt{Plan\_de\_trabajo\_SEDAPAR.xlsx}: actividades, responsables, cronograma y reuniones (anexo~\ref{anx:plantrabajo}). \\
+\filacolor Plan de trabajo & \texttt{hojas\_calculo/Plan\_de\_trabajo\_SEDAPAR.xlsx}: actividades, responsables, cronograma y reuniones (anexo~\ref{anx:plantrabajo}). \\
 Evidencias & Capturas de la ejecución, respaldos de las fuentes y actas de reunión. \\
 \bottomrule
 \end{tabularx}
@@ -168,7 +168,7 @@ Las capturas de la ejecución del proceso y del robot figuran en los capítulos~
 
 \providecommand{\evidencia}[3]{%
   \begin{figure}[H]\centering
-  \IfFileExists{evidencias/#1}{\includegraphics[width=0.88\textwidth]{evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
+  \IfFileExists{imagenes/evidencias/#1}{\includegraphics[width=0.88\textwidth]{imagenes/evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
   \caption{#2}\label{#3}
   \end{figure}}
 \evidencia{evid_oficina_virtual.png}{Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}{fig:evofv}

@@ -3,7 +3,7 @@
 
 Uso: python3 gen_bpmn.py <dir_proyecto> [--force]
 
-Escribe figuras/bpmn_asis.tex, figuras/bpmn_tobe.tex y bpmn/*.bpmn.
+Escribe figuras/bpmn_asis.tex, figuras/bpmn_tobe.tex y prototipo/bpmn/*.bpmn.
 Protección: guarda el hash de cada archivo generado en
 herramientas/.bpmn_generado.sha256. Si un archivo destino fue modificado a mano
 desde la última generación, el script se detiene sin escribir nada (salvo --force).
@@ -382,14 +382,14 @@ T.flow('TOBE_F10', 'TOBE_t8', 'R', 'TOBE_e2', 'L')
 T.mflow('TOBE_M1', 'TOBE_t1', 'B', 'TOBE_s2', 'T', 'Datos del reclamo')
 T.mflow('TOBE_M2', 'TOBE_t8', 'T', 'TOBE_c1', 'B', 'Notificación digital')
 
-os.makedirs(os.path.join(ROOT, 'bpmn'), exist_ok=True)
+os.makedirs(os.path.join(ROOT, 'prototipo', 'bpmn'), exist_ok=True)
 HASHF = os.path.join(ROOT, 'herramientas', '.bpmn_generado.sha256')
 prev = json.load(open(HASHF)) if os.path.exists(HASHF) else {}
 outputs = {}
 for D, fig, bp, msgs in [
-    (A, 'figuras/bpmn_asis.tex', 'bpmn/SEDAPAR_reclamos_ASIS.bpmn',
+    (A, 'figuras/bpmn_asis.tex', 'prototipo/bpmn/SEDAPAR_reclamos_ASIS.bpmn',
      [('Msg_ASIS_reclamo', 'reclamo-recibido'), ('Msg_ASIS_resolucion', 'resolucion-notificada')]),
-    (T, 'figuras/bpmn_tobe.tex', 'bpmn/SEDAPAR_reclamos_TOBE.bpmn',
+    (T, 'figuras/bpmn_tobe.tex', 'prototipo/bpmn/SEDAPAR_reclamos_TOBE.bpmn',
      [('Msg_TOBE_reclamo', 'reclamo-recibido'), ('Msg_TOBE_notificacion', 'notificacion-resolucion')]),
 ]:
     outputs[fig] = D.tikz()

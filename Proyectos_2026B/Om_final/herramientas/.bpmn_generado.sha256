@@ -1,6 +1,6 @@
 {
  "figuras/bpmn_asis.tex": "6566a39d3335733f50361dd79b764c16d34f14cc72442961e7090d363e539d10",
- "bpmn/SEDAPAR_reclamos_ASIS.bpmn": "f537013dc95c0735ad0dece056815ae922be70473f4842016e76a8db2d0f5974",
+ "prototipo/bpmn/SEDAPAR_reclamos_ASIS.bpmn": "f537013dc95c0735ad0dece056815ae922be70473f4842016e76a8db2d0f5974",
  "figuras/bpmn_tobe.tex": "5e59edf36268ca66105fecabc5d50ca39fc45dc6de6ba648c225bed93900ec9a",
- "bpmn/SEDAPAR_reclamos_TOBE.bpmn": "5de7d2589e260099b712c14f6960dd61ecc2d47b525acd4ed10bc1d17ffcba8a"
+ "prototipo/bpmn/SEDAPAR_reclamos_TOBE.bpmn": "5de7d2589e260099b712c14f6960dd61ecc2d47b525acd4ed10bc1d17ffcba8a"
 }

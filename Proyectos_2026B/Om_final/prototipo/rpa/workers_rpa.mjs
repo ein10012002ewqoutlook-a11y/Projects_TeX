@@ -7,7 +7,7 @@
  *   notificar-plazos   -> TOBE_t8 "Notificar y controlar plazos (RPA)"
  *
  * Sin dependencias: usa la API REST v2 de Camunda 8 con fetch (Node >= 18).
- *   node rpa/workers_rpa.mjs
+ *   node prototipo/rpa/workers_rpa.mjs
  *
  * IMPORTANTE - DATOS SIMULADOS (SUPUESTOS):
  *   El consumo, el historial, el umbral de alerta y el plazo de respuesta

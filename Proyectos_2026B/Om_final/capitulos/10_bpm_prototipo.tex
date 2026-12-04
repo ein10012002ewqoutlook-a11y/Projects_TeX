@@ -1,6 +1,6 @@
 \providecommand{\evidencia}[3]{%
   \begin{figure}[H]\centering
-  \IfFileExists{evidencias/#1}{\includegraphics[width=0.88\textwidth]{evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
+  \IfFileExists{imagenes/evidencias/#1}{\includegraphics[width=0.88\textwidth]{imagenes/evidencias/#1}}{\fbox{\parbox[c][3.6cm][c]{0.8\textwidth}{\centering\textit{Insertar captura: \detokenize{#1}}}}}
   \caption{#2}\label{#3}
   \end{figure}}
 
@@ -9,7 +9,7 @@
 
 Además del diagrama, el modelo TO-BE se desplegó como proceso ejecutable para comprobar que el flujo y los formularios funcionan de extremo a extremo. El prototipo se ejecutó en Camunda 8 (versión autoadministrada local, \textit{c8run}) con Camunda Modeler como herramienta de modelado \parencite{camunda8}. Las dos tareas automáticas del carril del sistema las atiende un robot de software, descrito en el capítulo~\ref{sec:rpa}.
 
-\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada elemento del modelo. El archivo \texttt{bpmn/SEDAPAR\_reclamos\_TOBE.bpmn} usa la sintaxis de Camunda 8 (\texttt{zeebe:formDefinition} para los formularios y \texttt{zeebe:taskDefinition} para los robots). Como el usuario es un participante externo, la instancia se inicia al publicar el mensaje \texttt{reclamo-recibido} en la API REST de Camunda, lo que representa el envío del reclamo desde la Oficina Virtual o la ventanilla.
+\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada elemento del modelo. El archivo \texttt{prototipo/bpmn/SEDAPAR\_reclamos\_TOBE.bpmn} usa la sintaxis de Camunda 8 (\texttt{zeebe:formDefinition} para los formularios y \texttt{zeebe:taskDefinition} para los robots). Como el usuario es un participante externo, la instancia se inicia al publicar el mensaje \texttt{reclamo-recibido} en la API REST de Camunda, lo que representa el envío del reclamo desde la Oficina Virtual o la ventanilla.
 
 \begin{table}[H]
 \centering
