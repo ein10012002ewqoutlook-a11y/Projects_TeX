@@ -5,3 +5,4 @@ img/
 *.bpmn
 *.xml
 *.md
+!prototipo/rpa/README.md
