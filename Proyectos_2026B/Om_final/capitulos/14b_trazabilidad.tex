@@ -1,0 +1,33 @@
+\section{Trazabilidad de extremo a extremo}
+\label{sec:trazabilidad}
+
+La Tabla~\ref{tab:traza-e2e} sigue tres hilos completos del informe, desde la evidencia documental hasta la forma en que se verifica el resultado. Cada eslabón ya figura en los capítulos anteriores; la tabla solo los reúne e indica dónde está cada uno. Las cifras de verificación son las de la medición simulada del capítulo~\ref{sec:kpi}.
+
+\begin{table}[H]
+\centering
+\caption{Matriz de trazabilidad de extremo a extremo}
+\label{tab:traza-e2e}
+\scriptsize
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{2.3cm}YYY}
+\toprule
+\rowcolor{azulsed} \cabecera{Eslabón} & \cabecera{Cadena 1: plazos de reclamos} & \cabecera{Cadena 2: tiempo de resolución} & \cabecera{Cadena 3: canal digital} \\
+\midrule
+Evidencia (anexo~\ref{anx:fuentes}) & EV-08: medidas correctivas de SUNASS por facturación (2026) & EV-06: 37\,\% de micromedidores obsoletos (estudio tarifario) & EV-07: Oficina Virtual con seguimiento de solicitudes \\
+\filacolor Hallazgo (Tabla~\ref{tab:foda}) & D1: deficiencias de facturación observadas por SUNASS & D4: micromedidores obsoletos que afectan la facturación & F1: Oficina Virtual existente (con O2 y O3) \\
+Asunto estratégico (Tabla~\ref{tab:asuntos}) & 1. Micromedición y facturación & 1. Micromedición y facturación & 6. Canales digitales \\
+\filacolor Tema estratégico (Tabla~\ref{tab:temas}) & Eficiencia en medición y facturación & Eficiencia en medición y facturación & Transformación digital \\
+Objetivo BSC (Tabla~\ref{tab:objetivos}) & P1: optimizar el proceso de atención de reclamos y facturación & P1: optimizar el proceso de atención de reclamos y facturación & C2: ampliar el uso de canales digitales de atención \\
+\filacolor Estrategia e iniciativa (Tablas~\ref{tab:estrategias} y~\ref{tab:inis}) & E1; INI2 (RPA y alertas de plazo) & E1; INI1 e INI2 & E5; INI8 (promoción de la Oficina Virtual) \\
+KPI y meta (Tabla~\ref{tab:metas}) & P1.02: de 72\,\% a 85\,\% de reclamos en plazo a 12 meses & P1.01: de 14 a 10 días hábiles a 12 meses & C2.01: de 15\,\% a 30\,\% de solicitudes digitales a 12 meses \\
+\filacolor Proceso crítico (sec.~\ref{sec:seleccion}) & Atención de reclamos por facturación & Atención de reclamos por facturación & Atención de reclamos por facturación \\
+Problema AS-IS (Tabla~\ref{tab:problemas}) & PA4: ausencia de alertas de vencimiento de plazos & PA2 y PA3: derivación física e historial disperso & PA1 y PA7: registro en papel y sin consulta del estado \\
+\filacolor Cambio TO-BE (Tabla~\ref{tab:comparacion}) & M3: alertas automáticas (robot \texttt{notificar-plazos}) & M2: consolidación automática (robot \texttt{validar-historial}) & M1: registro único por la Oficina Virtual o en ventanilla \\
+Control y documento (cap.~\ref{sec:iso}) & PC5; bitácora R-ATC-01 & PC2; bitácora R-ATC-01 & PC1; formato F-ATC-01 \\
+\filacolor Verificación & Pruebas T7 a T9 (Tabla~\ref{tab:rpapruebas}); hito H3: 84\,\% a los 12 meses, semáforo verde (simulado) & Pruebas T1 a T6; hito H2; 10,5 días a los 12 meses, semáforo amarillo (simulado) & Prototipo ejecutado en Camunda (sec.~\ref{sec:prototipo}); hito H3: 31\,\% a los 12 meses, semáforo verde (simulado) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Lectura.} Las tres cadenas se cierran sin saltos: cada evidencia origina un hallazgo, que llega a un objetivo con indicador y meta, a un problema concreto del proceso, a un cambio del modelo TO-BE y a una forma de comprobarlo. La cadena 2 muestra además el límite señalado en las conclusiones: el robot acorta el tiempo de resolución, pero la causa de origen (los medidores obsoletos de D4) solo se corrige con la renovación de micromedidores (INI5), cuyo avance se mide con P3.01.

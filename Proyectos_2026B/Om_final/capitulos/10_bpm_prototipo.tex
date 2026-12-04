@@ -9,7 +9,7 @@
 
 Además del diagrama, el modelo TO-BE se desplegó como proceso ejecutable para comprobar que el flujo y los formularios funcionan de extremo a extremo. El prototipo se ejecutó en Camunda 8 (versión autoadministrada local, \textit{c8run}) con Camunda Modeler como herramienta de modelado \parencite{camunda8}. Las dos tareas automáticas del carril del sistema las atiende un robot de software, descrito en el capítulo~\ref{sec:rpa}.
 
-\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada tarea.
+\paragraph{Correspondencia entre el modelo y el prototipo.} La Tabla~\ref{tab:protomap} indica cómo se implementó cada elemento del modelo. El archivo \texttt{bpmn/SEDAPAR\_reclamos\_TOBE.bpmn} usa la sintaxis de Camunda 8 (\texttt{zeebe:formDefinition} para los formularios y \texttt{zeebe:taskDefinition} para los robots). Como el usuario es un participante externo, la instancia se inicia al publicar el mensaje \texttt{reclamo-recibido} en la API REST de Camunda, lo que representa el envío del reclamo desde la Oficina Virtual o la ventanilla.
 
 \begin{table}[H]
 \centering
@@ -21,20 +21,22 @@ Además del diagrama, el modelo TO-BE se desplegó como proceso ejecutable para 
 \toprule
 \rowcolor{azulsed} \cabecera{Tarea del modelo} & \cabecera{Tipo en Camunda} & \cabecera{Implementación} \\
 \midrule
-Presentar reclamo & Tarea de usuario & Formulario de registro del reclamo (Tasklist) \\
-\filacolor Asistir y registrar en sistema único & Tarea manual & Sin formulario: no requiere acción en Tasklist \\
-Validar datos y consolidar historial (RPA) & Tarea de servicio & Robot de tipo de trabajo \texttt{validar-historial} \\
-\filacolor Analizar caso con información consolidada & Tarea de usuario & Formulario de análisis, con los datos consolidados por el robot \\
-¿Requiere inspección? & Compuerta exclusiva & Decisión según la variable \texttt{requiereInspeccion} \\
-\filacolor Inspeccionar con orden digital & Tarea manual & Sin formulario \\
-Registrar informe en el sistema & Tarea de usuario & Formulario de informe técnico \\
+Presentar reclamo (pool Usuario) & Tarea de un participante externo & No se ejecuta: el usuario está fuera del motor; su envío se representa con el mensaje que inicia la instancia \\
+\filacolor Reclamo recibido & Evento de inicio de mensaje & Mensaje \texttt{reclamo-recibido} \\
+Asistir y registrar en sistema único & Tarea de usuario & Formulario de registro del reclamo (Tasklist) \\
+\filacolor Validar datos y consolidar historial (RPA) & Tarea de servicio & Robot de tipo de trabajo \texttt{validar-historial} \\
+Analizar caso con información consolidada & Tarea de usuario & Formulario de análisis, con los datos consolidados por el robot \\
+\filacolor ¿Requiere inspección? & Compuerta exclusiva divergente & Rama «Sí» con la condición \texttt{=requiereInspeccion = true}; rama «No» por defecto \\
+Inspeccionar con orden digital & Tarea manual & Sin formulario \\
+\filacolor Registrar informe en el sistema & Tarea de usuario & Formulario de informe técnico \\
+(sin nombre) & Compuerta exclusiva convergente & Une las ramas «Sí» y «No» antes de la resolución \\
 \filacolor Elaborar y emitir resolución con plantilla & Tarea manual & Sin formulario \\
 Notificar y controlar plazos (RPA) & Tarea de servicio & Robot de tipo de trabajo \texttt{notificar-plazos} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-\paragraph{Formularios.} Se construyeron tres formularios de Camunda, cuyos campos se resumen en la Tabla~\ref{tab:formularios}. Los campos con la misma clave comparten el valor entre tareas: por ejemplo, el número de suministro que se escribe al presentar el reclamo aparece, en solo lectura, en las tareas de análisis y de informe técnico.
+\paragraph{Formularios.} Se construyeron tres formularios de Camunda, cuyos campos se resumen en la Tabla~\ref{tab:formularios}. Los campos con la misma clave comparten el valor entre tareas: por ejemplo, el número de suministro que se escribe al registrar el reclamo aparece, en solo lectura, en las tareas de análisis y de informe técnico.
 
 \begin{table}[H]
 \centering
@@ -46,7 +48,7 @@ Notificar y controlar plazos (RPA) & Tarea de servicio & Robot de tipo de trabaj
 \toprule
 \rowcolor{azulsed} \cabecera{Formulario} & \cabecera{Tarea} & \cabecera{Campos (clave de la variable)} \\
 \midrule
-Registro del reclamo & Presentar reclamo & Nombre completo (\texttt{nombre}), DNI (\texttt{dni}), n.º de suministro (\texttt{suministro}), periodo facturado (\texttt{periodo}), motivo del reclamo (\texttt{motivo}: medidor, fuga, lectura u otro) y descripción (\texttt{descripcion}, opcional). \\
+Registro del reclamo & Asistir y registrar en sistema único & Nombre completo (\texttt{nombre}), DNI (\texttt{dni}), n.º de suministro (\texttt{suministro}), periodo facturado (\texttt{periodo}), motivo del reclamo (\texttt{motivo}: medidor, fuga, lectura u otro) y descripción (\texttt{descripcion}, opcional). \\
 \filacolor Análisis del caso & Analizar caso & En solo lectura: suministro y los datos consolidados por el robot (titular, resultado de la validación, consumo del periodo, consumo promedio, variación, alerta de consumo, sugerencia de inspección, fecha límite y resumen del historial). Editables: observaciones del análisis (\texttt{observaciones}), \textit{¿requiere inspección?} (\texttt{requiereInspeccion}) y justificación (\texttt{justificacion}). \\
 Informe técnico & Registrar informe & Suministro (solo lectura), estado del medidor (\texttt{estadoMedidor}: operativo, defectuoso u obsoleto), lectura actual (\texttt{lecturaActual}) y conclusión técnica (\texttt{conclusion}). \\
 \bottomrule

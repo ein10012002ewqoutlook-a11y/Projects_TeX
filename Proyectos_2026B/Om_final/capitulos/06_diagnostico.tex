@@ -1,4 +1,5 @@
 \section{Diagnóstico organizacional}
+\label{sec:diagnostico}
 
 \subsection{Contexto del área de estudio}
 
@@ -15,7 +16,7 @@ Estos hechos muestran que el desafío no es solo de atención al usuario: el cum
 
 \subsection{Análisis externo (PESTEL)}
 
-Se consignan únicamente los factores para los cuales se cuenta con información documentada. No se incluyen los factores sociales ni tecnológicos, porque en esta etapa no se dispone de fuentes verificables sobre ellos; podrán incorporarse tras el levantamiento de información en campo.
+Se consignan únicamente factores con información documentada. Para los factores social y tecnológico no se encontraron datos específicos del Área de Servicio al Cliente, por lo que se usan fuentes regionales y nacionales: el consumo de agua por distrito en Arequipa y el acceso a las TIC en los hogares del país, junto con el marco de gobierno digital del Estado.
 
 \begin{table}[H]
 \centering
@@ -28,12 +29,16 @@ Se consignan únicamente los factores para los cuales se cuenta con información
 \rowcolor{azulsed} \cabecera{Factor} & \cabecera{Hallazgo documentado} & \cabecera{Efecto} \\
 \midrule
 Político & SUNASS ejecutó 149 acciones de supervisión a prestadores de saneamiento en Arequipa durante 2024 \parencite{sunass149}. & Amenaza \\
-\filacolor Económico & El estudio tarifario 2021--2026 contempla un programa de inversiones de aproximadamente S/ 412,2 millones para mejorar la calidad y la continuidad del servicio \parencite{inversion,tarifario}. & Oportunidad \\
-Ecológico & Lluvias, crecidas y turbiedad en las fuentes de captación afectaron a unas 30\,000 conexiones \parencite{lluvias}. & Amenaza \\
+\filacolor Social & Con información de SEDAPAR, la SUNASS reportó para el primer trimestre de 2026 consumos muy distintos entre distritos de Arequipa: desde menos de 120 litros por habitante al día en Paucarpata o Socabaya hasta 195,7 litros en Mejía, frente a los 100 litros que recomienda la OMS \parencite{andina2026consumo}. & Amenaza \\
+Económico & El estudio tarifario 2021--2026 contempla un programa de inversiones de aproximadamente S/ 412,2 millones para mejorar la calidad y la continuidad del servicio \parencite{inversion,tarifario}. & Oportunidad \\
+\filacolor Ecológico & Lluvias, crecidas y turbiedad en las fuentes de captación afectaron a unas 30\,000 conexiones \parencite{lluvias}. & Amenaza \\
+Tecnológico & En el IV trimestre de 2025, el 95,7\,\% de los hogares del país tenía telefonía móvil y el 60,1\,\% internet (63,1\,\% en el resto urbano); el 82,0\,\% de la población de 6 y más años usó internet, el 89,2\,\% de ella a través del celular \parencite{inei2026tic}. El Decreto Legislativo 1412 establece el marco de gobierno digital para la digitalización de procesos y servicios del Estado \parencite{dl1412}. & Oportunidad \\
 \filacolor Legal & Reglamentos de SUNASS sobre reclamos, supervisión y sanción, y sobre calidad de la prestación, con plazos obligatorios y sanciones por incumplimiento \parencite{rcd066,rcd003,rcd061}. & Amenaza \\
 \bottomrule
 \end{tabularx}
 \end{table}
+
+\noindent\textit{Interpretación del equipo:} el factor social se califica como amenaza porque la alta variabilidad del consumo entre distritos dificulta distinguir un consumo real elevado de un error de medición o facturación; por eso el robot del capítulo~\ref{sec:rpa} compara cada reclamo con el historial propio del suministro y no con un promedio general. Esta relación con los reclamos es una hipótesis del equipo; la fuente solo reporta los consumos. Los datos tecnológicos son nacionales y deberán contrastarse con información de Arequipa.
 
 \subsection{Análisis interno y FODA}
 
@@ -50,8 +55,8 @@ La matriz FODA de la Tabla~\ref{tab:foda} incluye solo hallazgos que cuentan con
 \rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Formulación} & \cabecera{Fuente} \\
 \midrule
 \multicolumn{3}{l}{\cellcolor{green!12}\textbf{Fortalezas}} \\
-F1 & Cuenta con la Oficina Virtual, que permite el seguimiento de las solicitudes y la estandarización de los documentos presentados por los usuarios. & SEDAPAR \parencite{sedapar-nota} \\
-F2 & Dispone de un programa de inversiones, de aproximadamente S/ 412,2 millones, orientado a mejorar la calidad, la continuidad y la sostenibilidad de los servicios. & SUNASS \parencite{inversion} \\
+F1 & Cuenta con la Oficina Virtual, que permite el seguimiento de las solicitudes y la estandarización de los documentos presentados por los usuarios. & \parencite{sedapar-nota} \\
+F2 & Dispone de un programa de inversiones, de aproximadamente S/ 412,2 millones, orientado a mejorar la calidad, la continuidad y la sostenibilidad de los servicios. & \parencite{inversion} \\
 \midrule
 \multicolumn{3}{l}{\cellcolor{red!10}\textbf{Debilidades}} \\
 D1 & Deficiencias en facturación, acceso al servicio y comunicación de interrupciones, observadas en supervisiones de SUNASS que derivaron en procesos sancionadores y medidas correctivas. & \parencite{sunass149,ods001,ods006} \\
@@ -64,10 +69,11 @@ D6 & Continuidad del servicio con niveles críticos en algunas provincias del á
 \multicolumn{3}{l}{\cellcolor{blue!8}\textbf{Oportunidades}} \\
 O1 & Los informes de supervisión, las medidas correctivas y el estudio tarifario de SUNASS ofrecen un diagnóstico público de brechas y metas que orienta la priorización de mejoras. & \parencite{sunass149,ods001,tarifario} \\
 O2 & Posibilidad de ampliar y fortalecer los canales digitales a partir de la Oficina Virtual ya existente (oportunidad derivada de F1). & \parencite{sedapar-nota} \\
+O3 & Alto acceso a telefonía móvil (95,7\,\% de los hogares del país) y uso de internet mayoritariamente por celular, junto con un marco normativo de gobierno digital. & \parencite{inei2026tic,dl1412} \\
 \midrule
 \multicolumn{3}{l}{\cellcolor{orange!12}\textbf{Amenazas}} \\
 A1 & Régimen de supervisión y sanción de SUNASS, con riesgo de nuevas multas y medidas correctivas si se incumplen metas y plazos. & \parencite{rcd003,ods001,ods006} \\
-A2 & Eventos climáticos (lluvias, crecidas, turbiedad) que interrumpen el servicio, como los que afectaron a unas 30\,000 conexiones. & SUNASS \parencite{lluvias} \\
+A2 & Eventos climáticos (lluvias, crecidas, turbiedad) que interrumpen el servicio, como los que afectaron a unas 30\,000 conexiones. & \parencite{lluvias} \\
 \bottomrule
 \end{tabularx}
 \end{table}

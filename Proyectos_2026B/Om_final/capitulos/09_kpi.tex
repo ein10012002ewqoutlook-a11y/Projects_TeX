@@ -49,24 +49,24 @@ El semáforo se asigna así: \textbf{verde} si el avance es de 90\,\% o más, \t
 \label{tab:metas}
 \small
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{>{\bfseries}p{1.2cm}Y c p{2.6cm} p{2.4cm} p{2.4cm}}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.2cm}Y c p{2.0cm} p{1.65cm} p{1.65cm} p{2.3cm}}
 \toprule
-\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Unidad} & \cabecera{Mejora} & \cabecera{Línea base} & \cabecera{Meta 12 meses} & \cabecera{Meta 24 meses} \\
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Unidad} & \cabecera{Mejora} & \cabecera{Línea base} & \cabecera{Meta 12 meses} & \cabecera{Meta 24 meses} & \cabecera{Evidencia} \\
 \midrule
-P1.01 & días hábiles & $\downarrow$ & 14 (sim.) & 10 & 7 \\
-\filacolor P1.02 & \% & $\uparrow$ & 72 (sim.) & 85 & 95 \\
-P2.01 & \% & $\uparrow$ & 60 (sim.) & 85 & 95 \\
-\filacolor P2.02 & \% & $\uparrow$ & 70 (sim.) & 90 & 98 \\
-P3.01 & \% & $\downarrow$ & 37 (*) & 30 & 22 \\
-\filacolor P3.02 & \% & $\downarrow$ & 32 (*) & 30 & 27 \\
-C1.01 & escala 1--5 & $\uparrow$ & 3,1 (sim.) & 3,6 & 4 \\
-\filacolor C1.02 & reclamos & $\downarrow$ & 18 (sim.) & 14 & 11 \\
-C2.01 & \% & $\uparrow$ & 15 (sim.) & 30 & 45 \\
-\filacolor C2.02 & miles & $\uparrow$ & 20 (sim.) & 35 & 50 \\
+P1.01 & días hábiles & $\downarrow$ & 14 (sim.) & 10 & 7 & EV-03, EV-08 \\
+\filacolor P1.02 & \% & $\uparrow$ & 72 (sim.) & 85 & 95 & EV-01, EV-08 \\
+P2.01 & \% & $\uparrow$ & 60 (sim.) & 85 & 95 & EV-02 \\
+\filacolor P2.02 & \% & $\uparrow$ & 70 (sim.) & 90 & 98 & EV-02 \\
+P3.01 & \% & $\downarrow$ & 37 (*) & 30 & 22 & EV-06 \\
+\filacolor P3.02 & \% & $\downarrow$ & 32 (*) & 30 & 27 & EV-06 \\
+C1.01 & escala 1--5 & $\uparrow$ & 3,1 (sim.) & 3,6 & 4 & EV-02, EV-03 \\
+\filacolor C1.02 & reclamos & $\downarrow$ & 18 (sim.) & 14 & 11 & EV-03 \\
+C2.01 & \% & $\uparrow$ & 15 (sim.) & 30 & 45 & EV-07, EV-09 \\
+\filacolor C2.02 & miles & $\uparrow$ & 20 (sim.) & 35 & 50 & EV-07, EV-09 \\
 \bottomrule
 \end{tabularx}
 \end{table}
-\noindent\textit{(*) Dato con respaldo documental. (sim.) Valor simulado.}
+\noindent\textit{(*) Dato con respaldo documental. (sim.) Valor simulado. La columna Evidencia remite a la matriz de fuentes (anexo~\ref{anx:fuentes}) y sustenta el hallazgo que origina el objetivo, no la línea base simulada.}
 
 \subsection{Medición del primer año (simulada)}
 
@@ -116,7 +116,7 @@ La Figura~\ref{fig:evolucion} muestra la evolución mensual simulada de dos indi
 
 \subsection{Iniciativas por estrategia}
 
-Las iniciativas concretan cada estrategia y se desarrollarán en el cronograma (diagrama de Gantt) y en la matriz RACI del plan de mejora.
+Las iniciativas concretan cada estrategia y se desarrollarán en el cronograma (diagrama de Gantt) y en la matriz RACI del plan de mejora. La última fila no corresponde a una estrategia seleccionada, sino directamente al objetivo P4 (continuidad del servicio).
 
 \begin{table}[H]
 \centering
@@ -129,13 +129,71 @@ Las iniciativas concretan cada estrategia y se desarrollarán en el cronograma (
 \rowcolor{azulsed} \cabecera{Estr.} & \cabecera{Iniciativa} & \cabecera{Responsable} & \cabecera{Indicador} \\
 \midrule
 E1 & Rediseñar y estandarizar el proceso de reclamos con registro único y seguimiento de plazos. & Jefatura de Servicio al Cliente & P1.01, P1.02 \\
-\filacolor E1 & Automatizar con RPA el registro de reclamos y las alertas de vencimiento de plazos. & TI & P1.02 \\
+\filacolor E1 & Automatizar con RPA la validación y consolidación del historial, la notificación de la resolución y las alertas de vencimiento de plazos. & TI & P1.02 \\
 E2 & Implementar notificaciones automáticas de cortes por canales digitales. & Operaciones y Comunicaciones & P2.01 \\
 \filacolor E2 & Registrar las interrupciones en el sistema de SUNASS dentro del plazo, con control diario. & Operaciones y TI & P2.02 \\
 E3 & Renovar progresivamente los micromedidores obsoletos, priorizando zonas críticas. & Gestión Comercial & P3.01 \\
 \filacolor E3 & Detectar fugas y revisar la sectorización para reducir el agua no facturada. & Operaciones & P3.02 \\
 E4 & Medir la satisfacción con encuestas trimestrales y retroalimentar al personal. & Jefatura de Servicio al Cliente & C1.01, C1.02 \\
 \filacolor E5 & Promover la Oficina Virtual entre los usuarios y simplificar sus trámites en línea. & Servicio al Cliente y TI & C2.01, C2.02 \\
+(P4) & Acordar con Operaciones un protocolo de comunicación al usuario y de abastecimiento alternativo ante emergencias. & Jefatura de Servicio al Cliente y Operaciones & P4.01, P4.02 \\
 \bottomrule
 \end{tabularx}
 \end{table}
+
+\subsection{Indicadores complementarios}
+\label{sec:kpicomp}
+
+Para que cada objetivo del BSC tenga al menos un indicador, la Tabla~\ref{tab:kpicomp} define los de los objetivos que no forman parte de las cinco estrategias seleccionadas: I1, I2, P4, F1 y F2. La Tabla~\ref{tab:metascomp} presenta sus líneas base, metas e iniciativas. A diferencia de los indicadores anteriores, \textbf{no tienen medición simulada}: su seguimiento comienza con la actividad A12 del roadmap. Solo F1.01 y F1.02 tienen línea base documentada; las demás son \textbf{supuestos explícitos del equipo}, marcados como (sup.), que deberán reemplazarse por la medición real del primer mes de seguimiento.
+
+\begin{table}[H]
+\centering
+\caption{Definición de los indicadores complementarios}
+\label{tab:kpicomp}
+\scriptsize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.95cm}p{0.6cm}p{3.3cm}Y p{2.0cm} p{1.5cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Obj.} & \cabecera{Indicador} & \cabecera{Fórmula y unidad} & \cabecera{Responsable} & \cabecera{Frecuencia} \\
+\midrule
+I1.01 & I1 & Personal del área capacitado en normativa de SUNASS & Personal capacitado / personal del área $\times$ 100 (\%) & RR.\,HH. & Semestral \\
+\filacolor I1.02 & I1 & Nota promedio en la evaluación de normativa y procedimientos & Promedio de las notas de la evaluación (escala 0--20) & RR.\,HH. & Semestral \\
+I2.01 & I2 & Reclamos registrados en el sistema único & Reclamos registrados en el sistema / reclamos recibidos $\times$ 100 (\%) & TI & Mensual \\
+\filacolor I2.02 & I2 & Reclamos con control automático de plazo & Reclamos con alerta activa del robot / reclamos en trámite $\times$ 100 (\%) & TI & Mensual \\
+P4.01 & P4 & Continuidad promedio del servicio & Suma de horas diarias de servicio por sector / N.º de sectores (h/día) & Operaciones & Mensual \\
+\filacolor P4.02 & P4 & Tiempo promedio de restablecimiento tras una emergencia & Suma de horas hasta restablecer el servicio / N.º de emergencias (h) & Operaciones & Trimestral \\
+F1.01 & F1 & Monto de multas impuestas por SUNASS & Suma de las multas del año (S/) & Gerencia & Anual \\
+\filacolor F1.02 & F1 & Medidas correctivas impuestas por SUNASS & N.º de medidas correctivas recibidas en el año & Gerencia & Anual \\
+F2.01 & F2 & Variación del volumen facturado & (Volumen facturado del periodo $-$ volumen facturado de la línea base) / volumen facturado de la línea base $\times$ 100, a igual volumen producido (\%) & Gestión Comercial & Trimestral \\
+\filacolor F2.02 & F2 & Ejecución del programa de inversiones & Monto ejecutado / monto programado del periodo $\times$ 100 (\%) & Gerencia & Anual \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Línea base, metas, iniciativas y evidencia de los indicadores complementarios}
+\label{tab:metascomp}
+\scriptsize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.95cm}c p{2.2cm} Y Y p{1.6cm} p{1.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Mejora} & \cabecera{Línea base} & \cabecera{Meta 12 meses} & \cabecera{Meta 24 meses} & \cabecera{Iniciativa} & \cabecera{Evidencia} \\
+\midrule
+I1.01 & $\uparrow$ & 40\,\% (sup.) & 100\,\% del personal del área (prop.) & 100\,\% con actualización anual (prop.) & A4 & EV-02, EV-03 \\
+\filacolor I1.02 & $\uparrow$ & 12 (sup.) & 14 o más (prop.) & 16 o más (prop.) & A4 & EV-02, EV-03 \\
+I2.01 & $\uparrow$ & 0\,\% (sup.: registro en papel, modelo AS-IS) & 100\,\% (prop.; robot en operación desde el hito H2) & 100\,\% (prop.) & INI1, INI2 & EV-07, EV-08 \\
+\filacolor I2.02 & $\uparrow$ & 0\,\% (sup.: sin alertas, problema PA4) & 100\,\% (prop.) & 100\,\% (prop.) & INI2 & EV-08 \\
+P4.01 & $\uparrow$ & 20 h/día (sup.) & 21 h/día (prop.) & 22 h/día (prop.) & INI9 & EV-04, EV-06 \\
+\filacolor P4.02 & $\downarrow$ & 36 h (sup.) & 29 h ($-$20\,\%, prop.) & 23 h ($-$35\,\%, prop.) & INI9 & EV-04 \\
+F1.01 & $\downarrow$ & S/ 860\,000 en 2024 (*) & S/ 430\,000 o menos ($-$50\,\%, prop.) & S/ 215\,000 o menos ($-$75\,\%, prop.) & INI2, INI4 & EV-01 \\
+\filacolor F1.02 & $\downarrow$ & Al menos 2 en 2026 (*) & 1 o menos (prop.) & 0 (prop.) & INI1, INI4 & EV-08 \\
+F2.01 & $\uparrow$ & 0\,\% (por definición) & +2,9\,\% (derivada de P3.02 = 30\,\%) & +7,4\,\% (derivada de P3.02 = 27\,\%) & INI5, INI6 & EV-06 \\
+\filacolor F2.02 & $\uparrow$ & 70\,\% (sup.) & 90\,\% o más (prop.) & 90\,\% o más (prop.) & INI5 & EV-05 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\noindent\textit{(*) Dato documentado. (sup.) Supuesto del equipo. (prop.) Meta propuesta por el equipo. Las líneas base supuestas son valores de referencia elegidos por el equipo a falta de datos de SEDAPAR: I1.01 y I1.02 suponen una capacitación parcial, coherente con la falta de evidencia sobre las competencias del personal (Tabla~\ref{tab:objetivos}); I2.01 e I2.02 parten de 0\,\% porque el proceso actual es en papel y sin alertas; P4.01 y P4.02 reflejan una continuidad incompleta, coherente con la continuidad crítica documentada (EV-06); F2.02 supone una ejecución parcial del programa de inversiones. Las metas de F2.01 se derivan de las metas de P3.02: si el agua no facturada baja de 32\,\% a 30\,\% y a 27\,\% del agua producida, el agua facturada sube de 68\,\% a 70\,\% y a 73\,\%, es decir, +2,9\,\% y +7,4\,\%. A4 es la actividad de capacitación del roadmap (habilitador I1).}
+
+\noindent\textit{Nota sobre P4:} la continuidad del servicio depende sobre todo de Operaciones. Por eso su iniciativa, INI9, se plantea desde lo que sí controla el Área de Servicio al Cliente: comunicar al usuario las emergencias y coordinar con Operaciones el abastecimiento alternativo. Operaciones ejecuta la respuesta técnica y responde por los indicadores P4.01 y P4.02.
+

@@ -5,14 +5,33 @@
 
 \begin{enumerate}[leftmargin=*]
   \item \textbf{El problema del servicio de reclamos es, sobre todo, de cumplimiento regulatorio.} El diagnóstico documentado muestra que las observaciones y sanciones de SUNASS se concentran en la facturación, la comunicación de interrupciones y las metas de gestión. Estas se originan en causas operativas que el área de atención no controla por sí sola: el 37\,\% de micromedidores obsoletos, un agua no facturada superior al 30\,\% y una continuidad crítica en algunas provincias.
-  \item \textbf{Los asuntos estratégicos se tradujeron en un BSC coherente y trazable.} Los siete asuntos dieron lugar a diez objetivos en las cuatro perspectivas, con una matriz de trazabilidad que muestra que ningún asunto queda sin respuesta. Se eligieron las perspectivas de procesos internos y de clientes y cinco estrategias, medidas con diez indicadores.
+  \item \textbf{Los asuntos estratégicos se tradujeron en un BSC coherente y trazable.} Los siete asuntos dieron lugar a diez objetivos en las cuatro perspectivas, con una matriz de trazabilidad que muestra que ningún asunto queda sin respuesta. Se eligieron las perspectivas de procesos internos y de clientes y cinco estrategias, medidas con diez indicadores; los otros cinco objetivos tienen diez indicadores complementarios, de modo que todo objetivo cuenta con al menos un KPI.
   \item \textbf{La medición simulada permite comprobar la lógica del tablero.} En el primer año simulado, cuatro indicadores alcanzan la meta (verde) y seis avanzan sin llegar a ella (amarillo), con un avance promedio de 88\,\%. Los de micromedición y agua no facturada son los más lentos, lo que es coherente con su naturaleza de inversión de largo plazo. Estos resultados son ilustrativos, no mediciones reales.
   \item \textbf{El rediseño del proceso reduce el tiempo de resolución casi a la mitad.} El modelo TO-BE reduce el tiempo simulado de 13,9 a 7,2 días hábiles (48\,\%) al eliminar derivaciones físicas, consolidar la información y notificar de forma automática, y responde a los siete problemas detectados en el modelo actual.
   \item \textbf{Automatizar solo lo que tiene reglas, y dejar el juicio a las personas, funciona.} Se automatizaron la validación y consolidación del historial y la notificación con control de plazos; el análisis del caso y la inspección siguen en manos del personal, que ahora recibe la información ya preparada. El prototipo se ejecutó de principio a fin en Camunda 8.
   \item \textbf{La automatización es rentable en el escenario simulado.} Con los supuestos planteados, el ahorro estimado es de unas 530 horas al mes y la inversión se recupera en cerca de cinco meses; la conclusión depende de los supuestos y debe confirmarse con datos reales.
   \item \textbf{La calidad se sostiene con estandarización, controles y riesgos gestionados.} La propuesta alineada con ISO 9001 define documentos, siete puntos de control y una matriz de riesgos en la que predominan los de nivel medio y destaca el incumplimiento de plazos como el de mayor valor.
-  \item \textbf{El plan de mejora y la matriz RACI vuelven ejecutable el diseño.} El roadmap de 24 meses y 13 actividades vincula cada acción con una iniciativa del BSC, una mejora del TO-BE y un indicador, y la matriz RACI deja un único aprobador por actividad.
+  \item \textbf{El plan de mejora y la matriz RACI vuelven ejecutable el diseño.} El roadmap de 24 meses y 14 actividades vincula cada acción con una iniciativa del BSC, una mejora del TO-BE y un indicador, y la matriz RACI deja un único aprobador por actividad.
 \end{enumerate}
+
+\paragraph{Lectura crítica.} Los resultados anteriores deben leerse con tres reservas:
+\begin{enumerate}[leftmargin=*, resume]
+  \item \textbf{El área de reclamos ataca los síntomas, no todas las causas.} Las mejoras del proceso y el robot reducen tiempos y aseguran plazos, pero la causa raíz de muchos reclamos por facturación (medidores obsoletos y agua no facturada) depende de inversiones de Gestión Comercial y Operaciones. Si P3.01 y P3.02 no avanzan, el volumen de reclamos (C1.02) puede mantenerse aunque se atiendan más rápido.
+  \item \textbf{El BSC está definido completo, pero solo se mide en parte.} Todos los objetivos tienen indicadores; sin embargo, la medición simulada cubre solo las perspectivas de procesos y clientes. Hasta que se midan los indicadores de aprendizaje (I1, I2) y financieros (F1, F2), no se podrá comprobar el habilitador del mapa ni demostrar que las mejoras reducen multas o recuperan ingresos, que es el argumento principal ante la gerencia. Además, la mayoría de sus líneas base son supuestos del equipo.
+  \item \textbf{La validez de las cifras depende de datos simulados.} Las líneas base, los tiempos, el ahorro y el retorno de la inversión son ilustrativos. La propuesta es consistente internamente, pero su magnitud real solo se conocerá tras un levantamiento en campo y la primera medición con datos de SEDAPAR.
+\end{enumerate}
+
+\subsection{Controles futuros y normalización organizacional}
+
+Para que las mejoras se mantengan después del proyecto se proponen los siguientes mecanismos:
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Dueño del proceso.} La Jefatura de Servicio al Cliente se designa responsable del proceso de reclamos por facturación y de sus indicadores P1.01, P1.02, C1.01 y C1.02.
+  \item \textbf{Revisión periódica.} Revisión mensual de los KPI del proceso en el área y revisión trimestral del tablero BSC por la gerencia (actividad A12), con registro de acuerdos y acciones correctivas.
+  \item \textbf{Documentos oficiales.} Aprobar el procedimiento PR-ATC-01 y sus formatos, e incorporarlos a los documentos de gestión de la empresa (manual de procedimientos), de modo que el proceso TO-BE sea la forma oficial de trabajar.
+  \item \textbf{Auditoría interna.} Incluir el proceso en el programa de auditorías internas de calidad para verificar el cumplimiento de los puntos de control PC1 a PC7.
+  \item \textbf{Gestión de cambios.} Todo cambio al robot o a los formularios sigue el instructivo IN-TI-01 y se prueba con los casos T1 a T9 antes de desplegarse.
+  \item \textbf{Inducción del personal.} Incluir el procedimiento y el uso del sistema en la inducción del personal nuevo del área.
+\end{itemize}
 
 \subsection{Cumplimiento de los objetivos}
 
@@ -22,14 +41,17 @@
 \label{tab:cumplimiento}
 \footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{p{5.4cm}Y p{2.4cm}}
+\begin{tabularx}{\textwidth}{p{4.6cm}Y p{1.6cm}}
 \toprule
 \rowcolor{azulsed} \cabecera{Objetivo específico} & \cabecera{Resultado} & \cabecera{Capítulos} \\
 \midrule
-Caracterizar la empresa, sus servicios, usuarios, procesos y recursos. & Ficha de la empresa, mapa de procesos y recursos del área de estudio. & 3 y 4 \\
-\filacolor Analizar la misión y la visión y su relación con el área de estudio. & Relación con las cuatro perspectivas del BSC. & 5 \\
-Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia verificable. & PESTEL y FODA con fuente para cada hallazgo. & 6 \\
-\filacolor Identificar y priorizar los asuntos estratégicos. & Siete asuntos que originan los objetivos del BSC. & 7 \\
+OE1. Caracterizar la empresa y analizar su misión y visión. & Ficha de la empresa, mapa de procesos, recursos del área y relación de la misión y la visión con las perspectivas del BSC. & \ref{sec:ficha} a \ref{sec:mision} \\
+\filacolor OE2. Evaluar el entorno (PESTEL) y la situación interna (FODA) e identificar asuntos estratégicos. & PESTEL y FODA con fuente para cada hallazgo; siete asuntos estratégicos. & \ref{sec:diagnostico} y \ref{sec:asuntos} \\
+OE3. Formular el BSC. & Diez objetivos en cuatro perspectivas, mapa estratégico justificado, diez indicadores con medición simulada y diez complementarios. Cumplido parcialmente: los complementarios aún no tienen medición. & \ref{sec:objetivos} y \ref{sec:kpi} \\
+\filacolor OE4. Modelar el proceso crítico AS-IS y TO-BE. & Modelos BPMN, comparación de tiempos (13,9 a 7,2 días simulados) y prototipo ejecutado en Camunda 8. & \ref{sec:bpm} \\
+OE5. Diseñar la automatización. & Dos robots implementados y probados con nueve casos; beneficio estimado de 530 horas al mes. & \ref{sec:rpa} \\
+\filacolor OE6. Proponer la estandarización y la calidad del software. & Procesos a estandarizar, documentos codificados, siete puntos de control, matriz de riesgos y modelo ISO/IEC 25010. & \ref{sec:iso} \\
+OE7. Elaborar la hoja de ruta de mejora continua. & Roadmap PDCA de 24 meses con 14 actividades, Gantt, hitos y matriz RACI. & \ref{sec:roadmap} y \ref{sec:raci} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -52,7 +74,7 @@ Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia
   \item El historial de consumo del prototipo es ficticio y la notificación se simula en un archivo.
   \item El plazo de respuesta de 15 días hábiles es un supuesto del proyecto.
   \item No se realizó trabajo de campo en SEDAPAR: el mapa de procesos y el modelo AS-IS son propuestas de análisis que deben validarse con el personal.
-  \item Los objetivos de aprendizaje y financiero y el de continuidad del servicio se incluyen en el mapa estratégico, pero no se miden en esta etapa.
+  \item Los indicadores complementarios de los objetivos de aprendizaje, financieros y de continuidad están definidos, pero sin medición simulada, y la mayoría de sus líneas base son supuestos del equipo.
 \end{itemize}
 
 \subsection{Trabajo futuro}
@@ -60,8 +82,8 @@ Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia
 \begin{itemize}[leftmargin=*]
   \item Validar el diagnóstico y el proceso actual con entrevistas y observación en SEDAPAR, y reemplazar los datos simulados por mediciones reales.
   \item Conectar el robot con el sistema comercial real y con el registro de interrupciones de SUNASS, y enviar notificaciones por correo o mensajería.
-  \item Enriquecer el modelo con eventos de tiempo para los plazos, rutas de excepción y el usuario como participante independiente.
-  \item Definir indicadores para los objetivos de aprendizaje, continuidad y finanzas, y completar el BSC.
+  \item Enriquecer el modelo con eventos de temporizador para los plazos y con rutas de excepción (por ejemplo, reclamos improcedentes o datos inválidos).
+  \item Reemplazar las líneas base supuestas de los indicadores complementarios por mediciones reales.
   \item Evaluar el uso de una plataforma RPA comercial para actividades con interfaz gráfica.
 \end{itemize}
 

@@ -1,53 +1,76 @@
-\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\fontsize{5.6pt}{6.4pt}\selectfont},
-  task/.style={draw=azulsed, rounded corners=2pt, fill=white, align=center, text width=1.78cm, minimum height=1.30cm, inner sep=1.5pt},
-  serv/.style={task, fill=azulsed!14, thick},
-  flw/.style={-{Stealth[length=1.6mm]}, semithick, color=black!70}]
-\fill[gray!8] (0,0.00) rectangle (23.93,-2.00);
-\draw[gray!70] (0,0.00) rectangle (23.93,-2.00);
-\fill[azulsed!25] (0,0.00) rectangle (1.00,-2.00);
-\draw[gray!70] (0,0.00) rectangle (1.00,-2.00);
-\node[rotate=90, align=center, text width=1.80cm, font=\fontsize{6.2pt}{7pt}\selectfont\bfseries] at (0.50,-1.00) {Usuario};
-\fill[azulsed!5] (0,-2.00) rectangle (23.93,-4.00);
-\draw[gray!70] (0,-2.00) rectangle (23.93,-4.00);
-\fill[azulsed!25] (0,-2.00) rectangle (1.00,-4.00);
-\draw[gray!70] (0,-2.00) rectangle (1.00,-4.00);
-\node[rotate=90, align=center, text width=1.80cm, font=\fontsize{6.2pt}{7pt}\selectfont\bfseries] at (0.50,-3.00) {Atención al Cliente};
-\fill[gray!8] (0,-4.00) rectangle (23.93,-6.00);
-\draw[gray!70] (0,-4.00) rectangle (23.93,-6.00);
-\fill[azulsed!25] (0,-4.00) rectangle (1.00,-6.00);
-\draw[gray!70] (0,-4.00) rectangle (1.00,-6.00);
-\node[rotate=90, align=center, text width=1.80cm, font=\fontsize{6.2pt}{7pt}\selectfont\bfseries] at (0.50,-5.00) {Gestión Comercial};
-\fill[azulsed!5] (0,-6.00) rectangle (23.93,-8.00);
-\draw[gray!70] (0,-6.00) rectangle (23.93,-8.00);
-\fill[azulsed!25] (0,-6.00) rectangle (1.00,-8.00);
-\draw[gray!70] (0,-6.00) rectangle (1.00,-8.00);
-\node[rotate=90, align=center, text width=1.80cm, font=\fontsize{6.2pt}{7pt}\selectfont\bfseries] at (0.50,-7.00) {Área Técnica};
-\draw[flw] (2.45,-1.00) -- (3.30,-1.00);
-\draw[flw] (5.20,-1.00) -- (6.30,-1.00) -- (6.30,-2.35);
-\draw[flw] (7.25,-3.00) -- (7.40,-3.00);
-\draw[flw] (9.30,-3.00) -- (10.40,-3.00) -- (10.40,-4.35);
-\draw[flw] (11.35,-5.00) -- (12.05,-5.00);
-\draw[flw] (12.45,-5.40) -- (12.45,-7.00) -- (13.55,-7.00);
-\node[right, inner sep=1pt, font=\fontsize{6pt}{7pt}\selectfont\bfseries] at (12.45,-5.70) {Sí};
-\draw[flw] (12.85,-5.00) -- (17.65,-5.00);
-\node[above, inner sep=1pt, font=\fontsize{6pt}{7pt}\selectfont\bfseries] at (13.10,-5.00) {No};
-\draw[flw] (15.45,-7.00) -- (15.60,-7.00);
-\draw[flw] (17.50,-7.00) -- (18.60,-7.00) -- (18.60,-5.65);
-\draw[flw] (19.55,-5.00) -- (20.65,-5.00) -- (20.65,-3.65);
-\draw[flw] (21.60,-3.00) -- (22.70,-3.00) -- (22.70,-1.25);
-\draw[thick, fill=green!20] (2.20,-1.00) circle (0.25);
-\node[align=center, text width=1.9cm, below=1pt, anchor=north] at (2.20,-1.25) {Observa facturación elevada};
-\node[task] at (4.25,-1.00) {Presentar reclamo en ventanilla};
-\node[task] at (6.30,-3.00) {Registrar reclamo manualmente};
-\node[task] at (8.35,-3.00) {Derivar expediente físico a Gestión Comercial};
-\node[task] at (10.40,-5.00) {Revisar historial de facturación y consumo};
-\draw[thick, fill=yellow!25] (12.05,-5.00) -- (12.45,-4.60) -- (12.85,-5.00) -- (12.45,-5.40) -- cycle;
-\node[font=\bfseries\scriptsize] at (12.45,-5.00) {$\times$};
-\node[align=center, text width=1.8cm, anchor=south] at (12.45,-4.58) {¿Requiere inspección?};
-\node[task] at (14.50,-7.00) {Inspeccionar predio y medidor};
-\node[task] at (16.55,-7.00) {Emitir informe técnico en físico};
-\node[task] at (18.60,-5.00) {Elaborar y emitir resolución};
-\node[task] at (20.65,-3.00) {Notificar resolución en físico};
-\draw[very thick, fill=red!15] (22.70,-1.00) circle (0.25);
-\node[align=center, text width=1.9cm, below=1pt, anchor=north] at (22.70,-1.25) {Usuario recibe respuesta};
+% Generado automáticamente: no editar a mano (ver bpmn/ para el modelo editable).
+\begin{tikzpicture}[x=1cm,y=1cm,
+  every node/.style={font=\fontsize{7.3pt}{8.3pt}\selectfont, execute at begin node={\hyphenpenalty=10000 \exhyphenpenalty=10000 }},
+  tk/.style={draw=azulsed, rounded corners=3pt, fill=white, align=center, text width=2.16cm, minimum width=2.35cm, minimum height=1.5cm, inner sep=1pt},
+  sv/.style={tk, fill=azulsed!14, thick},
+  lbl/.style={align=center, text width=2.0cm, font=\fontsize{6.8pt}{7.6pt}\selectfont},
+  sf/.style={-{Stealth[length=1.8mm]}, semithick, color=black!75},
+  mf/.style={{Circle[open,length=1.4mm]}-{Triangle[open,length=2.2mm]}, semithick, dash pattern=on 2.2pt off 1.6pt, color=black!75}]
+\fill[gray!6] (0,0) rectangle (23.40,-2.00);
+\fill[gray!22] (0,0) rectangle (0.55,-2.00);
+\draw[black!70, semithick] (0,0) rectangle (23.40,-2.00);
+\draw[black!70, semithick] (0.55,0) -- (0.55,-2.00);
+\node[rotate=90, font=\fontsize{8pt}{9pt}\selectfont\bfseries] at (0.28,-1.00) {Usuario};
+\fill[azulsed!5] (1.10,-2.35) rectangle (23.40,-4.60);
+\fill[azulsed!22] (0.55,-2.35) rectangle (1.10,-4.60);
+\node[rotate=90, align=center, text width=2.1cm, font=\fontsize{7.5pt}{8.3pt}\selectfont\bfseries] at (0.83,-3.47) {Atención al Cliente};
+\fill[gray!6] (1.10,-4.60) rectangle (23.40,-6.85);
+\fill[azulsed!22] (0.55,-4.60) rectangle (1.10,-6.85);
+\node[rotate=90, align=center, text width=2.1cm, font=\fontsize{7.5pt}{8.3pt}\selectfont\bfseries] at (0.83,-5.72) {Gestión Comercial};
+\fill[azulsed!5] (1.10,-6.85) rectangle (23.40,-9.10);
+\fill[azulsed!22] (0.55,-6.85) rectangle (1.10,-9.10);
+\node[rotate=90, align=center, text width=2.1cm, font=\fontsize{7.5pt}{8.3pt}\selectfont\bfseries] at (0.83,-7.97) {Área Técnica};
+\fill[azulsed!40] (0,-2.35) rectangle (0.55,-9.10);
+\draw[black!70, semithick] (0,-2.35) rectangle (23.40,-9.10);
+\draw[black!70, semithick] (0.55,-2.35) -- (0.55,-9.10);
+\draw[black!50] (1.10,-2.35) -- (1.10,-9.10);
+\draw[black!55] (0.55,-4.60) -- (23.40,-4.60);
+\draw[black!55] (0.55,-6.85) -- (23.40,-6.85);
+\node[rotate=90, font=\fontsize{8pt}{9pt}\selectfont\bfseries] at (0.28,-5.72) {SEDAPAR S.A.};
+\draw[sf] (1.88,-1.00) -- (2.72,-1.00);
+\draw[sf] (5.08,-1.00) -- (19.72,-1.00);
+\draw[sf] (20.28,-1.00) -- (22.02,-1.00);
+\draw[sf] (4.18,-3.47) -- (5.12,-3.47);
+\draw[sf] (7.47,-3.47) -- (7.63,-3.47);
+\draw[sf] (8.80,-4.22) -- (8.80,-4.97);
+\draw[sf] (9.98,-5.72) -- (10.64,-5.72);
+\draw[sf] (11.00,-6.08) -- (11.00,-7.97) -- (11.92,-7.97);
+\node[anchor=north west, inner sep=1.5pt, font=\fontsize{7pt}{8pt}\selectfont\bfseries] at (11.05,-6.18) {Sí};
+\draw[sf] (11.36,-5.72) -- (17.44,-5.72);
+\node[anchor=south west, inner sep=1.5pt, font=\fontsize{7pt}{8pt}\selectfont\bfseries] at (11.76,-5.71) {No};
+\draw[sf] (14.28,-7.97) -- (14.52,-7.97);
+\draw[sf] (16.88,-7.97) -- (17.80,-7.97) -- (17.80,-6.08);
+\draw[sf] (18.16,-5.72) -- (18.82,-5.72);
+\draw[sf] (20.00,-4.97) -- (20.00,-4.22);
+\draw[sf] (21.18,-3.47) -- (22.02,-3.47);
+\draw[mf] (3.90,-1.75) -- (3.90,-3.19);
+\node[anchor=west, inner sep=1pt, font=\fontsize{6.8pt}{7.6pt}\selectfont\itshape] at (3.98,-2.57) {Formato de reclamo};
+\draw[mf] (20.00,-2.72) -- (20.00,-1.28);
+\node[anchor=west, inner sep=1pt, font=\fontsize{6.8pt}{7.6pt}\selectfont\itshape] at (20.08,-2.57) {Resolución en físico};
+\draw[semithick, fill=green!18] (1.60,-1.00) circle (0.28);
+\node[lbl, text width=2.00cm, anchor=north] at (1.60,-1.31) {Observa facturación elevada};
+\node[tk] at (3.90,-1.00) {Presentar reclamo en ventanilla};
+\draw[semithick, fill=white] (20.00,-1.00) circle (0.28);
+\draw[semithick] (20.00,-1.00) circle (0.23);
+\draw[thin] (19.88,-1.08) rectangle (20.12,-0.92); \draw[thin] (19.88,-0.92) -- (20.00,-1.00) -- (20.12,-0.92);
+\node[lbl, text width=2.00cm, anchor=south] at (20.00,-0.69) {Resolución recibida};
+\draw[line width=2pt, fill=red!15] (22.30,-1.00) circle (0.28);
+\node[lbl, text width=2.20cm, anchor=north] at (22.30,-1.31) {Usuario recibe respuesta};
+\draw[semithick, fill=green!18] (3.90,-3.47) circle (0.28);
+\draw[thin] (3.78,-3.55) rectangle (4.02,-3.39); \draw[thin] (3.78,-3.39) -- (3.90,-3.47) -- (4.02,-3.39);
+\node[lbl, text width=2.00cm, anchor=north] at (3.90,-3.78) {Reclamo recibido};
+\node[tk] at (6.30,-3.47) {Registrar reclamo manualmente};
+\node[tk] at (8.80,-3.47) {Derivar expediente físico a Gestión Comercial};
+\node[tk] at (8.80,-5.72) {Revisar historial de facturación y consumo};
+\draw[thick, fill=yellow!25] (10.64,-5.72) -- (11.00,-5.36) -- (11.36,-5.72) -- (11.00,-6.08) -- cycle;
+\draw[line width=1.4pt] (10.88,-5.84) -- (11.12,-5.60) (10.88,-5.60) -- (11.12,-5.84);
+\node[lbl, anchor=south, text width=2.2cm] at (11.00,-5.34) {¿Requiere inspección?};
+\node[tk] at (13.10,-7.97) {Inspeccionar predio y medidor};
+\node[tk] at (15.70,-7.97) {Emitir informe técnico en físico};
+\draw[thick, fill=yellow!25] (17.44,-5.72) -- (17.80,-5.36) -- (18.16,-5.72) -- (17.80,-6.08) -- cycle;
+\draw[line width=1.4pt] (17.68,-5.84) -- (17.92,-5.60) (17.68,-5.60) -- (17.92,-5.84);
+\node[tk] at (20.00,-5.72) {Elaborar y emitir resolución};
+\node[tk] at (20.00,-3.47) {Notificar resolución en físico};
+\draw[line width=2pt, fill=red!15] (22.30,-3.47) circle (0.28);
+\node[lbl, text width=2.20cm, anchor=north] at (22.30,-3.78) {Reclamo resuelto y notificado};
 \end{tikzpicture}

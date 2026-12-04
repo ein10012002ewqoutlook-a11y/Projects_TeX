@@ -3,24 +3,29 @@
 \section{Matriz de fuentes}
 \label{anx:fuentes}
 
+Cada dato documentado se identifica con un código de evidencia (EV) que se usa en los indicadores y en la matriz de trazabilidad.
+
 \begin{table}[H]
 \centering
 \caption{Matriz de fuentes de los datos documentados}
 \label{tab:fuentes}
 \footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{p{0.8cm}p{6.0cm}p{2.8cm}Y}
+\begin{tabularx}{\textwidth}{p{1.1cm}p{5.7cm}p{2.8cm}Y}
 \toprule
-\rowcolor{azulsed} \cabecera{N.º} & \cabecera{Dato usado} & \cabecera{Fuente} & \cabecera{Uso en el informe} \\
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Dato usado} & \cabecera{Fuente} & \cabecera{Uso en el informe} \\
 \midrule
-1 & Multas de unos S/ 860\,000 por incumplir metas de gestión (2024) & \parencite{correo2024} & FODA D2 y A1; objetivo F1 \\
-\filacolor 2 & Sanción por omitir avisos de cortes de agua (2025) & \parencite{buho2025} & FODA D3; estrategia E2 \\
-3 & 149 acciones de supervisión de SUNASS en Arequipa & \parencite{sunass149} & FODA D1, A1 y O1 \\
-\filacolor 4 & Unas 30\,000 conexiones afectadas por lluvias (2026) & \parencite{lluvias} & FODA A2; objetivo P4 \\
-5 & Programa de inversiones de unos S/ 412,2 millones & \parencite{inversion} & FODA F2 \\
-\filacolor 6 & 37\,\% de micromedidores obsoletos; agua no facturada superior al 30\,\%; continuidad crítica & \parencite{tarifario} & FODA D4, D5 y D6; indicadores P3.01 y P3.02 \\
-7 & Oficina Virtual (seguimiento de solicitudes) & \parencite{sedapar-nota} & FODA F1 y O2; estrategia E5 \\
-\filacolor 8 & Medidas correctivas de facturación gradual y Zonal Centro (2026) & \parencite{ods001,ods006} & FODA D1 y A1 \\
+EV-01 & Multas de unos S/ 860\,000 por incumplir metas de gestión (2024) & \parencite{correo2024} & FODA D2 y A1; objetivo F1 \\
+\filacolor EV-02 & Sanción por omitir avisos de cortes de agua (2025) & \parencite{buho2025} & FODA D3; estrategia E2 \\
+EV-03 & 149 acciones de supervisión de SUNASS en Arequipa & \parencite{sunass149} & FODA D1, A1 y O1 \\
+\filacolor EV-04 & Unas 30\,000 conexiones afectadas por lluvias (2026) & \parencite{lluvias} & FODA A2; objetivo P4 \\
+EV-05 & Programa de inversiones de unos S/ 412,2 millones & \parencite{inversion} & FODA F2 \\
+\filacolor EV-06 & 37\,\% de micromedidores obsoletos; agua no facturada superior al 30\,\%; continuidad crítica & \parencite{tarifario} & FODA D4, D5 y D6; indicadores P3.01 y P3.02 \\
+EV-07 & Oficina Virtual (seguimiento de solicitudes) & \parencite{sedapar-nota} & FODA F1 y O2; estrategia E5 \\
+\filacolor EV-08 & Medidas correctivas de facturación gradual y Zonal Centro (2026) & \parencite{ods001,ods006} & FODA D1 y A1 \\
+EV-09 & 95,7\,\% de hogares con telefonía móvil, 60,1\,\% con internet; 82,0\,\% de la población de 6 y más años usa internet (IV trim. 2025, nacional) & \parencite{inei2026tic} & PESTEL tecnológico; FODA O3; objetivo C2 \\
+\filacolor EV-10 & Consumo por distrito en Arequipa (I trim. 2026): de menos de 120 a 195,7 litros por habitante al día & \parencite{andina2026consumo} & PESTEL social \\
+EV-11 & Marco de gobierno digital del Estado (DL 1412, 2018) & \parencite{dl1412} & PESTEL tecnológico; FODA O3 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -38,17 +43,18 @@
 \toprule
 \rowcolor{azulsed} \cabecera{Dato o supuesto} & \cabecera{Criterio} & \cabecera{Capítulo} \\
 \midrule
-Líneas base, metas y resultados de los indicadores (salvo P3.01 y P3.02) & Valores ilustrativos con un nivel inicial plausible. & 9 \\
-\filacolor Línea base de P3.01 (37\,\%) y P3.02 (32\,\%) & P3.01 es dato documentado; P3.02 adopta un valor dentro del rango documentado (superior al 30\,\%). & 9 \\
-Puntajes de selección del proceso crítico & Valoración del equipo. & 10 \\
-\filacolor Tiempos del proceso AS-IS y TO-BE (13,9 y 7,2 días) & Estimación simulada por etapa. & 10 \\
-Problemas del proceso actual (PA1 a PA7) & Hallazgos simulados, por validar en campo. & 10 \\
-\filacolor Historial de consumo, titulares y medidores de cinco suministros & Datos ficticios del prototipo. & 11 \\
-Plazo de respuesta de 15 días hábiles & Supuesto del proyecto; no es dato oficial y no considera feriados. & 11 \\
-\filacolor Volumen de 600 reclamos al mes, tiempos manuales, costo de S/ 15 por hora, inversión de S/ 30\,000 y mantenimiento de S/ 2\,000 al mes & Supuestos del modelo de beneficios. & 11 \\
-Probabilidad e impacto de los riesgos & Valoración del equipo en escala de 1 a 5. & 12 \\
-\filacolor Cronograma de 24 meses y asignación de la matriz RACI & Propuesta del equipo. & 13 y 14 \\
-Mapa de procesos de la empresa & Propuesta de análisis; no es el mapa oficial. & 4 \\
+Líneas base, metas y resultados de los indicadores (salvo P3.01 y P3.02) & Valores ilustrativos con un nivel inicial plausible. & \ref{sec:kpi} \\
+\filacolor Línea base de P3.01 (37\,\%) y P3.02 (32\,\%) & P3.01 es dato documentado; P3.02 adopta un valor dentro del rango documentado (superior al 30\,\%). & \ref{sec:kpi} \\
+Puntajes de selección del proceso crítico & Valoración del equipo. & \ref{sec:bpm} \\
+\filacolor Líneas base supuestas de los indicadores complementarios (todas salvo F1.01 y F1.02) y sus metas & Valores de referencia del equipo, marcados (sup.); las metas son propuestas del equipo y las de F2.01 se derivan de P3.02. & \ref{sec:kpi} \\
+Tiempos del proceso AS-IS y TO-BE (13,9 y 7,2 días) & Estimación simulada por etapa. & \ref{sec:bpm} \\
+\filacolor Problemas del proceso actual (PA1 a PA7) & Hallazgos simulados, por validar en campo. & \ref{sec:bpm} \\
+Historial de consumo, titulares y medidores de cinco suministros & Datos ficticios del prototipo. & \ref{sec:rpa} \\
+\filacolor Plazo de respuesta de 15 días hábiles & Supuesto del proyecto; no es dato oficial y no considera feriados. & \ref{sec:rpa} \\
+Volumen de 600 reclamos al mes, tiempos manuales, costo de S/ 15 por hora, inversión de S/ 30\,000 y mantenimiento de S/ 2\,000 al mes & Supuestos del modelo de beneficios. & \ref{sec:rpa} \\
+\filacolor Probabilidad e impacto de los riesgos & Valoración del equipo en escala de 1 a 5. & \ref{sec:iso} \\
+Cronograma de 24 meses y asignación de la matriz RACI & Propuesta del equipo. & \ref{sec:roadmap} y \ref{sec:raci} \\
+\filacolor Mapa de procesos de la empresa & Propuesta de análisis; no es el mapa oficial. & \ref{sec:mapaprocesos} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -68,7 +74,7 @@ Mapa de procesos de la empresa & Propuesta de análisis; no es el mapa oficial. 
 \midrule
 Informe en LaTeX y PDF & Informe funcional-técnico del proyecto. \\
 \filacolor Excel del BSC & Cuadro de mando: misión y visión, objetivos, mapa, matriz de indicadores, metas, tablero y fichas. \\
-Modelos BPMN AS-IS y TO-BE & Modelos editables del proceso de reclamos; el TO-BE incluye la versión ejecutable en Camunda 8. \\
+Modelos BPMN AS-IS y TO-BE & Carpeta \texttt{bpmn/}: modelos editables del proceso de reclamos; el TO-BE es ejecutable en Camunda 8. \\
 \filacolor Formularios de Camunda & Registro del reclamo, análisis del caso e informe técnico. \\
 Robot de software & Programa en Python con los datos simulados y las instrucciones de ejecución. \\
 \filacolor Plan de trabajo & Diagrama de Gantt del equipo, responsables y reuniones. \\

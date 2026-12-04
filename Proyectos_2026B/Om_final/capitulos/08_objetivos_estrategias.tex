@@ -1,6 +1,7 @@
 \section{Formulación de objetivos y estrategias}
+\label{sec:objetivos}
 
-Los asuntos estratégicos del capítulo anterior se traducen en objetivos, que se ordenan en las cuatro perspectivas del Balanced Scorecard y se codifican con una letra por perspectiva: I (innovación y aprendizaje), P (procesos internos), C (clientes) y F (financiera). Cada objetivo se redacta con un verbo en infinitivo y debe poder rastrearse hasta al menos un asunto estratégico y un hallazgo del FODA.
+Los asuntos estratégicos del capítulo~\ref{sec:asuntos} se traducen en objetivos, que se ordenan en las cuatro perspectivas del Balanced Scorecard y se codifican con una letra por perspectiva: I (innovación y aprendizaje), P (procesos internos), C (clientes) y F (financiera). Cada objetivo se redacta con un verbo en infinitivo y debe poder rastrearse hasta al menos un asunto estratégico y un hallazgo del FODA.
 
 \subsection{Temas estratégicos}
 
@@ -48,7 +49,7 @@ P4 & Mejorar la continuidad del servicio y la respuesta ante emergencias. & 5 & 
 \midrule
 \multicolumn{4}{l}{\cellcolor{green!12}\textbf{Perspectiva de clientes}} \\
 C1 & Incrementar la satisfacción de los usuarios con una atención y una comunicación oportunas. & 1, 2 & D1, D3 \\
-C2 & Ampliar el uso de canales digitales de atención. & 6 & F1, O2 \\
+C2 & Ampliar el uso de canales digitales de atención. & 6 & F1, O2, O3 \\
 \midrule
 \multicolumn{4}{l}{\cellcolor{orange!12}\textbf{Perspectiva financiera}} \\
 F1 & Reducir multas, sanciones y medidas correctivas. & 2, 3 & D2, A1 \\
@@ -85,16 +86,44 @@ La Tabla~\ref{tab:traza} muestra qué objetivos atienden cada asunto estratégic
 \end{tabular}
 \end{table}
 
-\subsection{Mapa estratégico preliminar}
+\subsection{Mapa estratégico}
 
 En el mapa de la Figura~\ref{fig:mapa} las flechas indican la relación causa-efecto entre objetivos, de abajo hacia arriba: las capacidades del personal y las herramientas mejoran los procesos, los procesos mejoran la experiencia del usuario y esta reduce sanciones y mejora los resultados financieros.
 
 \begin{figure}[H]
 \centering
 \input{figuras/mapa_estrategico}
-\caption{Mapa estratégico preliminar de SEDAPAR S.A.\ (elaboración propia).}
+\caption{Mapa estratégico de SEDAPAR S.A.\ (elaboración propia).}
 \label{fig:mapa}
 \end{figure}
+
+\paragraph{Justificación de las relaciones causa-efecto.} La Tabla~\ref{tab:causaefecto} explica por qué cada flecha del mapa es plausible en SEDAPAR. Las relaciones son hipótesis del equipo apoyadas en los hallazgos del diagnóstico; los indicadores del capítulo~\ref{sec:kpi} permiten comprobarlas con el tiempo.
+
+\begin{table}[H]
+\centering
+\caption{Justificación de las relaciones causa-efecto del mapa estratégico}
+\label{tab:causaefecto}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.5cm}Y p{1.7cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Relación} & \cabecera{Por qué es plausible en SEDAPAR} & \cabecera{Sustento} \\
+\midrule
+I1 $\to$ P1 & El personal que conoce el reglamento de reclamos de SUNASS y las reglas de facturación registra y resuelve los casos con menos errores y dentro de plazo. & D1; \parencite{rcd066} \\
+\filacolor I1 $\to$ P2 & La sanción de 2025 se debió a omitir avisos y no registrar interrupciones en plazo: es una falla de procedimiento que la capacitación ataca directamente. & D3 \\
+I2 $\to$ P2 & Las alertas y el registro digital de interrupciones evitan depender de que alguien recuerde avisar y registrar a tiempo. & D3, A1 \\
+\filacolor I2 $\to$ P3 & Las herramientas de lectura y gestión de medidores permiten priorizar el reemplazo del 37\,\% de micromedidores obsoletos y detectar consumos anómalos. & D4, D5 \\
+I2 $\to$ C2 & Ampliar los canales digitales requiere primero la herramienta; la Oficina Virtual existente es la base sobre la cual se construye. & F1, O2 \\
+\filacolor P1 $\to$ C1 & Un reclamo resuelto bien y a tiempo es la principal experiencia de servicio que el usuario tiene con el área. & D1 \\
+P2 $\to$ C1 & Un corte avisado con anticipación permite al usuario prepararse; un corte sin aviso genera malestar y nuevos reclamos. & D3, A2 \\
+\filacolor P3 $\to$ C1 & Con medidores obsoletos la facturación es imprecisa y origina reclamos por consumo; medir bien reduce esa causa de insatisfacción. & D4 \\
+P4 $\to$ C1 & La continuidad crítica en algunas provincias y los cortes por lluvias afectan directamente la percepción del servicio. & D6, A2 \\
+\filacolor C2 $\to$ C1 & Poder presentar y seguir un reclamo en línea ahorra traslados y da transparencia sobre el estado del caso; el 95,7\,\% de los hogares del país tiene telefonía móvil \parencite{inei2026tic}. & F1, O2, O3 \\
+C1 $\to$ F1 & Menos incumplimientos en reclamos y avisos reduce las observaciones de SUNASS que terminan en multas y medidas correctivas. & D2, A1 \\
+\filacolor P3 $\to$ F2 & Reducir el agua no facturada (más del 30\,\%) y medir con precisión convierte en ingreso agua que hoy se produce y no se cobra. & D5; \parencite{tarifario} \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \subsection{Selección de perspectivas y estrategias}
 
@@ -106,7 +135,7 @@ Para desarrollar los indicadores se seleccionan dos perspectivas y, dentro de ca
   \item Están directamente relacionadas con el Área de Servicio al Cliente y Reclamos, objeto de estudio.
   \item Se complementan: la mejora de los procesos (P) produce resultados visibles para el usuario (C), y de ambas dependen los resultados financieros. Además, enlazan con el modelado BPM y la automatización del trabajo posterior.
 \end{itemize}
-Las perspectivas de aprendizaje y financiera se mantienen en el mapa como habilitadora y como resultado final, respectivamente.
+Las perspectivas de aprendizaje y financiera se mantienen en el mapa como habilitadora y como resultado final, respectivamente. Para no dejar objetivos sin medir, I1, I2, P4, F1 y F2 reciben indicadores complementarios con línea base, meta, responsable, iniciativa y evidencia (sección~\ref{sec:kpicomp}), aunque sin medición simulada en este ciclo.
 
 \paragraph{Estrategias seleccionadas.}
 
@@ -127,9 +156,9 @@ E3 & Modernizar la micromedición y reducir el agua no facturada para depurar la
 \midrule
 \multicolumn{5}{l}{\cellcolor{green!12}\textbf{Perspectiva de clientes}} \\
 E4 & Mejorar la experiencia del usuario con una atención y una comunicación oportunas. & C1 & 1, 2 & D1, D3 \\
-E5 & Ampliar y promover los canales digitales de atención, en particular la Oficina Virtual. & C2 & 6 & F1, O2 \\
+E5 & Ampliar y promover los canales digitales de atención, en particular la Oficina Virtual. & C2 & 6 & F1, O2, O3 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-El objetivo P4 (continuidad del servicio) queda como complementario, ya que depende sobre todo de áreas operativas ajenas al Área de Servicio al Cliente. Sobre estas cinco estrategias se definen los indicadores (KPI), sus metas y las iniciativas en el capítulo siguiente.
+El objetivo P4 (continuidad del servicio) queda como complementario, ya que depende sobre todo de áreas operativas ajenas al Área de Servicio al Cliente. Sobre estas cinco estrategias se definen los indicadores (KPI), sus metas y las iniciativas en el capítulo siguiente, junto con los indicadores complementarios de los demás objetivos.

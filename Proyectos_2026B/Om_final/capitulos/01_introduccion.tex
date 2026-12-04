@@ -1,23 +1,27 @@
 \section{Introducción}
+\label{sec:intro}
 
 El presente informe desarrolla un proyecto de consultoría empresarial aplicado a \textbf{SEDAPAR S.A.}, la empresa prestadora de servicios de saneamiento de la región Arequipa. El trabajo integra tres enfoques complementarios de gestión: el \textit{Balanced Scorecard} (BSC), la gestión por procesos (BPM) y la mejora continua, con el fin de proponer una hoja de ruta que mejore la calidad de la atención al usuario y la eficiencia de la gestión.
 
 El estudio se concentra en el \textbf{Área de Servicio al Cliente y Reclamos}, porque es el punto donde el usuario percibe de manera directa la calidad del servicio: allí se registran las consultas, se tramitan los reclamos por facturación, acceso al servicio e interrupciones, y se comunican las respuestas dentro de los plazos que fija el regulador, la Superintendencia Nacional de Servicios de Saneamiento (SUNASS).
 
 \subsection{Objetivo general}
-Realizar el diagnóstico organizacional de SEDAPAR S.A., con énfasis en el Área de Servicio al Cliente y Reclamos, para identificar los asuntos estratégicos que servirán de base al diseño del Cuadro de Mando Integral y del plan de mejora.
+Diseñar una propuesta integral de mejora para el Área de Servicio al Cliente y Reclamos de SEDAPAR S.A., que parta de un diagnóstico organizacional con evidencia pública y la traduzca en un Balanced Scorecard, el rediseño y la automatización del proceso crítico, un sistema de calidad alineado con ISO 9001 y una hoja de ruta de mejora continua.
 
 \subsection{Objetivos específicos}
-\begin{itemize}[leftmargin=*]
-  \item Caracterizar la empresa, sus servicios, usuarios, procesos y recursos.
-  \item Analizar la misión y la visión institucionales y su relación con el área de estudio.
-  \item Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia verificable.
-  \item Identificar y priorizar los asuntos estratégicos que originarán los objetivos del BSC.
-\end{itemize}
+\begin{enumerate}[leftmargin=*, label=OE\arabic*.]
+  \item Caracterizar la empresa, sus servicios, usuarios, procesos y recursos, y analizar su misión y visión.
+  \item Evaluar el entorno externo (PESTEL) y la situación interna (FODA) con evidencia verificable, e identificar los asuntos estratégicos.
+  \item Formular los objetivos estratégicos en las cuatro perspectivas del BSC, con su mapa estratégico, indicadores, metas e iniciativas.
+  \item Seleccionar el proceso crítico, modelar su situación actual (AS-IS) y futura (TO-BE) en BPMN 2.0 y validar el TO-BE con un prototipo ejecutable.
+  \item Identificar las actividades automatizables, diseñar los robots de software (RPA) y estimar sus beneficios.
+  \item Proponer la estandarización del proceso y el aseguramiento de la calidad del software con base en ISO 9001 e ISO/IEC 25010.
+  \item Elaborar la hoja de ruta de mejora continua (PDCA) con cronograma, responsables (RACI) e indicadores de seguimiento.
+\end{enumerate}
 
 \subsection{Alcance y metodología}
-El alcance del presente avance abarca la \textbf{Etapa de diagnóstico}: desde la caracterización de la empresa hasta la identificación de asuntos estratégicos. Las etapas posteriores (objetivos e indicadores del BSC, modelado de procesos, automatización, calidad y hoja de ruta) se desarrollan en los capítulos siguientes del informe final.
+El informe recorre la secuencia completa del proyecto: diagnóstico organizacional (capítulos~\ref{sec:ficha} a~\ref{sec:asuntos}), planeamiento estratégico con el BSC (capítulos~\ref{sec:objetivos} y~\ref{sec:kpi}), gestión por procesos (capítulo~\ref{sec:bpm}), automatización (capítulo~\ref{sec:rpa}), calidad (capítulo~\ref{sec:iso}) y mejora continua (capítulos~\ref{sec:roadmap} y~\ref{sec:raci}). El capítulo de calidad se presenta antes de la hoja de ruta porque los documentos y controles que propone se implantan como actividades del roadmap.
 
-La información proviene de fuentes documentales públicas: el portal institucional de SEDAPAR, su Memoria Anual de Gestión, documentos de gestión y de planificación, y la normativa y los informes de supervisión de SUNASS. Para validar los hallazgos con la realidad del área se prevé complementar con entrevistas y observación directa, cuyas evidencias se incluirán en los anexos. Cuando un dato no pudo verificarse con una fuente documental, se indica expresamente en el texto.
+La información del diagnóstico proviene de fuentes documentales públicas: el portal institucional de SEDAPAR, su Memoria Anual, y la normativa, los informes de supervisión y el estudio tarifario de SUNASS. No se realizó trabajo de campo en la empresa; por ello, el mapa de procesos, el modelo AS-IS y los aspectos sin fuente documental se presentan como propuestas de análisis que deben validarse con entrevistas y observación directa. Cuando un dato no pudo verificarse con una fuente documental, se indica expresamente en el texto.
 
 \textbf{Nota sobre el carácter simulado.} Este proyecto se desarrolla como ejercicio académico de consultoría. El diagnóstico se apoya en fuentes públicas, pero la fase de medición (líneas base, metas y resultados de los indicadores del capítulo~\ref{sec:kpi}) usa \textbf{datos simulados}, construidos con fines ilustrativos y marcados como tales. Esos valores no representan información real de SEDAPAR S.A.

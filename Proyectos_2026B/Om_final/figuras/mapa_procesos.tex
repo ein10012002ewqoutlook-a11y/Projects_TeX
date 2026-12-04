@@ -1,33 +1,40 @@
 \begin{tikzpicture}[
-  node distance=0.3cm,
-  caja/.style={draw, rounded corners=3pt, minimum height=1.0cm, align=center, font=\scriptsize, text width=2.45cm, fill=white},
-  banda/.style={draw, rounded corners=2pt, minimum width=14.2cm, font=\small\bfseries, align=left, inner sep=4pt},
-  flecha/.style={-{Stealth[length=2.2mm]}, thick, color=azulsed}
+  caja/.style={draw, rounded corners=3pt, minimum height=1.4cm, align=center, font=\footnotesize, execute at begin node={\hyphenpenalty=10000 \exhyphenpenalty=10000 }, fill=white, inner sep=3pt},
+  banda/.style={draw, rounded corners=3pt, minimum width=15.90cm, minimum height=2.65cm, anchor=north west},
+  titulo/.style={font=\small\bfseries, anchor=north west},
+  flecha/.style={-{Stealth[length=2.2mm]}, thick, color=azulsed},
+  hall/.style={fill=unsared, text=white, font=\tiny\bfseries, rounded corners=1.5pt, inner sep=1.6pt, anchor=north east}
 ]
-\node[banda, fill=unsared!12, minimum height=1.9cm, anchor=north west] (be) at (0,0) {};
-\node[banda, fill=azulsed!12, minimum height=1.9cm, anchor=north west] (bm) at (0,-2.3) {};
-\node[banda, fill=gray!15, minimum height=1.9cm, anchor=north west] (ba) at (0,-4.6) {};
-
-\node[font=\small\bfseries, anchor=north west, text=unsared] at (0.1,-0.05) {Procesos estratégicos};
-\node[font=\small\bfseries, anchor=north west, text=azulsed] at (0.1,-2.35) {Procesos misionales (operativos)};
-\node[font=\small\bfseries, anchor=north west, text=black!70] at (0.1,-4.65) {Procesos de apoyo};
-
-\node[caja] at (2.0,-1.15) {Planeamiento y gestión estratégica};
-\node[caja] at (4.8,-1.15) {Gestión de la calidad y mejora continua};
-\node[caja] at (7.6,-1.15) {Relación con el regulador (SUNASS)};
-\node[caja] at (10.4,-1.15) {Gestión de la imagen y comunicación};
-
-\node[caja] (m1) at (1.6,-3.45) {Captación y tratamiento};
-\node[caja] (m2) at (4.3,-3.45) {Distribución de agua potable};
-\node[caja] (m3) at (7.0,-3.45) {Recolección y tratamiento de aguas residuales};
-\node[caja, draw=unsared, very thick, fill=unsared!8] (m4) at (10.0,-3.45) {\textbf{Atención al cliente y reclamos}};
+% Procesos estratégicos
+\node[banda, fill=unsared!10] (be) at (0,0.00) {};
+\node[titulo, text=unsared] at (0.2,-0.10) {Procesos estratégicos};
+\node[caja, minimum width=3.600cm, text width=3.400cm] (e1) at (2.100,-1.42) {Planeamiento y gestión estratégica};
+\node[caja, minimum width=3.600cm, text width=3.400cm] (e2) at (6.000,-1.42) {Gestión de la calidad y mejora continua};
+\node[caja, minimum width=3.600cm, text width=3.400cm] (e3) at (9.900,-1.42) {Relación con el regulador (SUNASS)};
+\node[caja, minimum width=3.600cm, text width=3.400cm] (e4) at (13.800,-1.42) {Gestión de la imagen y comunicación};
+\node[hall] at ([yshift=-2pt]e3.south east) {D1 D2 A1};
+\node[hall] at ([yshift=-2pt]e4.south east) {D3};
+% Procesos misionales (operativos)
+\node[banda, fill=azulsed!10] (bm) at (0,-2.95) {};
+\node[titulo, text=azulsed] at (0.2,-3.05) {Procesos misionales (operativos)};
+\node[caja, minimum width=3.375cm, text width=3.175cm] (m1) at (1.988,-4.37) {Captación y tratamiento};
+\node[caja, minimum width=3.375cm, text width=3.175cm] (m2) at (5.963,-4.37) {Distribución de agua potable};
+\node[caja, minimum width=3.375cm, text width=3.175cm] (m3) at (9.938,-4.37) {Recolección y tratamiento de aguas residuales};
+\node[caja, minimum width=3.375cm, text width=3.175cm, draw=unsared, very thick, fill=unsared!8] (m4) at (13.913,-4.37) {\textbf{Atención al cliente y reclamos}};
+\node[hall] at ([yshift=-2pt]m1.south east) {A2};
+\node[hall] at ([yshift=-2pt]m2.south east) {D3 D6 A2};
+\node[hall] at ([yshift=-2pt]m4.south east) {D1};
 \draw[flecha] (m1) -- (m2);
 \draw[flecha] (m2) -- (m3);
 \draw[flecha] (m3) -- (m4);
-
-\node[caja] at (1.6,-5.75) {Tecnologías de información};
-\node[caja] at (4.3,-5.75) {Asesoría legal};
-\node[caja] at (7.0,-5.75) {Logística y recursos};
-\node[caja] at (9.7,-5.75) {Recursos humanos y capacitación};
-\node[caja] at (12.4,-5.75) {Gestión comercial y administración};
+% Procesos de apoyo
+\node[banda, fill=gray!12] (ba) at (0,-5.90) {};
+\node[titulo, text=black!70] at (0.2,-6.00) {Procesos de apoyo};
+\node[caja, minimum width=2.820cm, text width=2.620cm] (a1) at (1.710,-7.32) {Tecnologías de información};
+\node[caja, minimum width=2.820cm, text width=2.620cm] (a2) at (4.830,-7.32) {Asesoría legal};
+\node[caja, minimum width=2.820cm, text width=2.620cm] (a3) at (7.950,-7.32) {Logística y recursos};
+\node[caja, minimum width=2.820cm, text width=2.620cm] (a4) at (11.070,-7.32) {Recursos humanos y capacitación};
+\node[caja, minimum width=2.820cm, text width=2.620cm] (a5) at (14.190,-7.32) {Gestión comercial y administración};
+\node[hall] at ([yshift=-2pt]a5.south east) {D1 D4 D5};
+\node[font=\scriptsize, anchor=north east] at (15.90,-8.63) {\setlength{\fboxsep}{1.6pt}\colorbox{unsared}{\textcolor{white}{\tiny\bfseries D1}}\ hallazgo del diagnóstico (Tabla~\ref{tab:foda}) asociado al proceso};
 \end{tikzpicture}

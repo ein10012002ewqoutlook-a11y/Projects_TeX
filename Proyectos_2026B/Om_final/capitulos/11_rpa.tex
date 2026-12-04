@@ -57,7 +57,7 @@ Se automatizan dos actividades, que corresponden a las mejoras M2, M3 y M6 de la
 \rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} \\
 \midrule
 Tipo de trabajo & \texttt{validar-historial} \\
-\filacolor Disparador & Termina la tarea «Presentar reclamo». \\
+\filacolor Disparador & Termina la tarea «Asistir y registrar en sistema único». \\
 Entradas & \texttt{nombre}, \texttt{dni}, \texttt{suministro}, \texttt{periodo}, \texttt{motivo}. \\
 \filacolor Pasos & (1) Valida que el DNI tenga 8 dígitos. (2) Normaliza el periodo (acepta 10/2026, 2026-10 u octubre 2026). (3) Busca el suministro en el padrón. (4) Calcula el consumo promedio de los seis periodos previos al reclamado y su variación. (5) Asigna la alerta de consumo. (6) Sugiere o no una inspección. (7) Arma un resumen del historial. (8) Calcula la fecha límite de respuesta. \\
 Reglas & Alerta ALTO si el consumo supera al promedio en 50\,\% o más; BAJO si queda 40\,\% o más por debajo; la inspección se sugiere si hay alerta ALTO con motivo de medidor, fuga o lectura, o si el medidor está obsoleto o defectuoso. \\

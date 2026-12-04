@@ -1,0 +1,187 @@
+<bpmn:definitions id="Definitions_TOBE" targetNamespace="http://sedapar.example/bpmn" exporter="Camunda Modeler" exporterVersion="5.45.0">
+<bpmn:collaboration id="Collab_TOBE">
+<bpmn:participant id="Part_TOBE" name="SEDAPAR S.A. - Atención de reclamos por facturación (TO-BE)" processRef="Process_TOBE"/>
+</bpmn:collaboration>
+<bpmn:process id="Process_TOBE" name="Atención de reclamos por facturación" isExecutable="true">
+<bpmn:laneSet id="LaneSet_TOBE">
+<bpmn:lane id="Lane_TOBE_4" name="Área Técnica">
+<bpmn:flowNodeRef>TOBE_t5</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_t6</bpmn:flowNodeRef>
+</bpmn:lane>
+<bpmn:lane id="Lane_TOBE_3" name="Gestión Comercial">
+<bpmn:flowNodeRef>TOBE_g1</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_t7</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_t4</bpmn:flowNodeRef>
+</bpmn:lane>
+<bpmn:lane id="Lane_TOBE_2" name="Sistema y RPA">
+<bpmn:flowNodeRef>TOBE_t3</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_t8</bpmn:flowNodeRef>
+</bpmn:lane>
+<bpmn:lane id="Lane_TOBE_1" name="Atención al Cliente">
+<bpmn:flowNodeRef>TOBE_t2</bpmn:flowNodeRef>
+</bpmn:lane>
+<bpmn:lane id="Lane_TOBE_0" name="Usuario">
+<bpmn:flowNodeRef>TOBE_s1</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_e1</bpmn:flowNodeRef>
+<bpmn:flowNodeRef>TOBE_t1</bpmn:flowNodeRef>
+</bpmn:lane>
+</bpmn:laneSet>
+<bpmn:startEvent id="TOBE_s1" name="Observa facturación elevada"/>
+<bpmn:serviceTask id="TOBE_t3" name="Validar datos y consolidar historial (RPA)"/>
+<bpmn:exclusiveGateway id="TOBE_g1" name="¿Requiere inspección?"/>
+<bpmn:task id="TOBE_t5" name="Inspeccionar con orden digital"/>
+<bpmn:task id="TOBE_t7" name="Elaborar y emitir resolución con plantilla"/>
+<bpmn:serviceTask id="TOBE_t8" name="Notificar y controlar plazos (RPA)"/>
+<bpmn:endEvent id="TOBE_e1" name="Usuario recibe respuesta"/>
+<bpmn:userTask id="TOBE_t2" name="Asistir y registrar en sistema único">
+<bpmn:incoming>TOBE_F1</bpmn:incoming>
+<bpmn:outgoing>TOBE_F2</bpmn:outgoing>
+</bpmn:userTask>
+<bpmn:sequenceFlow id="TOBE_F0" sourceRef="TOBE_s1" targetRef="TOBE_t1"/>
+<bpmn:sequenceFlow id="TOBE_F2" sourceRef="TOBE_t2" targetRef="TOBE_t3"/>
+<bpmn:sequenceFlow id="TOBE_F3" sourceRef="TOBE_t3" targetRef="TOBE_t4"/>
+<bpmn:sequenceFlow id="TOBE_F4" sourceRef="TOBE_t4" targetRef="TOBE_g1"/>
+<bpmn:sequenceFlow id="TOBE_F5" name="Sí" sourceRef="TOBE_g1" targetRef="TOBE_t5"/>
+<bpmn:sequenceFlow id="TOBE_F6" name="No" sourceRef="TOBE_g1" targetRef="TOBE_t7"/>
+<bpmn:sequenceFlow id="TOBE_F7" sourceRef="TOBE_t5" targetRef="TOBE_t6"/>
+<bpmn:sequenceFlow id="TOBE_F8" sourceRef="TOBE_t6" targetRef="TOBE_t7"/>
+<bpmn:sequenceFlow id="TOBE_F9" sourceRef="TOBE_t7" targetRef="TOBE_t8"/>
+<bpmn:sequenceFlow id="TOBE_F10" sourceRef="TOBE_t8" targetRef="TOBE_e1"/>
+<bpmn:sequenceFlow id="TOBE_F1" sourceRef="TOBE_t1" targetRef="TOBE_t2"/>
+<bpmn:userTask id="TOBE_t1" name="Presentar reclamo (Oficina Virtual o ventanilla)" camunda:formRef="form-registro-reclamo" camunda:formRefBinding="latest">
+<bpmn:incoming>TOBE_F0</bpmn:incoming>
+<bpmn:outgoing>TOBE_F1</bpmn:outgoing>
+</bpmn:userTask>
+<bpmn:userTask id="TOBE_t4" name="Analizar caso con información consolidada" camunda:formRef="form-analisis-caso" camunda:formRefBinding="latest">
+<bpmn:incoming>TOBE_F3</bpmn:incoming>
+<bpmn:outgoing>TOBE_F4</bpmn:outgoing>
+</bpmn:userTask>
+<bpmn:userTask id="TOBE_t6" name="Registrar informe en el sistema" camunda:formRef="form-informe-tecnico" camunda:formRefBinding="latest">
+<bpmn:incoming>TOBE_F7</bpmn:incoming>
+<bpmn:outgoing>TOBE_F8</bpmn:outgoing>
+</bpmn:userTask>
+</bpmn:process>
+<bpmndi:BPMNDiagram id="Diagram_TOBE">
+<bpmndi:BPMNPlane id="Plane_TOBE" bpmnElement="Collab_TOBE">
+<bpmndi:BPMNShape id="Part_TOBE_di" bpmnElement="Part_TOBE" isHorizontal="true">
+<dc:Bounds x="160" y="80" width="1316" height="550"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Lane_TOBE_4_di" bpmnElement="Lane_TOBE_4" isHorizontal="true">
+<dc:Bounds x="215" y="520" width="1261" height="110"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Lane_TOBE_3_di" bpmnElement="Lane_TOBE_3" isHorizontal="true">
+<dc:Bounds x="215" y="410" width="1261" height="110"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Lane_TOBE_2_di" bpmnElement="Lane_TOBE_2" isHorizontal="true">
+<dc:Bounds x="215" y="300" width="1261" height="110"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Lane_TOBE_1_di" bpmnElement="Lane_TOBE_1" isHorizontal="true">
+<dc:Bounds x="215" y="190" width="1261" height="110"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Lane_TOBE_0_di" bpmnElement="Lane_TOBE_0" isHorizontal="true">
+<dc:Bounds x="215" y="80" width="1261" height="110"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_s1_di" bpmnElement="TOBE_s1">
+<dc:Bounds x="267" y="121" width="28" height="28"/>
+<bpmndi:BPMNLabel>
+<dc:Bounds x="254" y="149" width="54" height="40"/>
+</bpmndi:BPMNLabel>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_t3_di" bpmnElement="TOBE_t3">
+<dc:Bounds x="567" y="319" width="104" height="72"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_g1_di" bpmnElement="TOBE_g1" isMarkerVisible="true">
+<dc:Bounds x="823" y="443" width="44" height="44"/>
+<bpmndi:BPMNLabel>
+<dc:Bounds x="815" y="405.5" width="59" height="27"/>
+</bpmndi:BPMNLabel>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_t5_di" bpmnElement="TOBE_t5">
+<dc:Bounds x="905" y="539" width="104" height="72"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_t7_di" bpmnElement="TOBE_t7">
+<dc:Bounds x="1131" y="429" width="104" height="72"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_t8_di" bpmnElement="TOBE_t8">
+<dc:Bounds x="1244" y="319" width="104" height="72"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="TOBE_e1_di" bpmnElement="TOBE_e1">
+<dc:Bounds x="1395" y="121" width="28" height="28"/>
+<bpmndi:BPMNLabel>
+<dc:Bounds x="1374" y="149" width="71" height="27"/>
+</bpmndi:BPMNLabel>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Activity_0rk2xti_di" bpmnElement="TOBE_t2">
+<dc:Bounds x="454" y="209" width="100" height="80"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Activity_17uqlyv_di" bpmnElement="TOBE_t1" bioc:stroke="#0d4372" bioc:fill="#bbdefb" color:background-color="#bbdefb" color:border-color="#0d4372">
+<dc:Bounds x="342" y="99" width="100" height="80"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Activity_0ehl8a1_di" bpmnElement="TOBE_t4" bioc:stroke="#5b176d" bioc:fill="#e1bee7" color:background-color="#e1bee7" color:border-color="#5b176d">
+<dc:Bounds x="680" y="429" width="100" height="80"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Activity_0snjg41_di" bpmnElement="TOBE_t6">
+<dc:Bounds x="1018" y="539" width="100" height="80"/>
+</bpmndi:BPMNShape>
+<bpmndi:BPMNEdge id="TOBE_F0_di" bpmnElement="TOBE_F0">
+<di:waypoint x="295" y="135"/>
+<di:waypoint x="342" y="135"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F2_di" bpmnElement="TOBE_F2">
+<di:waypoint x="554" y="245"/>
+<di:waypoint x="619" y="245"/>
+<di:waypoint x="619" y="319"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F3_di" bpmnElement="TOBE_F3">
+<di:waypoint x="671" y="355"/>
+<di:waypoint x="732" y="355"/>
+<di:waypoint x="732" y="429"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F4_di" bpmnElement="TOBE_F4">
+<di:waypoint x="780" y="465"/>
+<di:waypoint x="823" y="465"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F5_di" bpmnElement="TOBE_F5">
+<di:waypoint x="845" y="487"/>
+<di:waypoint x="845" y="575"/>
+<di:waypoint x="905" y="575"/>
+<bpmndi:BPMNLabel>
+<dc:Bounds x="854" y="521" width="12" height="14"/>
+</bpmndi:BPMNLabel>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F6_di" bpmnElement="TOBE_F6">
+<di:waypoint x="867" y="465"/>
+<di:waypoint x="1131" y="465"/>
+<bpmndi:BPMNLabel>
+<dc:Bounds x="992" y="440" width="15" height="14"/>
+</bpmndi:BPMNLabel>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F7_di" bpmnElement="TOBE_F7">
+<di:waypoint x="957" y="539"/>
+<di:waypoint x="957" y="519"/>
+<di:waypoint x="1070" y="519"/>
+<di:waypoint x="1070" y="539"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F8_di" bpmnElement="TOBE_F8">
+<di:waypoint x="1118" y="575"/>
+<di:waypoint x="1183" y="575"/>
+<di:waypoint x="1183" y="501"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F9_di" bpmnElement="TOBE_F9">
+<di:waypoint x="1235" y="465"/>
+<di:waypoint x="1296" y="465"/>
+<di:waypoint x="1296" y="391"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F10_di" bpmnElement="TOBE_F10">
+<di:waypoint x="1348" y="355"/>
+<di:waypoint x="1408" y="355"/>
+<di:waypoint x="1408" y="149"/>
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="TOBE_F1_di" bpmnElement="TOBE_F1">
+<di:waypoint x="442" y="135"/>
+<di:waypoint x="506" y="135"/>
+<di:waypoint x="506" y="209"/>
+</bpmndi:BPMNEdge>
+</bpmndi:BPMNPlane>
+</bpmndi:BPMNDiagram>
+</bpmn:definitions>

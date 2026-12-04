@@ -1,6 +1,9 @@
 \section{Ficha empresarial}
+\label{sec:ficha}
 
 \subsection{Identificación de la empresa}
+
+La Tabla~\ref{tab:ficha} indica, para cada dato, de dónde proviene. Se distinguen tres tipos: \textbf{público} (tomado de una fuente documental citada), \textbf{supuesto} (inferido por el equipo y pendiente de validación) y \textbf{levantado en campo} (obtenido por entrevista u observación). Como el informe no incluyó trabajo de campo (sección~\ref{sec:intro}), ningún dato de este capítulo es del tercer tipo.
 
 \begin{table}[H]
 \centering
@@ -8,18 +11,46 @@
 \label{tab:ficha}
 \small
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\textwidth}{>{\bfseries}p{3.6cm}Y}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{3.2cm}Y>{\raggedright\arraybackslash}p{3.4cm}}
 \toprule
-\rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} \\
+\rowcolor{azulsed} \cabecera{Campo} & \cabecera{Descripción} & \cabecera{Tipo de dato y fuente} \\
 \midrule
-Razón social & Servicio de Agua Potable y Alcantarillado de Arequipa S.A. (SEDAPAR S.A.) \\
-\filacolor Naturaleza & Empresa prestadora de servicios de saneamiento de propiedad pública \\
-Sector & Saneamiento y servicios básicos \\
-\filacolor Ubicación & Arequipa, Perú \\
-Ámbito de operación & Localidades administradas en la región Arequipa \\
-\filacolor Actividad principal & Prestación de servicios de agua potable y alcantarillado sanitario \\
-Entidad reguladora & Superintendencia Nacional de Servicios de Saneamiento (SUNASS) \\
-\filacolor Área de estudio & Servicio al Cliente y Reclamos \\
+Razón social & Servicio de Agua Potable y Alcantarillado de Arequipa S.A. (SEDAPAR S.A.) & Público \parencite{sedapar-memoria} \\
+\filacolor Naturaleza & Empresa prestadora de servicios de saneamiento de propiedad pública & Público \parencite{tarifario} \\
+Sector & Saneamiento y servicios básicos & Público \parencite{tarifario} \\
+\filacolor Ubicación & Arequipa, Perú & Público \parencite{sedapar-memoria} \\
+Ámbito de operación & Localidades administradas en la región Arequipa & Público \parencite{tarifario} \\
+\filacolor Actividad principal & Prestación de servicios de agua potable y alcantarillado sanitario & Público \parencite{tarifario} \\
+Entidad reguladora & Superintendencia Nacional de Servicios de Saneamiento (SUNASS) & Público \parencite{rcd003} \\
+\filacolor Estructura organizacional & Ver Tabla~\ref{tab:estructura} & Supuesto \\
+Área de estudio & Servicio al Cliente y Reclamos & Decisión del equipo \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Estructura organizacional}
+
+No se pudo consultar el organigrama oficial de SEDAPAR: el documento de gestión publicado en el portal del Estado no estuvo accesible durante la elaboración del informe. La Tabla~\ref{tab:estructura} presenta, por tanto, una \textbf{estructura supuesta} que reúne solo las unidades que intervienen en el proceso estudiado y que se usan en la matriz RACI (sección~\ref{sec:raci}). Los nombres y la dependencia jerárquica son hipótesis del equipo: deben contrastarse con el Reglamento de Organización y Funciones o el organigrama vigente antes de asignar responsabilidades definitivas.
+
+\begin{table}[H]
+\centering
+\caption{Estructura organizacional supuesta (unidades vinculadas al proceso de reclamos)}
+\label{tab:estructura}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{3.0cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Unidad (supuesta)} & \cabecera{Depende de} & \cabecera{Relación con el área de estudio} \\
+\midrule
+Junta General de Accionistas y Directorio & --- & Órganos de gobierno propios de una sociedad anónima; aprueban planes y presupuesto. \\
+\filacolor Gerencia General & Directorio & Patrocina las iniciativas y aprueba el roadmap. \\
+Gerencia Comercial & Gerencia General & Facturación, catastro de usuarios y medición; aporta el historial del suministro. \\
+\filacolor Jefatura de Servicio al Cliente y Reclamos & Gerencia Comercial & Área de estudio: registra, evalúa y resuelve los reclamos. \\
+Gerencia de Operaciones & Gerencia General & Inspecciones de campo, cortes, reparaciones y continuidad del servicio. \\
+\filacolor Tecnologías de información & Gerencia General & Sistemas de atención, Oficina Virtual y robots RPA. \\
+Recursos humanos & Gerencia General & Capacitación del personal de atención. \\
+\filacolor Calidad y mejora continua & Gerencia General & Procedimientos, registros y auditoría (capítulo~\ref{sec:iso}). \\
+Imagen institucional y comunicaciones & Gerencia General & Avisos de cortes y comunicación con los usuarios. \\
 \bottomrule
 \end{tabularx}
 \end{table}

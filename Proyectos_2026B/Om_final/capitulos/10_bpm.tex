@@ -19,12 +19,12 @@ Se sigue el ciclo de vida de BPM del BPM CBOK \parencite{cbok}. La Tabla~\ref{ta
 \toprule
 \rowcolor{azulsed} \cabecera{Fase} & \cabecera{Aplicación en el proyecto} & \cabecera{Ubicación} \\
 \midrule
-Planificación & Alineación con la estrategia: BSC, estrategias E1 y E2, y selección del proceso crítico. & Cap.~8 y sec.~\ref{sec:seleccion} \\
+Planificación & Alineación con la estrategia: BSC, estrategias E1 y E2, y selección del proceso crítico. & Cap.~\ref{sec:objetivos} y sec.~\ref{sec:seleccion} \\
 \filacolor Análisis & Modelado del proceso actual (AS-IS) y detección de problemas. & Sec.~\ref{sec:asis} \\
 Diseño & Modelado del proceso futuro (TO-BE) con las mejoras. & Sec.~\ref{sec:tobe} \\
-\filacolor Implementación & Hoja de ruta y matriz de responsabilidades. & Capítulos siguientes \\
-Monitoreo y control & Medición con los KPI definidos. & Cap.~9 \\
-\filacolor Refinamiento & Ajuste continuo con el ciclo PDCA. & Capítulos siguientes \\
+\filacolor Implementación & Prototipo ejecutable, hoja de ruta y matriz de responsabilidades. & Sec.~\ref{sec:prototipo}, caps.~\ref{sec:roadmap} y~\ref{sec:raci} \\
+Monitoreo y control & Medición con los KPI definidos. & Cap.~\ref{sec:kpi} \\
+\filacolor Refinamiento & Ajuste continuo con el ciclo PDCA. & Cap.~\ref{sec:roadmap} \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -75,7 +75,7 @@ Fin & El usuario recibe la respuesta a su reclamo. \\
 Entradas & Reclamo, recibo cuestionado, documentos del usuario, historial de consumo y facturación. \\
 \filacolor Salidas & Resolución y notificación al usuario, informe técnico cuando corresponde. \\
 Indicadores & P1.01, P1.02, C1.01, C1.02. \\
-\filacolor Estrategias & E1, E4 (y E2 en el aviso de resultados). \\
+\filacolor Estrategias & E1, E4 y E5. \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -88,11 +88,34 @@ El proceso actual (Figura~\ref{fig:asis}) se ejecuta casi por completo de forma 
 \begin{landscape}
 \begin{figure}[H]
 \centering
-\input{figuras/bpmn_asis}
-\caption{Modelo AS-IS en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt{SEDAPAR\_reclamos\_ASIS.bpmn}).}
+\resizebox{\linewidth}{!}{\input{figuras/bpmn_asis}}
+\caption[Modelo AS-IS en BPMN 2.0: atención de reclamos por facturación]{Modelo AS-IS en BPMN 2.0: atención de reclamos por facturación (elaboración propia; archivo editable \texttt{bpmn/SEDAPAR\_reclamos\_ASIS.bpmn}). El usuario es un participante externo (pool propio) que se comunica con SEDAPAR mediante flujos de mensaje (línea discontinua).}
 \label{fig:asis}
 \end{figure}
 \end{landscape}
+
+\paragraph{Notación.} Ambos modelos siguen BPMN 2.0 \parencite{omg}. El usuario es un participante externo, por lo que se modela en un pool propio y se comunica con SEDAPAR solo mediante flujos de mensaje (líneas discontinuas). Dentro del pool de SEDAPAR, los carriles identifican a los responsables. La compuerta exclusiva «¿Requiere inspección?» abre dos rutas que se cierran con una compuerta exclusiva de convergencia antes de la resolución. Los archivos \texttt{.bpmn} se validaron con el analizador de bpmn.io (el mismo que usa Camunda Modeler), que los importó sin advertencias, y con las reglas recomendadas de \texttt{bpmnlint}, sin errores.
+
+\paragraph{Controles del proceso actual.} La Tabla~\ref{tab:controlesasis} resume los controles con los que se ejecuta hoy el proceso. Son supuestos del equipo, construidos a partir del modelo AS-IS, y deben validarse con observación directa.
+
+\begin{table}[H]
+\centering
+\caption{Controles del proceso AS-IS (supuestos por validar)}
+\label{tab:controlesasis}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.9cm}p{3.6cm}Y p{2.6cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Punto del proceso} & \cabecera{Control actual} & \cabecera{Debilidad} \\
+\midrule
+CA1 & Registro en ventanilla & Revisión visual del formato y cargo de recepción con sello y fecha. & No valida el suministro ni el DNI. \\
+\filacolor CA2 & Derivación a Gestión Comercial & Cuaderno de cargo de expedientes entre áreas. & Sin trazabilidad del estado. \\
+CA3 & Revisión del historial & Consulta manual del sistema comercial por el analista. & Depende del analista. \\
+\filacolor CA4 & Emisión de la resolución & Firma de la jefatura de Gestión Comercial. & No controla el plazo. \\
+CA5 & Notificación & Cargo de notificación firmado por el usuario. & Tardía y sin alerta de vencimiento. \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \paragraph{Tiempos y problemas detectados.} Los problemas de la Tabla~\ref{tab:problemas} se relacionan con los hallazgos documentados del FODA. Su descripción en el nivel de actividad es simulada y debe validarse con observación directa.
 
@@ -125,8 +148,8 @@ El proceso futuro (Figura~\ref{fig:tobe}) incorpora un carril de sistema con la 
 \begin{landscape}
 \begin{figure}[H]
 \centering
-\input{figuras/bpmn_tobe}
-\caption{Modelo TO-BE en BPMN: atención de reclamos por facturación (elaboración propia; archivo editable \texttt{SEDAPAR\_reclamos\_TOBE.bpmn}). Las tareas sombreadas son automáticas.}
+\resizebox{\linewidth}{!}{\input{figuras/bpmn_tobe}}
+\caption[Modelo TO-BE en BPMN 2.0: atención de reclamos por facturación]{Modelo TO-BE en BPMN 2.0: atención de reclamos por facturación (elaboración propia; archivo editable y ejecutable \texttt{bpmn/SEDAPAR\_reclamos\_TOBE.bpmn}). Marcadores de tarea: persona = tarea de usuario (con formulario); engranaje = tarea de servicio atendida por el robot (sombreada); mano = tarea manual. Sobre = evento de mensaje; línea discontinua = flujo de mensaje.}
 \label{fig:tobe}
 \end{figure}
 \end{landscape}
@@ -146,7 +169,7 @@ M1 & Registro único digital, por la Oficina Virtual o en ventanilla. & PA1, PA7
 M3 & Alertas automáticas de vencimiento de plazos. & PA4 & E1 \\
 \filacolor M4 & Órdenes de inspección e informe técnico digitales. & PA5 & E1 \\
 M5 & Plantillas de resolución. & PA3 & E1 \\
-\filacolor M6 & Notificación automática por canal digital y consulta del estado del reclamo. & PA6, PA7 & E2, E4, E5 \\
+\filacolor M6 & Notificación automática por canal digital y consulta del estado del reclamo. & PA6, PA7 & E4, E5 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -178,6 +201,30 @@ Elaboración y emisión de la resolución & 3,5 & 1,5 & 57\,\% \\
 \end{table}
 
 Para los demás indicadores, el modelo futuro contribuye así: las alertas de plazos (M3) elevan P1.02; la notificación y la consulta digitales (M6) mejoran C1.01 y reducen los reclamos repetidos (C1.02); y el registro único por canal digital (M1) aumenta C2.01.
+
+\paragraph{Comparación integrada.} La Tabla~\ref{tab:comparacion} reúne, para cada problema del AS-IS, el cambio introducido en el TO-BE, el indicador que lo controla, el documento que lo estandariza (capítulo~\ref{sec:iso}) y el beneficio esperado. Los beneficios en días provienen de la Tabla~\ref{tab:tiempos} y son simulados.
+
+\begin{table}[H]
+\centering
+\caption{Comparación AS-IS / TO-BE: problema, cambio, control y beneficio}
+\label{tab:comparacion}
+\scriptsize
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.7cm}p{3.0cm}p{2.9cm}p{1.5cm}p{1.6cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Cód.} & \cabecera{Problema AS-IS (causa)} & \cabecera{Cambio TO-BE} & \cabecera{KPI} & \cabecera{Documento} & \cabecera{Beneficio esperado} \\
+\midrule
+PA1 & Registro manual en papel (sin validación). & M1: registro único digital. & P1.01 & F-ATC-01 & Registro de 0,5 a 0,2 días; datos completos desde el inicio. \\
+\filacolor PA2 & Derivación física del expediente. & M2: consolidación automática (RPA). & P1.01 & R-ATC-01 & Derivación de 2,0 a 0,3 días. \\
+PA3 & Historial disperso. & M2 y M5: historial consolidado y plantillas. & P1.01 & F-ATC-02 & Análisis de 3,0 a 2,5 días; resolución de 3,5 a 1,5 días. \\
+\filacolor PA4 & Sin alertas de vencimiento. & M3: alertas automáticas de plazo. & P1.02 & R-ATC-01 & Reclamos en plazo de 72\,\% a 85\,\% (meta 12 meses). \\
+PA5 & Informe técnico en papel. & M4: orden e informe digitales. & P1.01 & F-ATC-03 & Inspección e informe de 2,4 a 2,2 días; informe trazable. \\
+\filacolor PA6 & Notificación física tardía. & M6: notificación automática. & P1.01, C1.01 & F-ATC-04 & Notificación de 2,5 a 0,5 días. \\
+PA7 & Sin consulta del estado. & M1 y M6: consulta en la Oficina Virtual. & C1.02, C2.01 & PR-ATC-01 & Menos reclamos repetidos por falta de información. \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \subsection{Requisitos de hardware y software}
 
