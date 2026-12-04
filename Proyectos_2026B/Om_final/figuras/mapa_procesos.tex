@@ -12,8 +12,8 @@
 \node[caja, minimum width=3.600cm, text width=3.400cm] (e2) at (6.000,-1.42) {Gestión de la calidad y mejora continua};
 \node[caja, minimum width=3.600cm, text width=3.400cm] (e3) at (9.900,-1.42) {Relación con el regulador (SUNASS)};
 \node[caja, minimum width=3.600cm, text width=3.400cm] (e4) at (13.800,-1.42) {Gestión de la imagen y comunicación};
-\node[hall] at ([yshift=-2pt]e3.south east) {D1 D2 A1};
-\node[hall] at ([yshift=-2pt]e4.south east) {D3};
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]e3.south east) {D1 D2 A1}; \fi
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]e4.south east) {D3}; \fi
 % Procesos misionales (operativos)
 \node[banda, fill=azulsed!10] (bm) at (0,-2.95) {};
 \node[titulo, text=azulsed] at (0.2,-3.05) {Procesos misionales (operativos)};
@@ -21,9 +21,9 @@
 \node[caja, minimum width=3.375cm, text width=3.175cm] (m2) at (5.963,-4.37) {Distribución de agua potable};
 \node[caja, minimum width=3.375cm, text width=3.175cm] (m3) at (9.938,-4.37) {Recolección y tratamiento de aguas residuales};
 \node[caja, minimum width=3.375cm, text width=3.175cm, draw=unsared, very thick, fill=unsared!8] (m4) at (13.913,-4.37) {\textbf{Atención al cliente y reclamos}};
-\node[hall] at ([yshift=-2pt]m1.south east) {A2};
-\node[hall] at ([yshift=-2pt]m2.south east) {D3 D6 A2};
-\node[hall] at ([yshift=-2pt]m4.south east) {D1};
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]m1.south east) {A2}; \fi
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]m2.south east) {D3 D6 A2}; \fi
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]m4.south east) {D1}; \fi
 \draw[flecha] (m1) -- (m2);
 \draw[flecha] (m2) -- (m3);
 \draw[flecha] (m3) -- (m4);
@@ -35,6 +35,6 @@
 \node[caja, minimum width=2.820cm, text width=2.620cm] (a3) at (7.950,-7.32) {Logística y recursos};
 \node[caja, minimum width=2.820cm, text width=2.620cm] (a4) at (11.070,-7.32) {Recursos humanos y capacitación};
 \node[caja, minimum width=2.820cm, text width=2.620cm] (a5) at (14.190,-7.32) {Gestión comercial y administración};
-\node[hall] at ([yshift=-2pt]a5.south east) {D1 D4 D5};
-\node[font=\scriptsize, anchor=north east] at (15.90,-8.63) {\setlength{\fboxsep}{1.6pt}\colorbox{unsared}{\textcolor{white}{\tiny\bfseries D1}}\ hallazgo del diagnóstico (Tabla~\ref{tab:foda}) asociado al proceso};
+\ifmapahallazgos \node[hall] at ([yshift=-2pt]a5.south east) {D1 D4 D5}; \fi
+\ifmapahallazgos \node[font=\scriptsize, anchor=north east] at (15.90,-8.63) {\setlength{\fboxsep}{1.6pt}\colorbox{unsared}{\textcolor{white}{\tiny\bfseries D1}}\ hallazgo del diagnóstico (Tabla~\ref{tab:foda}) asociado al proceso}; \fi
 \end{tikzpicture}

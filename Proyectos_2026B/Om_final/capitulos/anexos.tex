@@ -77,8 +77,86 @@ Informe en LaTeX y PDF & Informe funcional-técnico del proyecto. \\
 Modelos BPMN AS-IS y TO-BE & Carpeta \texttt{bpmn/}: modelos editables del proceso de reclamos; el TO-BE es ejecutable en Camunda 8. \\
 \filacolor Formularios de Camunda & Registro del reclamo, análisis del caso e informe técnico. \\
 Robot de software & Programa en Python con los datos simulados y las instrucciones de ejecución. \\
-\filacolor Plan de trabajo & Diagrama de Gantt del equipo, responsables y reuniones. \\
+\filacolor Plan de trabajo & \texttt{Plan\_de\_trabajo\_SEDAPAR.xlsx}: actividades, responsables, cronograma y reuniones (anexo~\ref{anx:plantrabajo}). \\
 Evidencias & Capturas de la ejecución, respaldos de las fuentes y actas de reunión. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Plan de trabajo y actas de reunión}
+\label{anx:plantrabajo}
+
+El plan de trabajo se tomó del archivo \texttt{Plan\_de\_trabajo\_SEDAPAR.xlsx}, que el equipo mantuvo en el Drive del proyecto. Los responsables siguen el reparto por bloques acordado por el equipo (hoja \textit{Responsables} del mismo archivo), que es también el de la Tabla~\ref{tab:equipo}. La fecha límite del proyecto fue la entrega final del 09/12/2026; todas las actividades se completaron hasta esa fecha.
+
+\begin{table}[H]
+\centering
+\caption{Plan de trabajo del equipo (entrega final: 09/12/2026)}
+\label{tab:plantrabajo}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.5cm}Y>{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{2.25cm}p{1.95cm}p{1.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{ID} & \cabecera{Actividad} & \cabecera{Entregable} & \cabecera{Responsable} & \cabecera{Periodo} & \cabecera{Estado} \\
+\midrule
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Planificación y diagnóstico}} \\
+1.1 & Definir el caso, el alcance y el área de estudio & Introducción & Willian Elmer$^{a}$ & 26/10--29/10 & Completado \\
+\filacolor 1.2 & Recopilar fuentes documentales (SUNASS, SEDAPAR, prensa) & Matriz de fuentes & Yamira Yesica & 27/10--02/11 & Completado \\
+1.3 & Ficha empresarial, mapa de procesos, misión y visión & Capítulos \ref{sec:ficha} a \ref{sec:mision} & Yamira Yesica$^{a}$ & 29/10--04/11 & Completado \\
+\filacolor 1.4 & Análisis externo (PESTEL) e interno (FODA) & Capítulo \ref{sec:diagnostico} & Martha Beatriz & 02/11--08/11 & Completado \\
+1.5 & Identificar los asuntos estratégicos & Capítulo \ref{sec:asuntos} & Willian Elmer & 06/11--09/11 & Completado \\
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Diseño del BSC}} \\
+\filacolor 2.1 & Objetivos estratégicos y matriz de trazabilidad & Capítulo \ref{sec:objetivos} & Martha Beatriz & 09/11--13/11 & Completado \\
+2.2 & Mapa estratégico; elegir perspectivas y estrategias & Capítulo \ref{sec:objetivos} & Martha Beatriz & 11/11--14/11 & Completado \\
+\filacolor 2.3 & Indicadores, metas y medición simulada & Capítulo \ref{sec:kpi} & Yamira Yesica & 13/11--18/11 & Completado \\
+2.4 & Elaborar el Excel del BSC & Excel del BSC & Martha Beatriz & 17/11--20/11 & Completado \\
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Gestión por procesos (BPM)}} \\
+\filacolor 3.1 & Seleccionar el proceso crítico y elaborar su ficha & Capítulo \ref{sec:bpm} & Willian Elmer & 12/11--14/11 & Completado \\
+3.2 & Modelar el proceso actual (AS-IS) en BPMN & Archivo .bpmn AS-IS & Willian Elmer & 15/11--18/11 & Completado \\
+\filacolor 3.3 & Modelar el proceso futuro (TO-BE) y comparar tiempos & Archivo .bpmn TO-BE & Willian Elmer & 18/11--21/11 & Completado \\
+3.4 & Revisar los modelos en Camunda y los requisitos de hardware y software & Capítulo \ref{sec:bpm} revisado & Camilo Bladimir & 23/11--25/11 & Completado \\
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Capítulos restantes}} \\
+\filacolor 4.1 & Automatización RPA: tareas, arquitectura y beneficios & Capítulo \ref{sec:rpa} & Camilo Bladimir & 24/11--30/11 & Completado \\
+4.2 & Calidad de software e ISO 9001 & Capítulo \ref{sec:iso} & Pamela Greis & 24/11--30/11 & Completado \\
+\filacolor 4.3 & Roadmap y cronograma (Gantt) del plan de mejora & Capítulo \ref{sec:roadmap} & Yamira Yesica & 01/12--05/12 & Completado \\
+4.4 & Matriz RACI & Capítulo \ref{sec:raci} & Camilo Bladimir & 04/12--06/12 & Completado \\
+\filacolor 4.5 & Conclusiones y lecciones aprendidas & Capítulo \ref{sec:conclusiones} & Martha Beatriz & 07/12--09/12 & Completado \\
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Evidencias y entregables}} \\
+5.1 & Plan de trabajo y actas de reunión & Este anexo & Yamira Yesica & 23/11--25/11 & Completado \\
+\filacolor 5.2 & Evidencias: respaldos web, capturas y registro de supuestos & Carpeta de evidencias & Yamira Yesica & 25/11--02/12 & Completado \\
+5.3 & Organizar el Drive (carpetas y evidencias) & Drive ordenado & Pamela Greis & 02/12--04/12 & Completado \\
+\filacolor 5.4 & Compilar el informe final (PDF) y revisar la coherencia & Informe final en PDF & Willian Elmer & 07/12--09/12 & Completado \\
+5.5 & Elaborar la presentación & Diapositivas & Pamela Greis & 07/12--09/12 & Completado \\
+\rowcolor{azulsed!20} \multicolumn{6}{l}{\textbf{Cierre y sustentación}} \\
+\filacolor 6.1 & Ensayo de sustentación (todos exponen) & Ensayo realizado & Martha Beatriz & 08/12--09/12 & Completado \\
+6.2 & Entrega final y sustentación & Entrega y sustentación & Todos & 09/12 & Completado \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textit{Fechas en 2026 (día/mes). $^{a}$ Las actividades 1.1 y 1.3 no forman parte de ningún bloque del reparto acordado; se mantiene el responsable que les asigna la hoja \textit{Plan de trabajo}.}
+
+\medskip
+La Tabla~\ref{tab:actas} resume las reuniones semanales de seguimiento, que se realizaron los lunes (la última coincidió con la entrega final), según la hoja \textit{Reuniones} del mismo archivo. La agenda es la registrada por el equipo; el archivo no recoge los acuerdos de cada reunión, por lo que aquí se informa solo el estado del acta.
+
+\begin{table}[H]
+\centering
+\caption{Registro de reuniones de seguimiento}
+\label{tab:actas}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{c p{1.75cm} Y >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{2.4cm}}
+\toprule
+\rowcolor{azulsed} \cabecera{N.º} & \cabecera{Fecha} & \cabecera{Agenda} & \cabecera{Asistentes} & \cabecera{Estado del acta} \\
+\midrule
+1 & 26/10/2026 & Definir alcance, fuentes y reparto de tareas; plan de trabajo & Todos & Terminado \\
+\filacolor 2 & 02/11/2026 & Revisar el diagnóstico (PESTEL, FODA) y los asuntos estratégicos & Todos & Terminado \\
+3 & 09/11/2026 & Revisar objetivos del BSC y mapa estratégico; elegir perspectivas y estrategias & Todos & Terminado \\
+\filacolor 4 & 16/11/2026 & Validar indicadores y metas; avance del Excel del BSC y de los modelos BPMN & Todos & Terminado \\
+5 & 23/11/2026 & Revisar AS-IS y TO-BE en Camunda; repartir RPA, ISO 9001 y roadmap & Todos & Terminado \\
+\filacolor 6 & 30/11/2026 & Revisar avance de RPA e ISO 9001; evidencias y Drive & Todos & Terminado \\
+7 & 07/12/2026 & Revisar roadmap, RACI y conclusiones; coherencia del informe & Todos & Terminado \\
+\filacolor 8 & 09/12/2026 & Ensayo de sustentación y entrega final & Todos & Terminado \\
 \bottomrule
 \end{tabularx}
 \end{table}

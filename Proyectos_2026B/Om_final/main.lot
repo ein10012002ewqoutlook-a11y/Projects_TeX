@@ -1,60 +1,62 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {table}{\numberline {1}{\ignorespaces Ficha de identificación de SEDAPAR S.A.}}{10}{table.caption.11}%
 \contentsline {table}{\numberline {2}{\ignorespaces Estructura organizacional supuesta (unidades vinculadas al proceso de reclamos)}}{11}{table.caption.12}%
-\contentsline {table}{\numberline {3}{\ignorespaces Procesos del mapa afectados por los hallazgos del diagnóstico}}{14}{table.caption.14}%
-\contentsline {table}{\numberline {4}{\ignorespaces Procesos de apoyo y su función en la atención de reclamos}}{14}{table.caption.15}%
-\contentsline {table}{\numberline {5}{\ignorespaces Recursos y capacidades del área de estudio}}{15}{table.caption.16}%
-\contentsline {table}{\numberline {6}{\ignorespaces Aplicación de la misión y la visión en las perspectivas del BSC}}{17}{table.caption.17}%
-\contentsline {table}{\numberline {7}{\ignorespaces Análisis PESTEL con información documentada}}{19}{table.caption.19}%
-\contentsline {table}{\numberline {8}{\ignorespaces Matriz FODA con hallazgos documentados}}{20}{table.caption.20}%
-\contentsline {table}{\numberline {9}{\ignorespaces Asuntos estratégicos derivados del diagnóstico}}{22}{table.caption.22}%
-\contentsline {table}{\numberline {10}{\ignorespaces Temas estratégicos derivados de los asuntos}}{24}{table.caption.24}%
-\contentsline {table}{\numberline {11}{\ignorespaces Objetivos estratégicos generales}}{25}{table.caption.25}%
-\contentsline {table}{\numberline {12}{\ignorespaces Matriz de trazabilidad entre asuntos estratégicos y objetivos}}{26}{table.caption.26}%
-\contentsline {table}{\numberline {13}{\ignorespaces Justificación de las relaciones causa-efecto del mapa estratégico}}{28}{table.caption.29}%
-\contentsline {table}{\numberline {14}{\ignorespaces Estrategias seleccionadas por perspectiva}}{29}{table.caption.32}%
-\contentsline {table}{\numberline {15}{\ignorespaces Matriz de indicadores}}{30}{table.caption.33}%
-\contentsline {table}{\numberline {16}{\ignorespaces Línea base y metas de los indicadores}}{31}{table.caption.34}%
-\contentsline {table}{\numberline {17}{\ignorespaces Resultados simulados de la medición y semáforo a los 12 meses}}{32}{table.caption.35}%
-\contentsline {table}{\numberline {18}{\ignorespaces Iniciativas asociadas a cada estrategia}}{34}{table.caption.39}%
-\contentsline {table}{\numberline {19}{\ignorespaces Definición de los indicadores complementarios}}{35}{table.caption.40}%
-\contentsline {table}{\numberline {20}{\ignorespaces Línea base, metas, iniciativas y evidencia de los indicadores complementarios}}{35}{table.caption.41}%
-\contentsline {table}{\numberline {21}{\ignorespaces Fases del ciclo BPM y su aplicación en el proyecto}}{37}{table.caption.43}%
-\contentsline {table}{\numberline {22}{\ignorespaces Matriz ponderada de selección del proceso crítico (puntajes simulados)}}{38}{table.caption.44}%
-\contentsline {table}{\numberline {23}{\ignorespaces Ficha del proceso crítico}}{38}{table.caption.45}%
-\contentsline {table}{\numberline {24}{\ignorespaces Controles del proceso AS-IS (supuestos por validar)}}{41}{table.caption.49}%
-\contentsline {table}{\numberline {25}{\ignorespaces Problemas del proceso AS-IS (hallazgos simulados)}}{42}{table.caption.51}%
-\contentsline {table}{\numberline {26}{\ignorespaces Mejoras del modelo TO-BE}}{44}{table.caption.53}%
-\contentsline {table}{\numberline {27}{\ignorespaces Tiempos del proceso AS-IS y TO-BE (días hábiles, simulados)}}{44}{table.caption.54}%
-\contentsline {table}{\numberline {28}{\ignorespaces Comparación AS-IS / TO-BE: problema, cambio, control y beneficio}}{45}{table.caption.56}%
-\contentsline {table}{\numberline {29}{\ignorespaces Requisitos para modelar y editar los diagramas}}{45}{table.caption.58}%
-\contentsline {table}{\numberline {30}{\ignorespaces Requisitos preliminares para operar el modelo TO-BE}}{46}{table.caption.60}%
-\contentsline {table}{\numberline {31}{\ignorespaces Implementación de las tareas del TO-BE en Camunda}}{47}{table.caption.62}%
-\contentsline {table}{\numberline {32}{\ignorespaces Formularios del prototipo}}{48}{table.caption.64}%
-\contentsline {table}{\numberline {33}{\ignorespaces Evaluación de las actividades del TO-BE para su automatización}}{50}{table.caption.71}%
-\contentsline {table}{\numberline {34}{\ignorespaces Ficha del robot de validación y consolidación}}{51}{table.caption.73}%
-\contentsline {table}{\numberline {35}{\ignorespaces Ficha del robot de notificación y control de plazos}}{51}{table.caption.75}%
-\contentsline {table}{\numberline {36}{\ignorespaces Componentes de la arquitectura}}{52}{table.caption.77}%
-\contentsline {table}{\numberline {37}{\ignorespaces Parámetros configurables del robot}}{53}{table.caption.78}%
-\contentsline {table}{\numberline {38}{\ignorespaces Casos de prueba del robot (datos simulados)}}{53}{table.caption.79}%
-\contentsline {table}{\numberline {39}{\ignorespaces Estimación de beneficios de la automatización (supuestos simulados)}}{54}{table.caption.82}%
-\contentsline {table}{\numberline {40}{\ignorespaces Riesgos de la automatización y sus controles}}{55}{table.caption.83}%
-\contentsline {table}{\numberline {41}{\ignorespaces Requisitos preliminares del robot}}{55}{table.caption.84}%
-\contentsline {table}{\numberline {42}{\ignorespaces Relación entre los requisitos de ISO 9001:2015 y el proyecto}}{56}{table.caption.85}%
-\contentsline {table}{\numberline {43}{\ignorespaces Procesos a estandarizar y documento asociado}}{57}{table.caption.86}%
-\contentsline {table}{\numberline {44}{\ignorespaces Documentos y registros propuestos}}{57}{table.caption.87}%
-\contentsline {table}{\numberline {45}{\ignorespaces Puntos de control del proceso TO-BE}}{58}{table.caption.88}%
-\contentsline {table}{\numberline {46}{\ignorespaces Matriz de riesgos del proceso automatizado}}{58}{table.caption.89}%
-\contentsline {table}{\numberline {47}{\ignorespaces Características de calidad del software aplicadas al robot}}{59}{table.caption.92}%
-\contentsline {table}{\numberline {48}{\ignorespaces Trazabilidad entre requisitos y casos de prueba}}{59}{table.caption.94}%
-\contentsline {table}{\numberline {49}{\ignorespaces Fases del ciclo PDCA en la hoja de ruta}}{61}{table.caption.96}%
-\contentsline {table}{\numberline {50}{\ignorespaces Iniciativas del plan de mejora}}{62}{table.caption.97}%
-\contentsline {table}{\numberline {51}{\ignorespaces Actividades del roadmap y su relación con el BSC y el BPM}}{63}{table.caption.98}%
-\contentsline {table}{\numberline {52}{\ignorespaces Hitos del plan de mejora}}{65}{table.caption.100}%
-\contentsline {table}{\numberline {53}{\ignorespaces Matriz RACI de las actividades del roadmap}}{66}{table.caption.101}%
-\contentsline {table}{\numberline {54}{\ignorespaces Matriz de trazabilidad de extremo a extremo}}{68}{table.caption.103}%
-\contentsline {table}{\numberline {55}{\ignorespaces Cumplimiento de los objetivos específicos}}{71}{table.caption.106}%
-\contentsline {table}{\numberline {56}{\ignorespaces Participación de los integrantes}}{73}{table.caption.107}%
-\contentsline {table}{\numberline {57}{\ignorespaces Matriz de fuentes de los datos documentados}}{74}{table.caption.108}%
-\contentsline {table}{\numberline {58}{\ignorespaces Datos simulados y supuestos del proyecto}}{75}{table.caption.109}%
-\contentsline {table}{\numberline {59}{\ignorespaces Archivos que acompañan al informe}}{76}{table.caption.110}%
+\contentsline {table}{\numberline {3}{\ignorespaces Procesos de apoyo y su función en la atención de reclamos}}{14}{table.caption.14}%
+\contentsline {table}{\numberline {4}{\ignorespaces Recursos y capacidades del área de estudio}}{14}{table.caption.15}%
+\contentsline {table}{\numberline {5}{\ignorespaces Aplicación de la misión y la visión en las perspectivas del BSC}}{17}{table.caption.16}%
+\contentsline {table}{\numberline {6}{\ignorespaces Análisis PESTEL con información documentada}}{19}{table.caption.18}%
+\contentsline {table}{\numberline {7}{\ignorespaces Matriz FODA con hallazgos documentados}}{20}{table.caption.19}%
+\contentsline {table}{\numberline {8}{\ignorespaces Procesos del mapa afectados por los hallazgos del diagnóstico}}{21}{table.caption.21}%
+\contentsline {table}{\numberline {9}{\ignorespaces Asuntos estratégicos derivados del diagnóstico}}{23}{table.caption.23}%
+\contentsline {table}{\numberline {10}{\ignorespaces Temas estratégicos derivados de los asuntos}}{25}{table.caption.25}%
+\contentsline {table}{\numberline {11}{\ignorespaces Objetivos estratégicos generales}}{26}{table.caption.26}%
+\contentsline {table}{\numberline {12}{\ignorespaces Matriz de trazabilidad entre asuntos estratégicos y objetivos}}{27}{table.caption.27}%
+\contentsline {table}{\numberline {13}{\ignorespaces Justificación de las relaciones causa-efecto del mapa estratégico}}{29}{table.caption.30}%
+\contentsline {table}{\numberline {14}{\ignorespaces Estrategias seleccionadas por perspectiva}}{30}{table.caption.33}%
+\contentsline {table}{\numberline {15}{\ignorespaces Matriz de indicadores}}{31}{table.caption.34}%
+\contentsline {table}{\numberline {16}{\ignorespaces Línea base y metas de los indicadores}}{32}{table.caption.35}%
+\contentsline {table}{\numberline {17}{\ignorespaces Resultados simulados de la medición y semáforo a los 12 meses}}{33}{table.caption.36}%
+\contentsline {table}{\numberline {18}{\ignorespaces Iniciativas asociadas a cada estrategia}}{35}{table.caption.40}%
+\contentsline {table}{\numberline {19}{\ignorespaces Definición de los indicadores complementarios}}{36}{table.caption.41}%
+\contentsline {table}{\numberline {20}{\ignorespaces Línea base, metas, iniciativas y evidencia de los indicadores complementarios}}{36}{table.caption.42}%
+\contentsline {table}{\numberline {21}{\ignorespaces Fases del ciclo BPM y su aplicación en el proyecto}}{38}{table.caption.44}%
+\contentsline {table}{\numberline {22}{\ignorespaces Matriz ponderada de selección del proceso crítico (puntajes simulados)}}{39}{table.caption.45}%
+\contentsline {table}{\numberline {23}{\ignorespaces Ficha del proceso crítico}}{39}{table.caption.46}%
+\contentsline {table}{\numberline {24}{\ignorespaces Controles del proceso AS-IS (supuestos por validar)}}{42}{table.caption.50}%
+\contentsline {table}{\numberline {25}{\ignorespaces Problemas del proceso AS-IS (hallazgos simulados)}}{43}{table.caption.52}%
+\contentsline {table}{\numberline {26}{\ignorespaces Mejoras del modelo TO-BE}}{45}{table.caption.54}%
+\contentsline {table}{\numberline {27}{\ignorespaces Tiempos del proceso AS-IS y TO-BE (días hábiles, simulados)}}{45}{table.caption.55}%
+\contentsline {table}{\numberline {28}{\ignorespaces Comparación AS-IS / TO-BE: problema, cambio, control y beneficio}}{46}{table.caption.57}%
+\contentsline {table}{\numberline {29}{\ignorespaces Requisitos para modelar y editar los diagramas}}{46}{table.caption.59}%
+\contentsline {table}{\numberline {30}{\ignorespaces Requisitos preliminares para operar el modelo TO-BE}}{47}{table.caption.61}%
+\contentsline {table}{\numberline {31}{\ignorespaces Implementación de las tareas del TO-BE en Camunda}}{48}{table.caption.63}%
+\contentsline {table}{\numberline {32}{\ignorespaces Formularios del prototipo}}{49}{table.caption.65}%
+\contentsline {table}{\numberline {33}{\ignorespaces Evaluación de las actividades del TO-BE para su automatización}}{51}{table.caption.72}%
+\contentsline {table}{\numberline {34}{\ignorespaces Ficha del robot de validación y consolidación}}{52}{table.caption.74}%
+\contentsline {table}{\numberline {35}{\ignorespaces Ficha del robot de notificación y control de plazos}}{52}{table.caption.76}%
+\contentsline {table}{\numberline {36}{\ignorespaces Componentes de la arquitectura}}{53}{table.caption.78}%
+\contentsline {table}{\numberline {37}{\ignorespaces Parámetros configurables del robot}}{54}{table.caption.79}%
+\contentsline {table}{\numberline {38}{\ignorespaces Casos de prueba del robot (datos simulados)}}{54}{table.caption.80}%
+\contentsline {table}{\numberline {39}{\ignorespaces Estimación de beneficios de la automatización (supuestos simulados)}}{55}{table.caption.83}%
+\contentsline {table}{\numberline {40}{\ignorespaces Riesgos de la automatización y sus controles}}{56}{table.caption.84}%
+\contentsline {table}{\numberline {41}{\ignorespaces Requisitos preliminares del robot}}{56}{table.caption.85}%
+\contentsline {table}{\numberline {42}{\ignorespaces Relación entre los requisitos de ISO 9001:2015 y el proyecto}}{57}{table.caption.86}%
+\contentsline {table}{\numberline {43}{\ignorespaces Procesos a estandarizar y documento asociado}}{58}{table.caption.87}%
+\contentsline {table}{\numberline {44}{\ignorespaces Documentos y registros propuestos}}{58}{table.caption.88}%
+\contentsline {table}{\numberline {45}{\ignorespaces Puntos de control del proceso TO-BE}}{59}{table.caption.89}%
+\contentsline {table}{\numberline {46}{\ignorespaces Matriz de riesgos del proceso automatizado}}{59}{table.caption.90}%
+\contentsline {table}{\numberline {47}{\ignorespaces Características de calidad del software aplicadas al robot}}{60}{table.caption.93}%
+\contentsline {table}{\numberline {48}{\ignorespaces Trazabilidad entre requisitos y casos de prueba}}{60}{table.caption.95}%
+\contentsline {table}{\numberline {49}{\ignorespaces Fases del ciclo PDCA en la hoja de ruta}}{62}{table.caption.97}%
+\contentsline {table}{\numberline {50}{\ignorespaces Iniciativas del plan de mejora}}{63}{table.caption.98}%
+\contentsline {table}{\numberline {51}{\ignorespaces Actividades del roadmap y su relación con el BSC y el BPM}}{64}{table.caption.99}%
+\contentsline {table}{\numberline {52}{\ignorespaces Hitos del plan de mejora}}{66}{table.caption.101}%
+\contentsline {table}{\numberline {53}{\ignorespaces Matriz RACI de las actividades del roadmap}}{67}{table.caption.102}%
+\contentsline {table}{\numberline {54}{\ignorespaces Matriz de trazabilidad de extremo a extremo}}{69}{table.caption.104}%
+\contentsline {table}{\numberline {55}{\ignorespaces Cumplimiento de los objetivos específicos}}{72}{table.caption.107}%
+\contentsline {table}{\numberline {56}{\ignorespaces Participación de los integrantes}}{74}{table.caption.108}%
+\contentsline {table}{\numberline {57}{\ignorespaces Matriz de fuentes de los datos documentados}}{75}{table.caption.109}%
+\contentsline {table}{\numberline {58}{\ignorespaces Datos simulados y supuestos del proyecto}}{76}{table.caption.110}%
+\contentsline {table}{\numberline {59}{\ignorespaces Archivos que acompañan al informe}}{77}{table.caption.111}%
+\contentsline {table}{\numberline {60}{\ignorespaces Plan de trabajo del equipo (entrega final: 09/12/2026)}}{78}{table.caption.112}%
+\contentsline {table}{\numberline {61}{\ignorespaces Registro de reuniones de seguimiento}}{79}{table.caption.113}%

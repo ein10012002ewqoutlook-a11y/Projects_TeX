@@ -1,18 +1,19 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {figure}{\numberline {1}{\ignorespaces Mapa de procesos de SEDAPAR S.A.\ (propuesta de análisis). Se resalta el proceso objeto de estudio.}}{13}{figure.caption.13}%
-\contentsline {figure}{\numberline {2}{\ignorespaces Árbol de problemas a partir de los hallazgos documentados (elaboración propia). Arriba, en rojo, los efectos; en el centro, el problema central; abajo, en azul, las causas.}}{18}{figure.caption.18}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Resumen visual de la matriz FODA.}}{21}{figure.caption.21}%
-\contentsline {figure}{\numberline {4}{\ignorespaces Relación entre los hallazgos del FODA y los asuntos estratégicos.}}{23}{figure.caption.23}%
-\contentsline {figure}{\numberline {5}{\ignorespaces Mapa estratégico de SEDAPAR S.A.\ (elaboración propia).}}{27}{figure.caption.27}%
-\contentsline {figure}{\numberline {6}{\ignorespaces Avance simulado de cada indicador respecto de su meta a 12 meses. Verde: 90\,\% o más; amarillo: entre 50\,\% y 90\,\%.}}{32}{figure.caption.36}%
-\contentsline {figure}{\numberline {7}{\ignorespaces Evolución mensual simulada de P1.02 y C2.01.}}{33}{figure.caption.37}%
-\contentsline {figure}{\numberline {8}{\ignorespaces Modelo AS-IS en BPMN 2.0: atención de reclamos por facturación}}{40}{figure.caption.46}%
-\contentsline {figure}{\numberline {9}{\ignorespaces Modelo TO-BE en BPMN 2.0: atención de reclamos por facturación}}{43}{figure.caption.52}%
-\contentsline {figure}{\numberline {10}{\ignorespaces Formulario de registro del reclamo en Tasklist.}}{48}{figure.caption.67}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Formulario de análisis con los datos consolidados por el robot.}}{49}{figure.caption.68}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Instancia finalizada del proceso en Operate, con sus variables.}}{49}{figure.caption.69}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Arquitectura del prototipo de automatización (elaboración propia).}}{52}{figure.caption.76}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Consola del robot atendiendo los trabajos del proceso.}}{53}{figure.caption.80}%
-\contentsline {figure}{\numberline {15}{\ignorespaces Notificación simulada generada por el robot.}}{54}{figure.caption.81}%
-\contentsline {figure}{\numberline {16}{\ignorespaces Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}}{64}{figure.caption.99}%
-\contentsline {figure}{\numberline {17}{\ignorespaces Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}}{76}{figure.caption.111}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Árbol de problemas a partir de los hallazgos documentados (elaboración propia). Arriba, en rojo, los efectos; en el centro, el problema central; abajo, en azul, las causas.}}{18}{figure.caption.17}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Resumen visual de la matriz FODA.}}{21}{figure.caption.20}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Hallazgos del diagnóstico ubicados en el mapa de procesos de SEDAPAR S.A.}}{22}{figure.caption.22}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Relación entre los hallazgos del FODA y los asuntos estratégicos.}}{24}{figure.caption.24}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Mapa estratégico de SEDAPAR S.A.\ (elaboración propia).}}{28}{figure.caption.28}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Avance simulado de cada indicador respecto de su meta a 12 meses. Verde: 90\,\% o más; amarillo: entre 50\,\% y 90\,\%.}}{33}{figure.caption.37}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Evolución mensual simulada de P1.02 y C2.01.}}{34}{figure.caption.38}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Modelo AS-IS en BPMN 2.0: atención de reclamos por facturación}}{41}{figure.caption.47}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Modelo TO-BE en BPMN 2.0: atención de reclamos por facturación}}{44}{figure.caption.53}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Formulario de registro del reclamo en Tasklist.}}{49}{figure.caption.68}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Formulario de análisis con los datos consolidados por el robot.}}{50}{figure.caption.69}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Instancia finalizada del proceso en Operate, con sus variables.}}{50}{figure.caption.70}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Arquitectura del prototipo de automatización (elaboración propia).}}{53}{figure.caption.77}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Consola del robot atendiendo los trabajos del proceso.}}{54}{figure.caption.81}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Notificación simulada generada por el robot.}}{55}{figure.caption.82}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Diagrama de Gantt del plan de mejora a 24 meses (elaboración propia).}}{65}{figure.caption.100}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Observación de la Oficina Virtual de SEDAPAR (captura de pantalla con fecha de consulta).}}{79}{figure.caption.114}%

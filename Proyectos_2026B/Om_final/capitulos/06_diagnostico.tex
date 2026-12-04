@@ -84,3 +84,36 @@ A2 & Eventos climáticos (lluvias, crecidas, turbiedad) que interrumpen el servi
 \caption{Resumen visual de la matriz FODA.}
 \label{fig:foda}
 \end{figure}
+
+\subsection{Ubicación de los hallazgos en el mapa de procesos}
+\label{sec:hallazgosmapa}
+
+La Figura~\ref{fig:mapahallazgos} retoma el mapa de procesos del capítulo~\ref{sec:mapaprocesos} y marca, con una etiqueta roja, los hallazgos de la Tabla~\ref{tab:foda} que afectan a cada proceso. La Tabla~\ref{tab:procesohallazgo} explica cada asignación, que es una interpretación del equipo a partir de las evidencias del anexo~\ref{anx:fuentes}. El hallazgo D1 aparece en tres procesos: las deficiencias de facturación nacen en la gestión comercial, se manifiestan como reclamos y terminan en observaciones del regulador, lo que confirma la elección del proceso crítico.
+
+\begin{table}[H]
+\centering
+\caption{Procesos del mapa afectados por los hallazgos del diagnóstico}
+\label{tab:procesohallazgo}
+\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{3.8cm}p{1.9cm}Y}
+\toprule
+\rowcolor{azulsed} \cabecera{Proceso} & \cabecera{Hallazgos} & \cabecera{Motivo de la asignación} \\
+\midrule
+Relación con el regulador (SUNASS) & D1, D2, A1 & Las observaciones, multas y medidas correctivas de SUNASS (EV-01, EV-03, EV-08) se gestionan en la relación con el regulador. \\
+\filacolor Gestión de la imagen y comunicación & D3 & La sanción por omitir avisos de cortes (EV-02) recae en la comunicación con los usuarios. \\
+Captación y tratamiento & A2 & Las lluvias y la turbiedad (EV-04) interrumpen la captación. \\
+\filacolor Distribución de agua potable & D3, D6, A2 & Cortes sin aviso, continuidad crítica y conexiones afectadas por lluvias (EV-02, EV-04, EV-06). \\
+Atención al cliente y reclamos & D1 & Las deficiencias de facturación se convierten en reclamos (EV-08); es el proceso estudiado. \\
+\filacolor Gestión comercial y administración & D1, D4, D5 & Facturación observada, micromedidores obsoletos y agua no facturada (EV-06, EV-08). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\mapahallazgostrue
+\input{figuras/mapa_procesos}
+\caption{Hallazgos del diagnóstico ubicados en el mapa de procesos de SEDAPAR S.A.}
+\label{fig:mapahallazgos}
+\end{figure}

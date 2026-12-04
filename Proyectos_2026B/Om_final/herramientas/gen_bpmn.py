@@ -222,11 +222,10 @@ class Diagram:
                 a(f'    <bpmn:{tag} id="{n["id"]}" name="{escape(n["name"].replace(chr(92)+chr(92), " "))}"{extra}>')
                 ext = []
                 if n.get('form'):
+                    ext.append('<zeebe:userTask/>')
                     ext.append(f'<zeebe:formDefinition formId="{n["form"]}"/>')
                 if n.get('job'):
                     ext.append(f'<zeebe:taskDefinition type="{n["job"]}" retries="3"/>')
-                if n.get('corr'):
-                    ext.append(f'<zeebe:subscription correlationKey="{n["corr"]}"/>')
                 if ext:
                     a('      <bpmn:extensionElements>' + ''.join(ext) + '</bpmn:extensionElements>')
                 for fid in inc.get(n['id'], []):
@@ -253,8 +252,17 @@ class Diagram:
         snodes = [n for n in self.nodes.values() if n['lane'] != 'U']
         write_process(f'Process_{k}_Usuario', 'Usuario', False, unodes, None)
         write_process(f'Process_{k}', self.title, self.executable, snodes, self.lanes)
+        # Zeebe exige la suscripción (correlationKey) dentro del bpmn:message,
+        # no en el evento intermedio que lo captura.
+        corr = {n['msg']: n['corr'] for n in self.nodes.values()
+                if n.get('corr') and n.get('msg')}
         for mid, mname in messages:
-            a(f'  <bpmn:message id="{mid}" name="{mname}"/>')
+            if mid in corr:
+                a(f'  <bpmn:message id="{mid}" name="{mname}">')
+                a(f'    <bpmn:extensionElements><zeebe:subscription correlationKey="{escape(corr[mid])}"/></bpmn:extensionElements>')
+                a('  </bpmn:message>')
+            else:
+                a(f'  <bpmn:message id="{mid}" name="{mname}"/>')
 
         # DI
         a(f'  <bpmndi:BPMNDiagram id="Diagram_{k}">')
