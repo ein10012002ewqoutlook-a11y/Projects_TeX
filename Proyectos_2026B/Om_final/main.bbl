@@ -1,0 +1,630 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{cbok}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ff6501eed39a25b28053d68b6842bfeb}{%
+           family={{ABPMP}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ABPMP}%
+      }
+      \strng{namehash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{fullhash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{fullhashraw}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{bibnamehash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{authorbibnamehash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{authornamehash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{authorfullhash}{ff6501eed39a25b28053d68b6842bfeb}
+      \strng{authorfullhashraw}{ff6501eed39a25b28053d68b6842bfeb}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3.0}
+      \field{title}{Guide to the Business Process Management Common Body of Knowledge (BPM CBOK)}
+      \field{year}{2013}
+    \endentry
+    \entry{camunda8}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f5b63002eeaf389df6170294f76819c}{%
+           family={{Camunda Services GmbH}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=2a188aa90c513fd1c77ab8b3336421c9}{%
+           family={Camunda},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a188aa90c513fd1c77ab8b3336421c9}
+      \strng{fullhash}{3f5b63002eeaf389df6170294f76819c}
+      \strng{fullhashraw}{3f5b63002eeaf389df6170294f76819c}
+      \strng{bibnamehash}{2a188aa90c513fd1c77ab8b3336421c9}
+      \strng{authorbibnamehash}{3f5b63002eeaf389df6170294f76819c}
+      \strng{authornamehash}{3f5b63002eeaf389df6170294f76819c}
+      \strng{authorfullhash}{3f5b63002eeaf389df6170294f76819c}
+      \strng{authorfullhashraw}{3f5b63002eeaf389df6170294f76819c}
+      \strng{shortauthorbibnamehash}{2a188aa90c513fd1c77ab8b3336421c9}
+      \strng{shortauthornamehash}{2a188aa90c513fd1c77ab8b3336421c9}
+      \strng{shortauthorfullhash}{2a188aa90c513fd1c77ab8b3336421c9}
+      \strng{shortauthorfullhashraw}{2a188aa90c513fd1c77ab8b3336421c9}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Camunda 8 Documentation}
+      \verb{urlraw}
+      \verb https://docs.camunda.io/
+      \endverb
+      \verb{url}
+      \verb https://docs.camunda.io/
+      \endverb
+    \endentry
+    \entry{correo2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7304e5b74c25761c7a64edebbcc10b29}{%
+           family={{Diario Correo}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{fullhash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{fullhashraw}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{bibnamehash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{authorbibnamehash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{authornamehash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{authorfullhash}{7304e5b74c25761c7a64edebbcc10b29}
+      \strng{authorfullhashraw}{7304e5b74c25761c7a64edebbcc10b29}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{28}
+      \field{month}{11}
+      \field{title}{Incumplimiento de metas: Sunass multa con 860 mil soles a empresa Sedapar}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://diariocorreo.pe/edicion/arequipa/incumplimiento-de-metas-sunass-multa-con-860-mil-soles-a-empresa-sedapar-noticia/
+      \endverb
+      \verb{url}
+      \verb https://diariocorreo.pe/edicion/arequipa/incumplimiento-de-metas-sunass-multa-con-860-mil-soles-a-empresa-sedapar-noticia/
+      \endverb
+    \endentry
+    \entry{buho2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1f30a60d4eaddc10edf082aac237d331}{%
+           family={{El Búho}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{fullhash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{fullhashraw}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{bibnamehash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{authorbibnamehash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{authornamehash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{authorfullhash}{1f30a60d4eaddc10edf082aac237d331}
+      \strng{authorfullhashraw}{1f30a60d4eaddc10edf082aac237d331}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{3}
+      \field{month}{9}
+      \field{title}{Sedapar multada por Sunass tras omitir avisos de cortes de agua en Arequipa e Islay}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://elbuho.pe/2025/09/sedapar-multada-por-sunass-tras-omitir-avisos-de-cortes-de-agua-en-arequipa-e-islay/
+      \endverb
+      \verb{url}
+      \verb https://elbuho.pe/2025/09/sedapar-multada-por-sunass-tras-omitir-avisos-de-cortes-de-agua-en-arequipa-e-islay/
+      \endverb
+    \endentry
+    \entry{iso9001}{manual}{}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=5b512ee8a59deb284ad0a6a035ba10b1}{%
+           family={ISO},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Ginebra}%
+      }
+      \list{organization}{1}{%
+        {ISO}%
+      }
+      \strng{namehash}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{shortauthorbibnamehash}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \strng{shortauthornamehash}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \strng{shortauthorfullhash}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \strng{shortauthorfullhashraw}{5b512ee8a59deb284ad0a6a035ba10b1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 9001:2015. Sistemas de gestión de la calidad --- Requisitos}
+      \field{year}{2015}
+    \endentry
+    \entry{iso25010}{manual}{}{}
+      \name{author}{2}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+        {{hash=1bfbc8812fd493bd4a6c196b196d1291}{%
+           family={{International Electrotechnical Commission}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=0828a8408614177181026ea908d5594a}{%
+           family={ISO/IEC},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Ginebra}%
+      }
+      \list{organization}{1}{%
+        {ISO}%
+      }
+      \strng{namehash}{0828a8408614177181026ea908d5594a}
+      \strng{fullhash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{fullhashraw}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{bibnamehash}{0828a8408614177181026ea908d5594a}
+      \strng{authorbibnamehash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authornamehash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authorfullhash}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{authorfullhashraw}{64f571336774620bb71aeea10e0e7eb7}
+      \strng{shortauthorbibnamehash}{0828a8408614177181026ea908d5594a}
+      \strng{shortauthornamehash}{0828a8408614177181026ea908d5594a}
+      \strng{shortauthorfullhash}{0828a8408614177181026ea908d5594a}
+      \strng{shortauthorfullhashraw}{0828a8408614177181026ea908d5594a}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO/IEC 25010:2011. Systems and software engineering --- Systems and software Quality Requirements and Evaluation (SQuaRE) --- System and software quality models}
+      \field{year}{2011}
+    \endentry
+    \entry{kaplan}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ef51e2844d7031b487d1e285c95bda35}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Robert\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5dc703ff91f89f189dc73db5f637fcfa}{%
+           family={Norton},
+           familyi={N\bibinitperiod},
+           given={David\bibnamedelima P.},
+           giveni={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Harvard Business School Press}%
+      }
+      \strng{namehash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{fullhash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{fullhashraw}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{bibnamehash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{authorbibnamehash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{authornamehash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{authorfullhash}{a372779b8de26fc58f520677e88e7f8f}
+      \strng{authorfullhashraw}{a372779b8de26fc58f520677e88e7f8f}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Balanced Scorecard: Translating Strategy into Action}
+      \field{year}{1996}
+      \true{nocite}
+    \endentry
+    \entry{omg}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4d6b6fbad838f7618c462458711482fa}{%
+           family={{Object Management Group}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{fullhash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{fullhashraw}{4d6b6fbad838f7618c462458711482fa}
+      \strng{bibnamehash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{authorbibnamehash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{authornamehash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{authorfullhash}{4d6b6fbad838f7618c462458711482fa}
+      \strng{authorfullhashraw}{4d6b6fbad838f7618c462458711482fa}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Business Process Model and Notation (BPMN), versión 2.0}
+      \field{year}{2011}
+      \verb{urlraw}
+      \verb https://www.omg.org/spec/BPMN/2.0/
+      \endverb
+      \verb{url}
+      \verb https://www.omg.org/spec/BPMN/2.0/
+      \endverb
+    \endentry
+    \entry{sedapar-nota}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2191b4276225caf9158fabf3b324af5b}{%
+           family={{Servicio de Agua Potable y Alcantarillado de Arequipa}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{fullhash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{fullhashraw}{2191b4276225caf9158fabf3b324af5b}
+      \strng{bibnamehash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{authorbibnamehash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{authornamehash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{authorfullhash}{2191b4276225caf9158fabf3b324af5b}
+      \strng{authorfullhashraw}{2191b4276225caf9158fabf3b324af5b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Plataforma Digital Única del Estado Peruano}
+      \field{title}{Nota de prensa 010-2026}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/institucion/sedapar/noticias/1357827-nota-de-prensa-010-2026
+      \endverb
+    \endentry
+    \entry{sedapar-memoria}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4f354d297f035fffb4d23a05dbe6d219}{%
+           family={{Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Servicio de Agua Potable y Alcantarillado de Arequipa S.A.}%
+      }
+      \strng{namehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{fullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{fullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{bibnamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorbibnamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authornamehash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhash}{4f354d297f035fffb4d23a05dbe6d219}
+      \strng{authorfullhashraw}{4f354d297f035fffb4d23a05dbe6d219}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Memoria anual 2022}
+      \field{type}{techreport}
+      \field{year}{2023}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.gob.pe/sedapar
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/sedapar
+      \endverb
+    \endentry
+    \entry{rcd066}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {SUNASS}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{Resolución de Consejo Directivo N.° 066-2006-SUNASS-CD}
+      \field{title}{Reglamento General de Reclamos de Usuarios de Servicios de Saneamiento}
+      \field{type}{Resolución}
+      \field{year}{2006}
+      \true{nocite}
+    \endentry
+    \entry{rcd003}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {SUNASS}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{Resolución de Consejo Directivo N.° 003-2007-SUNASS-CD}
+      \field{title}{Reglamento General de Supervisión, Fiscalización y Sanción de las Empresas Prestadoras de Servicios de Saneamiento}
+      \field{type}{Resolución}
+      \field{year}{2007}
+      \true{nocite}
+    \endentry
+    \entry{rcd061}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {SUNASS}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{3}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Diario Oficial El Peruano}
+      \field{title}{Resolución de Consejo Directivo N.° 061-2018-SUNASS-CD, que modifica el Reglamento de Calidad de la Prestación de los Servicios de Saneamiento y el Reglamento General de Reclamos}
+      \field{type}{techreport}
+      \field{year}{2018}
+      \true{nocite}
+    \endentry
+    \entry{sunass149}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{month}{1}
+      \field{title}{Sunass ejecutó 149 acciones de supervisión a prestadores de servicios de saneamiento en Arequipa}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.gob.pe/institucion/sunass/noticias/1303451-sunass-ejecuto-149-acciones-de-supervision-a-prestadores-de-servicios-de-saneamiento-en-arequipa
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/institucion/sunass/noticias/1303451-sunass-ejecuto-149-acciones-de-supervision-a-prestadores-de-servicios-de-saneamiento-en-arequipa
+      \endverb
+    \endentry
+    \entry{lluvias}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Arequipa: Sunass coordina abastecimiento alternativo del agua potable con Sedapar tras afectación de 30 mil conexiones por lluvias}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.gob.pe/institucion/sunass/noticias/1356754-arequipa-sunass-coordina-abastecimiento-alternativo-del-agua-potable-con-sedapar-tras-afectacion-de-30-mil-conexiones-por-lluvias
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/institucion/sunass/noticias/1356754-arequipa-sunass-coordina-abastecimiento-alternativo-del-agua-potable-con-sedapar-tras-afectacion-de-30-mil-conexiones-por-lluvias
+      \endverb
+    \endentry
+    \entry{ods006}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {SUNASS}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{6}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Resolución N.° 0006-2026-ODS-ARE: medidas correctivas impuestas a SEDAPAR -- Zonal Centro}
+      \field{type}{Resolución}
+      \field{year}{2026}
+    \endentry
+    \entry{ods001}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {SUNASS}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{7}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Resolución N.° 001-2026-ODS-ARE: medida correctiva por incumplimiento del régimen de facturación gradual}
+      \field{type}{Resolución}
+      \field{year}{2026}
+    \endentry
+    \entry{tarifario}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{8}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{1}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Estudios tarifarios: Plan tarifario 2021--2026 de la EPS SEDAPAR S.A.}
+      \verb{urlraw}
+      \verb https://cionsunass01-ai.github.io/sunass-estudios-tarifarios/
+      \endverb
+      \verb{url}
+      \verb https://cionsunass01-ai.github.io/sunass-estudios-tarifarios/
+      \endverb
+    \endentry
+    \entry{inversion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db99d144117212a48e2a478c29f8e174}{%
+           family={{Superintendencia Nacional de Servicios de Saneamiento}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{fullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \strng{bibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorbibnamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authornamehash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhash}{db99d144117212a48e2a478c29f8e174}
+      \strng{authorfullhashraw}{db99d144117212a48e2a478c29f8e174}
+      \field{extraname}{9}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradate}{2}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sedapar invertirá S/ 412.2 millones para mejorar calidad del servicio de agua potable y saneamiento en Arequipa}
+      \verb{urlraw}
+      \verb https://www.gob.pe/institucion/sunass/noticias/509620-sedapar-invertir-s-412-2-millones-para-mejorar-calidad-del-servicio-de-agua-potable-y-saneamiento-en-arequipa
+      \endverb
+      \verb{url}
+      \verb https://www.gob.pe/institucion/sunass/noticias/509620-sedapar-invertir-s-412-2-millones-para-mejorar-calidad-del-servicio-de-agua-potable-y-saneamiento-en-arequipa
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
