@@ -5,9 +5,9 @@ Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
 Latexmk: applying rule 'pdflatex'...
 Rule 'pdflatex':  Reasons for rerun
 Changed files or newly in use/created:
-  capitulos/10_bpm_prototipo.tex
+  capitulos/15_conclusiones.tex
 Category 'changed_user':
-  capitulos/10_bpm_prototipo.tex
+  capitulos/15_conclusiones.tex
 
 ------------
 Run number 1 of rule 'pdflatex'
@@ -811,7 +811,7 @@ e/texlive/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type
 1/public/lm/lmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmt
 t8.pfb>
-Output written on build/main.pdf (87 pages, 1430054 bytes).
+Output written on build/main.pdf (87 pages, 1430118 bytes).
 Transcript written on build/main.log.
 Latexmk: Moving 'build/main.pdf' to 'main.pdf'
 Latexmk: Getting log file 'build/main.log'
